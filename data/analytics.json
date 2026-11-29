@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 10163,
-  "todayPageviews": 5,
+  "totalPageviews": 10164,
+  "todayPageviews": 6,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -5541,10 +5541,10 @@
     },
     "2026-11-29": {
       "date": "2026-11-29",
-      "count": 5,
-      "uniqueCount": 2,
+      "count": 6,
+      "uniqueCount": 3,
       "referrers": {
-        "구글 (Google)": 3,
+        "구글 (Google)": 4,
         "네이버 (Naver)": 2
       },
       "postViews": {
@@ -9470,5 +9470,5 @@
     }
   },
   "todayDate": "2026-11-29",
-  "todayUniqueVisitors": 2
+  "todayUniqueVisitors": 3
 }
