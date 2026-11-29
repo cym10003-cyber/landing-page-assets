@@ -5498,9 +5498,9 @@
       },
       "inquiries": {
         "call": 0,
-        "kakao": 0,
+        "kakao": 1,
         "callback": 1,
-        "total": 1
+        "total": 2
       }
     }
   },
@@ -9415,10 +9415,10 @@
   "todayUniqueVisitors": 2,
   "inquiries": {
     "call": 0,
-    "kakao": 0,
+    "kakao": 1,
     "sms": 0,
     "callback": 1,
-    "total": 1
+    "total": 2
   },
   "postInquiries": {
     "1793769183620": {
@@ -9430,9 +9430,28 @@
       "title": "대구상가매매 수익률 좋은 다사읍 세천리 주차장빌딩 대구건물매매 매물번호:5552",
       "propNumber": "5552",
       "lastAt": 1795993388570
+    },
+    "1783904094030": {
+      "call": 0,
+      "kakao": 1,
+      "sms": 0,
+      "callback": 0,
+      "total": 1,
+      "title": "대구 수성구 범어동 무권리 시설완비 사무실 삼희빌딩 매물번호:1065",
+      "propNumber": "1065",
+      "lastAt": 1795995715770
     }
   },
   "recentInquiries": [
+    {
+      "channel": "kakao",
+      "postId": "1783904094030",
+      "propNumber": "1065",
+      "title": "대구 수성구 범어동 무권리 시설완비 사무실 삼희빌딩 매물번호:1065",
+      "device": "desktop",
+      "timestamp": 1795995715770,
+      "date": "2026. 11. 30. 오전 8:41:55"
+    },
     {
       "channel": "callback",
       "postId": "1793769183620",
