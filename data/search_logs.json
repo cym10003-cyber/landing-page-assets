@@ -1,5 +1,13 @@
 [
   {
+    "query": "동대구역",
+    "source": "홈페이지 검색",
+    "device": "desktop",
+    "timestamp": 1796012132935,
+    "date": "2026. 11. 30. 오후 1:15:32",
+    "dateKey": "2026-11-30"
+  },
+  {
     "query": "수성구 범어동",
     "source": "홈페이지 검색",
     "device": "mobile",
