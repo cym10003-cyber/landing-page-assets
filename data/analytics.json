@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 10245,
-  "todayPageviews": 2,
+  "totalPageviews": 10246,
+  "todayPageviews": 3,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -5426,19 +5426,21 @@
     },
     "2026-12-01": {
       "date": "2026-12-01",
-      "count": 2,
-      "uniqueCount": 2,
+      "count": 3,
+      "uniqueCount": 3,
       "referrers": {
-        "네이버 (Naver)": 2
+        "네이버 (Naver)": 3
       },
       "postViews": {
         "1784084835257": 1,
-        "1788243017699": 1
+        "1788243017699": 1,
+        "1789344642000": 1
       },
       "likes": {},
       "inflowLandings": {
         "네이버||1784084835257": 1,
-        "네이버||1788243017699": 1
+        "네이버||1788243017699": 1,
+        "네이버||1789344642000": 1
       },
       "inquiries": {
         "call": 0,
@@ -9356,7 +9358,7 @@
     }
   },
   "todayDate": "2026-12-01",
-  "todayUniqueVisitors": 2,
+  "todayUniqueVisitors": 3,
   "inquiries": {
     "call": 0,
     "kakao": 1,
