@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 10262,
-  "todayPageviews": 19,
+  "totalPageviews": 10263,
+  "todayPageviews": 20,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -5426,7 +5426,7 @@
     },
     "2026-12-01": {
       "date": "2026-12-01",
-      "count": 19,
+      "count": 20,
       "uniqueCount": 3,
       "referrers": {
         "네이버 (Naver)": 4
@@ -5440,7 +5440,8 @@
         "1792552477457": 1,
         "1792108043992": 1,
         "1792366862157": 1,
-        "1790835046420": 1
+        "1790835046420": 1,
+        "1784162194123": 1
       },
       "likes": {},
       "inflowLandings": {
