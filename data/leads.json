@@ -1,5 +1,19 @@
 [
   {
+    "id": 1796199749314,
+    "type": "seller",
+    "status": "new",
+    "name": "예작헤어",
+    "phone": "01048458545",
+    "category": "상가",
+    "location": "삼풍로 15",
+    "floor": "1층",
+    "pyeong": "10.8",
+    "budget": "보증금 2000,월 80, 권리금1000",
+    "notes": "",
+    "date": "2026. 12. 2. 오후 5:22:29"
+  },
+  {
     "id": 1795993387054,
     "type": "callback",
     "status": "new",
