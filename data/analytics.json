@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 10310,
-  "todayPageviews": 9,
+  "totalPageviews": 10311,
+  "todayPageviews": 10,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -5374,10 +5374,10 @@
     },
     "2026-12-02": {
       "date": "2026-12-02",
-      "count": 9,
+      "count": 10,
       "uniqueCount": 6,
       "referrers": {
-        "네이버 (Naver)": 6
+        "네이버 (Naver)": 7
       },
       "postViews": {
         "1788999036746": 1,
