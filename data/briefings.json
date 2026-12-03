@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795589161060,
+  "updatedAt": 1796262474783,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -75,6 +75,78 @@
     }
   ],
   "briefings": [
+    {
+      "id": "br_mx6w9xqi",
+      "customerName": "VIP 고객님",
+      "customerPhone": "",
+      "title": "VIP 고객님 맞춤 매물 비교 브리핑",
+      "createdAt": "2026. 12. 03",
+      "updatedAt": 1796262475242,
+      "expiresAt": "",
+      "blindAddress": true,
+      "showComparisonTable": true,
+      "showMonthlyCost": true,
+      "includeVat": true,
+      "includeMaintVat": false,
+      "showYield": true,
+      "showMap": true,
+      "generalNote": "오늘 최가네부동산과 함께 현장에서 둘러보신 추천 매물 비교 리포트입니다. 초기 필요자금과 임대·매매 조건을 한눈에 비교해 보시고, 가장 마음에 드시는 1순위 매물을 선택해 주시면 렌트프리 및 세부 조건을 최우선으로 조율해 드리겠습니다.",
+      "attachedMemoIds": [
+        "memo_doc_rent",
+        "memo_special_terms_rent"
+      ],
+      "customerPicks": [],
+      "items": [
+        {
+          "itemId": "item_1796262475229_l2mt",
+          "postId": "1793767680105",
+          "propNo": "5551",
+          "tradeType": "sale",
+          "title": "대구상가건물매매 수익률 매우 좋은 대형마트 입점된 달성군 다사읍 세천리",
+          "address": "대구광역시 달성군 다사읍 세천리",
+          "currentFloor": "지상 1층~지상 2층",
+          "totalFloor": "지상 1층~지상 2층",
+          "floor": "지상 1층~지상 2층",
+          "area": "대지 약 797.57평 / 연면적 약 1207.22평",
+          "deposit": 0,
+          "rent": 0,
+          "rentVat": true,
+          "managementFee": 0,
+          "maintVat": false,
+          "premium": 0,
+          "premiumText": "무권리",
+          "salePrice": 550000,
+          "badges": [
+            "주차 편함",
+            "엘리베이터 유",
+            "즉시입주 가능",
+            "대로변/코너",
+            "1층 상가"
+          ],
+          "agentComment": "• 다사읍 세천리 대백마트 세천점이 입점된 상가건물 매매\n• 현재 대백마트 보증금 2억원/월세 2000만원 부가세별도 받고 있으며, 상가임차인 수익률만 4.3%입니다.\n• 태양광설비 월 평균 1000만원 별도로 나오며 태양광설비비용 4억원 모두 지불하여 안정적으로 수입이 나옵니다.",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1793767470361_pdxa_KakaoTalk_20261104_131652447.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1793767472805_vqfi_KakaoTalk_20261104_131652447_01.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1793767474942_yzql_KakaoTalk_20261104_131652447_03.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1793767493321_ikbc_KakaoTalk_20261104_131652447_07.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1793767495052_r8xw_KakaoTalk_20261104_131652447_08.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1793767496475_mv0v_KakaoTalk_20261104_131652447_09.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1793767502657_gq5q_KakaoTalk_20261104_131652447_11.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1793767504276_1m27_KakaoTalk_20261104_131652447_15.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1793767506011_o2kr_KakaoTalk_20261104_131652447_16.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1793767510287_a7m0_KakaoTalk_20261104_131652447_19.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1793767518702_64fp_KakaoTalk_20261104_131652447_20.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1793767530502_gvmv_KakaoTalk_20261104_131652447_05.jpg"
+          ],
+          "officialDocs": [],
+          "coordinates": [
+            35.87282913494353,
+            128.4743303060532
+          ],
+          "autoSyncPost": false
+        }
+      ]
+    },
     {
       "id": "br_mwstm54c",
       "customerName": "메트라이프",
