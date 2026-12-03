@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796266243838,
+  "updatedAt": 1796266431735,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "VIP 고객님 맞춤 매물 비교 브리핑",
       "createdAt": "2026. 12. 03",
-      "updatedAt": 1796266244371,
+      "updatedAt": 1796266432309,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -202,7 +202,7 @@
             "대로변/코너",
             "역세권"
           ],
-          "agentComment": "• 만촌역 태왕디아너스 메디컬 타워\n• \n• 기본인테리어 완비, 천장형냉난방기 5대",
+          "agentComment": "• 만촌역 태왕디아너스 메디컬 타워\n• 전용면적 약 101.69평 (336.1721㎡), 공급면적 약 232.52평 (768.6618㎡)\n• 공용관리비 공급면적 평당 1만원\n• 기본인테리어 완비, 천장형냉난방기 5대",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787196650676_8f3q_KakaoTalk_20260820_092300257_13.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787196652151_au5j_KakaoTalk_20260820_092300257_18.jpg",
@@ -215,7 +215,47 @@
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787196663675_s3lj_KakaoTalk_20260820_092313204_14.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787196665490_ov5w_KakaoTalk_20260820_092313204_22.jpg"
           ],
-          "officialDocs": [],
+          "officialDocs": [
+            {
+              "id": "doc_1796266287039_atd2",
+              "docType": "건축물대장",
+              "fileName": "만촌동 1497 만촌역태왕디아너스 301동 1201호.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@1d7418ca31fc8478d8b74d0eb679124089611818/docs/official_pdf_1796266281158_idrq.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@1cb60d6e8f8b932fdda2dcf3d54752f660c6caf2/images/post_img_1796266283058_3y3s_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@639395129d885e6693d320b85ae35a87642e8b1c/images/post_img_1796266284755_harr_page_2.png"
+              ],
+              "pageCount": 2,
+              "uploadedAt": 1796266287039
+            },
+            {
+              "id": "doc_1796266301521_syog",
+              "docType": "건축물대장",
+              "fileName": "만촌동 1497 만촌역태왕디아너스 301동.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@649d7ee844c673698f35c89383cba43b97ab7b76/docs/official_pdf_1796266294121_fonb.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@742ca0a6f2db8f684fd4a95451fe1aaa338ba8d7/images/post_img_1796266296266_kuqz_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c74c1b346946c7525d2577815bce0aa3b630aa92/images/post_img_1796266297803_46cz_page_2.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a1553b6e2489d6764a07ab0ff0e167a3f614d7be/images/post_img_1796266299703_g9k5_page_3.png"
+              ],
+              "pageCount": 3,
+              "uploadedAt": 1796266301521
+            },
+            {
+              "id": "doc_1796266315348_d1po",
+              "docType": "건축물대장",
+              "fileName": "만촌동 1497 만촌역태왕디아너스.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@5555b7f2681a0f0d13b61864430454b8c437f1b4/docs/official_pdf_1796266305587_hwoz.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@90d1dca8bf7c900e93cf68bf5f1dd3a6e122b575/images/post_img_1796266307491_7d75_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a23c77ea895318000d87eab8d27f52ee0a9a3594/images/post_img_1796266309780_hdra_page_2.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@1a76e95c57a22a978ef2382ae941b42b80a29333/images/post_img_1796266311397_1w69_page_3.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@12047da56382308aa76d5f3937add4da95dd2a6e/images/post_img_1796266313585_fm5z_page_4.png"
+              ],
+              "pageCount": 4,
+              "uploadedAt": 1796266315348
+            }
+          ],
           "coordinates": [
             35.8586,
             128.6455
