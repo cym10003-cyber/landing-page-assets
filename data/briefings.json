@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796267143923,
+  "updatedAt": 1796267235461,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "VIP 고객님 맞춤 매물 비교 브리핑",
       "createdAt": "2026. 12. 03",
-      "updatedAt": 1796267144277,
+      "updatedAt": 1796267234800,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -292,7 +292,7 @@
             "대로변/코너",
             "내부화장실"
           ],
-          "agentComment": "• 전용면적 약 159.05평 (525.8㎡), 공급면적 약 214.35평 (708.62㎡)\n• 공용관리비 공급평당 8500원\n• 만촌동 달구벌대로 수성S큐브 9층 4개호실(910,911,912,913호)\n• 천장형냉난방기 8대 기본옵션 제공\n• 주차 70대, 고정주차 6대(승용차만 가능, SUV불가), 고객주차 1시간 무료",
+          "agentComment": "• 전용면적 약 159.05평 (525.8㎡), 공급면적 약 214.35평 (708.62㎡)\n• 공용관리비 공급평당 8500원\n• 만촌동 달구벌대로 수성S큐브 9층 전층 4개호실(910,911,912,913호)\n• 천장형냉난방기 8대 기본옵션 제공\n• 주차 70대, 고정주차 6대(승용차만 가능, SUV불가), 고객주차 1시간 무료",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787614982242_fqdv_KakaoTalk_20250928_184733095_05.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787614983950_70mb_KakaoTalk_20250928_184733095_07.jpg",
@@ -302,7 +302,20 @@
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787614991512_2nez_KakaoTalk_20250928_184733095_15.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787614992854_hs7q_KakaoTalk_20250928_184733095_18.jpg"
           ],
-          "officialDocs": [],
+          "officialDocs": [
+            {
+              "id": "doc_1796267223510_6tn9",
+              "docType": "건축물대장",
+              "fileName": "만촌동 1040-9 수성S큐브 910호.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@2af2f3ec8b32fe8a4a466adc14d240edb6162c7b/docs/official_pdf_1796267217917_xds9.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@857a4d9ccb91a96b0f646b769d5fedd8f35237d2/images/post_img_1796267219527_t6eh_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@bf7b961dc2d680a186662865c9469ab0492828c5/images/post_img_1796267221744_fmft_page_2.png"
+              ],
+              "pageCount": 2,
+              "uploadedAt": 1796267223510
+            }
+          ],
           "coordinates": [
             35.85836809867,
             128.646638322923
