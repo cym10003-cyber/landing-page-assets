@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796282170674,
+  "updatedAt": 1796282411617,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "달구벌대로 전용 100평 매매 매물 목록",
       "createdAt": "2026. 12. 03",
-      "updatedAt": 1796282171939,
+      "updatedAt": 1796282412756,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -99,7 +99,7 @@
           "postId": "1794979996756",
           "propNo": "1",
           "tradeType": "sale",
-          "title": "수협G타워 7층",
+          "title": "수협G타워",
           "address": "대구광역시 수성구 수성동3가 12-1번지",
           "currentFloor": "지상 7층",
           "totalFloor": "지하 1층~지상 11층",
