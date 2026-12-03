@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796282411617,
+  "updatedAt": 1796284588446,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "달구벌대로 전용 100평 매매 매물 목록",
       "createdAt": "2026. 12. 03",
-      "updatedAt": 1796282412756,
+      "updatedAt": 1796284588446,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -257,8 +257,8 @@
             }
           ],
           "coordinates": [
-            35.8586,
-            128.6455
+            35.8590399,
+            128.6474048
           ],
           "autoSyncPost": false,
           "_addressDirty": false,
@@ -1194,7 +1194,7 @@
       "customerPhone": "",
       "title": "범어동 및 수성구 피부과 추천 매물입니다.",
       "createdAt": "2026. 11. 16",
-      "updatedAt": 1794807756703,
+      "updatedAt": 1796284588446,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -1613,11 +1613,13 @@
           ],
           "officialDocs": [],
           "coordinates": [
-            35.85896133233249,
-            128.64691436290744
+            35.8590399,
+            128.6474048
           ],
           "autoSyncPost": false,
-          "rentVat": true
+          "rentVat": true,
+          "_lastGeocodedAddr": "대구광역시 수성구 만촌동 1041-1 만촌역태왕디아너스",
+          "_addressDirty": false
         },
         {
           "itemId": "stealth_1794805221044",
