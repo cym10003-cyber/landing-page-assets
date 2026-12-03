@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796265711871,
+  "updatedAt": 1796266098880,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "VIP 고객님 맞춤 매물 비교 브리핑",
       "createdAt": "2026. 12. 03",
-      "updatedAt": 1796265712279,
+      "updatedAt": 1796266098626,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -171,6 +171,56 @@
           "autoSyncPost": false,
           "_addressDirty": false,
           "_lastGeocodedAddr": "대구광역시 수성구 수성동3가 12-1번지"
+        },
+        {
+          "itemId": "item_1796266098614_0zvf",
+          "postId": "1787196681815",
+          "propNo": "1830",
+          "tradeType": "rent",
+          "title": "무권리 만촌역 초역세권 시설완비 만촌역태왕디아너스 상가임대",
+          "address": "대구광역시 수성구 만촌동",
+          "currentFloor": "지상 12층",
+          "totalFloor": "지하 1층~지상 23층",
+          "floor": "지상 12층 / 총 지하 1층~지상 23층",
+          "area": "전용 약 101.69평",
+          "deposit": 10000,
+          "rent": 650,
+          "rentVat": true,
+          "managementFee": 233,
+          "maintVat": false,
+          "premium": 0,
+          "premiumText": "무권리",
+          "salePrice": 0,
+          "badges": [
+            "주차 편함",
+            "엘리베이터 유",
+            "외부화장실",
+            "냉난방기 있음",
+            "무권리",
+            "인테리어 완비",
+            "즉시입주 가능",
+            "대로변/코너",
+            "역세권"
+          ],
+          "agentComment": "• 만촌역 태왕디아너스 메디컬 타워, 전망 좋은 무권리 매물\n• 임대 조건 최대 협의해드리겠습니다.\n• 기본인테리어 완비, 천장형냉난방기 5대",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787196650676_8f3q_KakaoTalk_20260820_092300257_13.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787196652151_au5j_KakaoTalk_20260820_092300257_18.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787196653764_vihf_KakaoTalk_20260820_092300257_23.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787196655541_wh20_KakaoTalk_20260820_092300257_27.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787196657279_6wc2_KakaoTalk_20260820_092300257_28.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787196658764_6byq_KakaoTalk_20260820_092313204.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787196660489_uhuy_KakaoTalk_20260820_092313204_03.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787196662005_pj9p_KakaoTalk_20260820_092313204_09.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787196663675_s3lj_KakaoTalk_20260820_092313204_14.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787196665490_ov5w_KakaoTalk_20260820_092313204_22.jpg"
+          ],
+          "officialDocs": [],
+          "coordinates": [
+            35.85896133233249,
+            128.64691436290744
+          ],
+          "autoSyncPost": false
         }
       ]
     },
