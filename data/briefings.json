@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796284588446,
+  "updatedAt": 1796339975788,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "달구벌대로 전용 100평 매매 매물 목록",
       "createdAt": "2026. 12. 03",
-      "updatedAt": 1796284588446,
+      "updatedAt": 1796339974832,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -90,9 +90,15 @@
       "includeMaintVat": false,
       "showYield": false,
       "showMap": true,
+      "showDistrictReport": true,
+      "showSimulator": true,
       "generalNote": "오늘 최가네부동산과 함께 현장에서 둘러보신 추천 매물 비교 리포트입니다. 매매 조건을 한눈에 비교해 보시고, 가장 마음에 드시는 1순위 매물을 선택해 주시면 세부 조건을 최우선으로 조율해 드리겠습니다.",
       "attachedMemoIds": [],
       "customerPicks": [],
+      "viewCount": 0,
+      "lastViewedAt": "",
+      "lastViewedTs": 0,
+      "lastViewDevice": "",
       "items": [
         {
           "itemId": "item_1796262646928_2m4j",
