@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796267235461,
+  "updatedAt": 1796267241818,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "VIP 고객님 맞춤 매물 비교 브리핑",
       "createdAt": "2026. 12. 03",
-      "updatedAt": 1796267234800,
+      "updatedAt": 1796267242251,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
