@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796265570233,
+  "updatedAt": 1796265582883,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "VIP 고객님 맞춤 매물 비교 브리핑",
       "createdAt": "2026. 12. 03",
-      "updatedAt": 1796265570662,
+      "updatedAt": 1796265583456,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -122,7 +122,7 @@
             "외부화장실",
             "역세권"
           ],
-          "agentComment": "• 전용면적 약 182.21평 (602.356㎡), 공급면적 약 240.97평 (796.6188㎡)\n• 공용관리비 공급면적의 평당 1.1만원\n• 수성동3가 달구벌대로변 주차 편리한 수협G타워\n• 주차 71대, 고정주차 1대 제공, 엘리베이터 3대\n• 최근 후면부 전용 약 100평 한화손해보험에서 임차계약함 \n• 현재 빈 공간은 전용 약 82평이며 달구벌대로변의 전면부쪽으로 전망 매우 좋습니다.",
+          "agentComment": "• 전용면적 약 182.21평 (602.356㎡), 공급면적 약 240.97평 (796.6188㎡)\n• 공용관리비 공급면적의 평당 1.1만원\n• 수성동3가 달구벌대로변 주차 편리한 수협G타워\n• 주차 71대, 고정주차 1대 제공, 엘리베이터 3대\n• 최근 후면부 전용 약 100평 한화손해보험에서 임차계약하여 입주하였음\n• 현재 빈 공간은 전용 약 82평이며 달구벌대로변의 전면부쪽으로 전망 매우 좋습니다.",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794979866019_4lv4_KakaoTalk_20261118_141122445_04.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794979867884_aai9_KakaoTalk_20261118_141122445_05.jpg",
