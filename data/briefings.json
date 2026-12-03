@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796269042874,
+  "updatedAt": 1796269069471,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "달구벌대로 전용 100평 매매 매물 목록",
       "createdAt": "2026. 12. 03",
-      "updatedAt": 1796269043224,
+      "updatedAt": 1796269070047,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -299,8 +299,7 @@
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787614986075_pa7d_KakaoTalk_20250928_184733095_09.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787614987781_g28x_KakaoTalk_20250928_184733095_11.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787614989756_tell_KakaoTalk_20250928_184733095_13.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787614991512_2nez_KakaoTalk_20250928_184733095_15.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787614992854_hs7q_KakaoTalk_20250928_184733095_18.jpg"
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787614991512_2nez_KakaoTalk_20250928_184733095_15.jpg"
           ],
           "officialDocs": [
             {
