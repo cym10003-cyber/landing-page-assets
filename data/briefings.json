@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796266874533,
+  "updatedAt": 1796266966678,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "VIP 고객님 맞춤 매물 비교 브리핑",
       "createdAt": "2026. 12. 03",
-      "updatedAt": 1796266874936,
+      "updatedAt": 1796266967055,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -267,14 +267,14 @@
         {
           "itemId": "item_1796266874922_a5a2",
           "postId": "1787615008706",
-          "propNo": "1332",
-          "tradeType": "rent",
-          "title": "수성구 만촌동 무권리 달구벌대로 대형사무실 수성S큐브",
-          "address": "대구광역시 수성구 만촌동",
+          "propNo": "3",
+          "tradeType": "sale",
+          "title": "수성S큐브",
+          "address": "대구광역시 수성구 만촌동 1040-9번지",
           "currentFloor": "지상 9층",
           "totalFloor": "지하 1층~지상 13층",
           "floor": "지상 9층 / 총 지하 1층~지상 13층",
-          "area": "전용 약 159.05평",
+          "area": "전용 약 159.05평 (525.8㎡)",
           "deposit": 15000,
           "rent": 750,
           "rentVat": true,
@@ -291,7 +291,7 @@
             "즉시입주 가능",
             "대로변/코너"
           ],
-          "agentComment": "• 만촌동 달구벌대로 수성S큐브 대형평수 무권리 매물\n• 천장형냉난방기 8대 기본옵션 제공\n• 주차 70대, 고정주차 6대, 고객주차 1시간 무료",
+          "agentComment": "공급 약 214.35평\n(708.62㎡)\n전용 약 159.05평\n(525.8㎡)\n\n• 만촌동 달구벌대로 수성S큐브 대형평수 무권리 매물\n• 천장형냉난방기 8대 기본옵션 제공\n• 주차 70대, 고정주차 6대, 고객주차 1시간 무료",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787614982242_fqdv_KakaoTalk_20250928_184733095_05.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1787614983950_70mb_KakaoTalk_20250928_184733095_07.jpg",
@@ -303,10 +303,12 @@
           ],
           "officialDocs": [],
           "coordinates": [
-            35.858274400040806,
-            128.6466890573502
+            35.85836809867,
+            128.646638322923
           ],
-          "autoSyncPost": false
+          "autoSyncPost": false,
+          "_addressDirty": false,
+          "_lastGeocodedAddr": "대구광역시 수성구 만촌동 1040-9번지"
         }
       ]
     },
