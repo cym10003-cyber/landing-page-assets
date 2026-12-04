@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796357035406,
+  "updatedAt": 1796357084442,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "메타타워V 매물 브리핑 자료",
       "createdAt": "2026. 12. 04",
-      "updatedAt": 1796357034170,
+      "updatedAt": 1796357083113,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -143,7 +143,9 @@
             "역세권"
           ],
           "agentComment": "범어역 초역세권 메타타워V 매매자료입니다\n현재 공실은 2층, 10층인데 2층은 다음주에 피부과 계약예정입니다. \n10층 전용 약 109.3평이 있습니다. \n총 임대료수입은 보증금 12억9천만원, 월세 5891만원, 광고판 수익 1200만원, 중계기 수익 83만원, 공용관리비 2627만원입니다. 부가세별도금액입니다.",
-          "photos": [],
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@207219bd52a62d2c3cfd09a2cbad56d483f09879/images/post_img_1796357075464_ra40______2026_12_04_121641.png"
+          ],
           "coordinates": [
             35.861045320454,
             128.626006519713
