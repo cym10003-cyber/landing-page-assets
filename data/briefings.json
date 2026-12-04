@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796357088793,
+  "updatedAt": 1796357115074,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "메타타워V 매물 브리핑 자료",
       "createdAt": "2026. 12. 04",
-      "updatedAt": 1796357087602,
+      "updatedAt": 1796357113902,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -112,7 +112,7 @@
           "totalFloor": "지하 3층~지상 10층",
           "floor": "전층 (통건물) / 총 지하 3층~지상 10층",
           "area": "대지 · 연면적 아래 기재",
-          "deposit": 1290000,
+          "deposit": 129000,
           "rent": 7174,
           "rentVat": true,
           "managementFee": 2627,
