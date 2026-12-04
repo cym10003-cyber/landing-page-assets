@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796351239322,
+  "updatedAt": 1796353557009,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -77,11 +77,11 @@
   "briefings": [
     {
       "id": "br_mx89eiou",
-      "customerName": "건설근로자공제회 대구지사",
+      "customerName": "더불어민주당 대구광역시당",
       "customerPhone": "",
-      "title": "사무실 매물 리스트",
+      "title": "반월당 사무실 임대 매물 리스트",
       "createdAt": "2026. 12. 04",
-      "updatedAt": 1796346116170,
+      "updatedAt": 1796353555201,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -281,6 +281,60 @@
           },
           "_addressDirty": false,
           "_lastGeocodedAddr": "대구광역시 중구 덕산동 110번지"
+        },
+        {
+          "itemId": "item_1796353555173_to5p",
+          "postId": "1788505857186",
+          "propNo": "1701",
+          "tradeType": "rent",
+          "title": "대구중구사무실임대 송림빌딩 중구 남산동 무권리 시설완비 상가임대",
+          "address": "대구광역시 중구 남산동",
+          "currentFloor": "지상 5층",
+          "totalFloor": "지하 6층~지상 20층",
+          "floor": "지상 5층 / 총 지하 6층~지상 20층",
+          "area": "전용 약 78.54평",
+          "deposit": 0,
+          "rent": 532.8,
+          "rentVat": true,
+          "managementFee": 456.6,
+          "maintVat": true,
+          "premium": 0,
+          "premiumText": "무권리",
+          "salePrice": 0,
+          "badges": [
+            "주차 편함",
+            "엘리베이터 유",
+            "외부화장실",
+            "무권리",
+            "인테리어 완비",
+            "즉시입주 가능",
+            "대로변/코너"
+          ],
+          "agentComment": "• 임대료기준: 보증금 35만원, 월세 3.5만원, 관리비 3만원(공급면적 평당)\n• 대형법인의 경우 보증금이 면제됩니다.\n• 건물주 직영관리로 매우 깔끔하게 관리되고 있습니다.",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788505823417_bupt_KakaoTalk_20260429_155120769_03.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788505825369_u3zm_KakaoTalk_20260429_155120769_05.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788505827578_hls6_KakaoTalk_20260429_155120769_07.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788505829245_tts8_KakaoTalk_20260429_155120769_09.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788505830783_1vbm_KakaoTalk_20260429_155120769_12.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788505832356_47pt_KakaoTalk_20260429_155120769_14.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788505834060_y29b_KakaoTalk_20260429_155120769_16.jpg"
+          ],
+          "officialDocs": [],
+          "coordinates": [
+            35.865821633289556,
+            128.58881771564486
+          ],
+          "autoSyncPost": false,
+          "districtReport": {
+            "enabled": true,
+            "zone": "중구 남산동 · 반월당역 인근 · 지상 5층 · 78.54평",
+            "axis1": "지하철 접근: 반월당역(직선 약 420m · 도보 약 6분), 청라언덕역(직선 약 660m · 도보 약 10분). 주요 거점: 계산오거리 직선 약 170m. 인접 도로·노선: 달구벌대로·명덕로, 1·3호선 명덕역·2·3호선 청라언덕역·1·2호선 반월당역 인접. 확인된 접근 여건: 주차 편함 · 엘리베이터 유 · 대로변/코너.",
+            "axis2": "소재 권역: 대구 중구 남산동. 남산동 대단지 신축 아파트 주거지 및 반월당·명덕 교차 업무·근린 구역입니다.",
+            "axis3": "보증금 0원 / 월세 532.8만원(전용 평당 약 6.8만원) · 권리금 무권리. 규모·층수: 전용 약 78.54평 · 지상 5층 (총 지하 6층~지상 20층). 공용관리비: 월 456.6만원(부가세 별도). 확인 스펙: 주차 편함 · 엘리베이터 유 · 외부화장실 · 무권리 · 인테리어 완비 · 즉시입주 가능 · 대로변/코너.",
+            "axis4": "지상 5층 · 전용 약 78.54평 중대형 고층 호실 기준: 법인 사무실·지사, 전문 학원·어학원, 세무·법무·컨설팅 오피스, 스튜디오 등 엘리베이터 이용 목적방문 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          }
         }
       ]
     },
@@ -304,10 +358,10 @@
       "generalNote": "오늘 최가네부동산과 함께 현장에서 둘러보신 추천 매물 비교 리포트입니다. 매매 조건을 한눈에 비교해 보시고, 가장 마음에 드시는 1순위 매물을 선택해 주시면 세부 조건을 최우선으로 조율해 드리겠습니다.",
       "attachedMemoIds": [],
       "customerPicks": [],
-      "viewCount": 2,
-      "lastViewedAt": "12. 04. 11:27",
-      "lastViewedTs": 1796351239322,
-      "lastViewDevice": "모바일",
+      "viewCount": 1,
+      "lastViewedAt": "12. 04. 08:50",
+      "lastViewedTs": 1796341855798,
+      "lastViewDevice": "PC",
       "items": [
         {
           "itemId": "item_1796262646928_2m4j",
