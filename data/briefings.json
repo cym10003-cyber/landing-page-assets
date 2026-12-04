@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796373039285,
+  "updatedAt": 1796373149346,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -95,10 +95,10 @@
       "generalNote": "메타타워V 브리핑 자료입니다. 궁금하신 점 있으시면 편하게 연락주세요.",
       "attachedMemoIds": [],
       "customerPicks": [],
-      "viewCount": 5,
-      "lastViewedAt": "12. 04. 17:30",
-      "lastViewedTs": 1796373039285,
-      "lastViewDevice": "카톡(모바일)",
+      "viewCount": 6,
+      "lastViewedAt": "12. 04. 17:32",
+      "lastViewedTs": 1796373149346,
+      "lastViewDevice": "PC",
       "items": [
         {
           "itemId": "bldg_1796356043492",
