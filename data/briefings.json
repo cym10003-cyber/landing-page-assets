@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796358408755,
+  "updatedAt": 1796369521492,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "메타타워V 매물 브리핑 자료",
       "createdAt": "2026. 12. 04",
-      "updatedAt": 1796358218906,
+      "updatedAt": 1796369519388,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -144,7 +144,17 @@
           ],
           "agentComment": "범어역 초역세권 메타타워V 매매자료입니다.\n현재 공실은 2층, 10층인데 2층은 다음주에 피부과 계약예정입니다. \n10층 전용 약 109.3평이 남아 있습니다. \n총 임대료수입은 2층 피부과 임대료를 포함하여 \n보증금 12억9천만원, 월세 5891만원, 광고판 수익 1200만원, \n중계기 수익 83만원, 공용관리비 2627만원입니다. 부가세별도금액입니다.",
           "photos": [
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@207219bd52a62d2c3cfd09a2cbad56d483f09879/images/post_img_1796357075464_ra40______2026_12_04_121641.png"
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@79bb4b200dfc93200e1b1285951a6c4e086073ec/images/post_img_1796369451684_vdf4_KakaoTalk_20261204_161840013_03.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@0a449c02d5ca389dd7717c1ee4f14ee96f4cfc53/images/post_img_1796369454993_dbc4_KakaoTalk_20261204_161840013_04.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c0558942479c09ef2e0888e2ddb04f00ef93781c/images/post_img_1796369476575_78nz_KakaoTalk_20261204_161840013_14.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@77c324089926d214c4a7db7f8d72fc9ce1c8cb3f/images/post_img_1796369482991_hkam_KakaoTalk_20261204_161840013_19.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@5890083487a336a3f8c747b13dbf722bee39c756/images/post_img_1796369458064_z9yo_KakaoTalk_20261204_161840013_05.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@6650fbf155f32719b249203103a9df943b482a55/images/post_img_1796369460837_jzp0_KakaoTalk_20261204_161840013_06.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@566483a4b53f15d96dc68aa46ee2f637ba6df1d3/images/post_img_1796369463984_f5xl_KakaoTalk_20261204_161840013_07.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a49571057612b8d63a59646d87df5c187fc3eb5d/images/post_img_1796369468280_f5e3_KakaoTalk_20261204_161840013_08.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c84483efb7e55a68e5fac42ce679424ddd662d6e/images/post_img_1796369471263_1dzd_KakaoTalk_20261204_161840013_09.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@72a7875930261088b010f1e6954e238390c4a6ce/images/post_img_1796369474130_nnu7_KakaoTalk_20261204_161840013_10.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@be9741b13d34e87bb26fd957994d81cd2d64453b/images/post_img_1796369480021_1tsq_KakaoTalk_20261204_161840013_18.jpg"
           ],
           "coordinates": [
             35.861045320454,
