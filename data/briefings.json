@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796357084442,
+  "updatedAt": 1796357088793,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "메타타워V 매물 브리핑 자료",
       "createdAt": "2026. 12. 04",
-      "updatedAt": 1796357083113,
+      "updatedAt": 1796357087602,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
