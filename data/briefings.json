@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796355964194,
+  "updatedAt": 1796355967806,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "반월당 사무실 임대 매물 리스트",
       "createdAt": "2026. 12. 04",
-      "updatedAt": 1796355963090,
+      "updatedAt": 1796355966697,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
@@ -91,7 +91,7 @@
       "showYield": false,
       "showMap": true,
       "showDistrictReport": true,
-      "showSimulator": false,
+      "showSimulator": true,
       "generalNote": "",
       "attachedMemoIds": [],
       "customerPicks": [],
