@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796353654107,
+  "updatedAt": 1796353741089,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "반월당 사무실 임대 매물 리스트",
       "createdAt": "2026. 12. 04",
-      "updatedAt": 1796353653042,
+      "updatedAt": 1796353739932,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -250,7 +250,7 @@
             "대로변/코너",
             "1층 상가"
           ],
-          "agentComment": "• 공급면적 257.43평, 전용면적 115.89평\n• 임대료기준: 보증금 335,000원, 월세 33,500원, 관리비 28,500원(공급면적 평당)\n• 보증금 86,239,050원/월세 8,623,905원/관리비 7,336,755원\n• 주차 827대, 고정주차 5대(6대까지 해드림)\n\n다른 층 매물\n• 12층 공급 142.12평/전용 63.98평/보47,610,200원/월4,761,020원/관4,050,420원/고정주차 3대",
+          "agentComment": "• 공급면적 257.43평, 전용면적 115.89평\n• 임대료기준: 보증금 335,000원, 월세 33,500원, 관리비 28,500원(공급면적 평당)\n• 보증금 86,239,050원/월세 8,623,905원/관리비 7,336,755원\n• 주차 827대, 고정주차 5대(6대까지 해드림)\n• 엘리베이터 15대\n\n다른 층 매물\n• 12층 공급 142.12평/전용 63.98평/보47,610,200원/월4,761,020원/관4,050,420원/고정주차 3대",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ea26cb405ceaeea5ad45253d55130263209bee46/images/post_img_1796345191867_2a9y_KakaoTalk_20260313_093409423_04.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@629a8835ef5a1facb960313e3f4b3f9909af60ed/images/post_img_1796345193920_1oz4_KakaoTalk_20260313_093409423_05.jpg",
@@ -310,7 +310,7 @@
             "즉시입주 가능",
             "대로변/코너"
           ],
-          "agentComment": "• 임대료기준: 보증금 35만원, 월세 3.5만원, 관리비 3만원(공급면적 평당)\n• 대형법인의 경우 보증금이 면제됩니다.\n• 건물주 직영관리로 매우 깔끔하게 관리되고 있습니다.\n• 주차 204대, 고정주차 4대 제공, 고객주차 1시간 무료",
+          "agentComment": "• 임대료기준: 보증금 35만원, 월세 3.5만원, 관리비 3만원(공급면적 평당)\n• 대형법인의 경우 보증금이 면제됩니다.\n• 건물주 직영관리로 매우 깔끔하게 관리되고 있습니다.\n• 주차 204대, 고정주차 4대 제공, 고객주차 1시간 무료\n• 엘리베이터 7대",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788505823417_bupt_KakaoTalk_20260429_155120769_03.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788505825369_u3zm_KakaoTalk_20260429_155120769_05.jpg",
