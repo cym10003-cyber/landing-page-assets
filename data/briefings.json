@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796345327878,
+  "updatedAt": 1796345329009,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "사무실 매물 리스트",
       "createdAt": "2026. 12. 04",
-      "updatedAt": 1796345326950,
+      "updatedAt": 1796345328050,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -93,9 +93,7 @@
       "showDistrictReport": true,
       "showSimulator": false,
       "generalNote": "",
-      "attachedMemoIds": [
-        "memo_special_terms_rent"
-      ],
+      "attachedMemoIds": [],
       "customerPicks": [],
       "viewCount": 0,
       "lastViewedAt": "",
