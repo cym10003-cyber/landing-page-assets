@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796345329009,
+  "updatedAt": 1796345336556,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "사무실 매물 리스트",
       "createdAt": "2026. 12. 04",
-      "updatedAt": 1796345328050,
+      "updatedAt": 1796345335547,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -155,6 +155,66 @@
             "axis2": "소재 권역: 대구 중구 남산동. 남산동 대단지 신축 아파트 주거지 및 반월당·명덕 교차 업무·근린 구역입니다.",
             "axis3": "보증금 0원 / 월세 812.7만원(전용 평당 약 9.9만원) · 권리금 무권리. 규모·층수: 전용 약 82.05평 · 지상 15층 (총 지하 6층~지상 19층). 공용관리비: 월 510.3만원(부가세 별도). 확인 스펙: 주차 편함 · 엘리베이터 유 · 외부화장실 · 무권리 · 인테리어 완비 · 즉시입주 가능 · 대로변/코너.",
             "axis4": "지상 15층 · 전용 약 82.05평 중대형 고층 호실 기준: 법인 사무실·지사, 전문 학원·어학원, 세무·법무·컨설팅 오피스, 스튜디오 등 엘리베이터 이용 목적방문 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          }
+        },
+        {
+          "itemId": "item_1796345335531_6lb9",
+          "postId": "1796345283463",
+          "propNo": "1738",
+          "tradeType": "rent",
+          "title": "무권리 반월당역 주차편리 인테리어완비 삼성생명빌딩",
+          "address": "대구광역시 중구 덕산동",
+          "currentFloor": "지상 21층",
+          "totalFloor": "지하 7층~지상 24층",
+          "floor": "지상 21층 / 총 지하 7층~지상 24층",
+          "area": "전용 약 115.89평",
+          "deposit": 8623.9,
+          "rent": 862.3,
+          "rentVat": true,
+          "managementFee": 733.6,
+          "maintVat": true,
+          "premium": 0,
+          "premiumText": "무권리",
+          "salePrice": 0,
+          "badges": [
+            "주차 편함",
+            "엘리베이터 유",
+            "외부화장실",
+            "냉난방기 있음",
+            "무권리",
+            "인테리어 완비",
+            "즉시입주 가능",
+            "대로변/코너",
+            "1층 상가"
+          ],
+          "agentComment": "• 공급면적 257.43평, 전용면적 115.89평\n• 임대료기준: 보증금 335,000원, 월세 33,500원, 관리비 28,500원(공급면적 평당)\n• 보증금 86,239,050원/월세 8,623,905원/관리비 7,336,755원",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ea26cb405ceaeea5ad45253d55130263209bee46/images/post_img_1796345191867_2a9y_KakaoTalk_20260313_093409423_04.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@629a8835ef5a1facb960313e3f4b3f9909af60ed/images/post_img_1796345193920_1oz4_KakaoTalk_20260313_093409423_05.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@7ff167bee6c087cd5d7c3f9b00d0a7dee7b3b563/images/post_img_1796345195709_zo8l_KakaoTalk_20260313_093409423_07.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@762a9dea619841edeea73b5aea00aa9e8c52386c/images/post_img_1796345197061_h5qj_KakaoTalk_20260313_093409423_09.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@132b752b83eb404213cf0f7a1335c36359cf3318/images/post_img_1796345198571_0rkm_KakaoTalk_20260313_093409423_12.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@b5012406ffaa79a5573c964e76f9cb1627c79c80/images/post_img_1796345200731_fu3x_KakaoTalk_20260313_093409423_13.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@3d9204817a7596a1a7abd35143ba433b04996bf7/images/post_img_1796345202160_9hl6_KakaoTalk_20260313_093409423_19.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a4405c1a0643a0af21831afde5799b33fe314bb1/images/post_img_1796345204970_gwut_KakaoTalk_20260313_093409423_26.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e815fa1faa929412656ced3415ceac1c3363478f/images/post_img_1796345207946_hc89_KakaoTalk_20260313_093409423_27.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@137fb5a3cab78d0dfa5b1a86e92a7d678e0089ea/images/post_img_1796345209422_03h6_KakaoTalk_20260313_093409423_28.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a28cd5743436781dad7693d2040bf7eef76fe6a5/images/post_img_1796345218194_y270_KakaoTalk_20260313_093412483_03.jpg"
+          ],
+          "officialDocs": [],
+          "coordinates": [
+            35.866434597061335,
+            128.5931172966957
+          ],
+          "autoSyncPost": false,
+          "districtReport": {
+            "enabled": true,
+            "zone": "중구 덕산동 · 반월당역 인근 · 지상 21층 · 115.89평",
+            "axis1": "지하철 접근: 반월당역(직선 약 130m · 도보 약 2분), 중앙로역(직선 약 510m · 도보 약 8분). 인접 도로·노선: 달구벌대로·중앙대로·태평로 및 도시철도 1·2·3호선 환승 권역. 확인된 접근 여건: 주차 편함 · 엘리베이터 유 · 대로변/코너.",
+            "axis2": "소재 권역: 대구 중구 덕산동. 대구 도심 중심 상업·업무·의료 및 신축 주상복합 밀집 구역입니다.",
+            "axis3": "보증금 8,623.9만원 / 월세 862.3만원(전용 평당 약 7.4만원) · 권리금 무권리. 규모·층수: 전용 약 115.89평 · 지상 21층 (총 지하 7층~지상 24층). 공용관리비: 월 733.6만원(부가세 별도). 확인 스펙: 주차 편함 · 엘리베이터 유 · 외부화장실 · 냉난방기 있음 · 무권리 · 인테리어 완비 · 즉시입주 가능.",
+            "axis4": "지상 21층 · 전용 약 115.89평 대형 고층 호실 기준: 법인 본사·지사·기관 사옥, 금융·보험·컨설팅 지점, 대형 학원·교육센터, 중대형 병의원·클리닉 등 엘리베이터 접근 기반 업무·목적방문 시설 용도에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
           }
         }
