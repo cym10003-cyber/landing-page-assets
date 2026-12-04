@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796369684013,
+  "updatedAt": 1796369837801,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -565,7 +565,7 @@
       "customerPhone": "",
       "title": "달구벌대로 전용 100평 매매 매물 목록",
       "createdAt": "2026. 12. 03",
-      "updatedAt": 1796341339987,
+      "updatedAt": 1796369835934,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -614,16 +614,19 @@
           ],
           "agentComment": "• 현재 달구벌대로 쪽 전면부 전용 약 82평을 직접 사용 가능합니다.  \n• 최근 후면부 전용 약 100평 한화손해보험에서 임차계약하여 입주 준비중입니다.\n\n• 7층 전층 전용면적 약 182.21평 (602.356㎡), 공급면적 약 240.97평 (796.6188㎡)\n• 공용관리비 공급면적의 평당 1.1만원\n• 수성동3가 달구벌대로변 주차 편리한 수협G타워\n• 주차 71대, 고정주차 1대 제공, 엘리베이터 3대\n• 해당매물의 건물분 부가가치세는 별도 조건입니다. (토지분 면세, 건물 기준시가 비율에 해당하는 금액의 10%만 부과)",
           "photos": [
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794979866019_4lv4_KakaoTalk_20261118_141122445_04.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794979867884_aai9_KakaoTalk_20261118_141122445_05.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794979869806_z90l_KakaoTalk_20261118_141122445_06.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794979871533_jfxy_KakaoTalk_20261118_141122445_07.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794979873147_8f33_KakaoTalk_20261118_141122445_14.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794979875037_hmcv_KakaoTalk_20261118_141122445_15.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794979876977_av1a_KakaoTalk_20261118_141122445_16.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794979878426_iyu0_KakaoTalk_20261118_141122445_17.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794979879797_94wx_KakaoTalk_20261118_141122445_18.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794979881300_f3a2_KakaoTalk_20261118_141122445_19.jpg"
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@808c3c4da5a189013c3ccf1fdfd57f577ba6dc1d/images/post_img_1796369743825_adtz_KakaoTalk_20261204_161818658.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@56d3ed126a8003c58be344c67a52ea673666874b/images/post_img_1796369747808_ayw1_KakaoTalk_20261204_161818658_02.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@b76c05e9c102828d20678ac4543527dd52438a3f/images/post_img_1796369791152_sj0n_KakaoTalk_20261204_080028991_01.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a1ac86b84d8e674fcde9b71157305bceda3efc4b/images/post_img_1796369794833_x4mr_KakaoTalk_20261204_080028991_03.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@af03981d562d6bf699af41c8e418764079d1a3aa/images/post_img_1796369797836_fgkv_KakaoTalk_20261204_080028991_05.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c6e13f6a6e21f7839b85a220e29e1dba2841debe/images/post_img_1796369800964_z68i_KakaoTalk_20261204_080028991_06.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@2e6082c8c3009d71932d36e7a86bc887734dc464/images/post_img_1796369803785_n068_KakaoTalk_20261204_080028991_09.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c5b58ce70c34d83bca14312194ec96a9a2f02e45/images/post_img_1796369807007_af34_KakaoTalk_20261204_080028991_10.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@afe08e45cc1664f00ac98be0bd29521a8f8968f2/images/post_img_1796369810297_gx7w_KakaoTalk_20261204_080028991_13.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@069845d1034048f2e7ff3111c8504ffd1dd276a1/images/post_img_1796369813918_phut_KakaoTalk_20261204_080028991_14.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@b10f9a9c1bf7717745f33eb129dfc95ce91feef5/images/post_img_1796369817381_8zpy_KakaoTalk_20261204_080028991_16.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@5d7ff9ac8d79be17411c04345126bf1167a7795b/images/post_img_1796369820346_hrqn_KakaoTalk_20261204_080028991_19.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e3b405709bbc72421d270968b5b491b2055ce4ab/images/post_img_1796369823905_4cw2_KakaoTalk_20261204_080028991_20.jpg"
           ],
           "officialDocs": [
             {
@@ -669,7 +672,25 @@
             "axis3": "매매가 21억원(전용 평당 약 1,153만원). 직접 입주·사옥 활용 기준 · 예상 취득세(4.6%) 약 9,660만원. 규모·층수: 전용 약 182.21평 · 지상 7층 (총 지하 1층~지상 11층). 공용관리비: 월 121만원. 확인 스펙: 주차 편함 · 엘리베이터 유 · 무권리 · 즉시입주 가능 · 대로변/코너 · 외부화장실.",
             "axis4": "지상 7층 · 전용 약 182.21평 대형 고층 호실 기준: 법인 본사·지사·기관 사옥, 금융·보험·컨설팅 지점, 대형 학원·교육센터, 중대형 병의원·클리닉 등 엘리베이터 접근 기반 업무·목적방문 시설 용도에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": true
-          }
+          },
+          "buildingSpec": {
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false
         },
         {
           "itemId": "item_1796266098614_0zvf",
@@ -770,7 +791,25 @@
             "axis3": "매매가 25억 1,000만원(전용 평당 약 2,468만원). 직접 입주·사옥 활용 기준(임대 승계 없음) · 예상 취득세(4.6%) 약 1억 1,546만원. 규모·층수: 전용 약 101.69평 · 지상 12층 (총 지하 1층~지상 23층). 공용관리비: 월 233만원. 확인 스펙: 주차 편함 · 엘리베이터 유 · 외부화장실 · 냉난방기 있음 · 무권리 · 인테리어 완비 · 즉시입주 가능.",
             "axis4": "지상 12층 · 전용 약 101.69평 대형 고층 호실 기준: 중대형 병의원·전문 클리닉·검진센터, 법인 본사·지사·기관 사옥, 금융·보험·컨설팅 지점, 대형 학원·교육센터 등 엘리베이터 접근 기반 업무·목적방문 시설 용도에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
-          }
+          },
+          "buildingSpec": {
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false
         },
         {
           "itemId": "item_1796266874922_a5a2",
@@ -888,7 +927,25 @@
             "axis3": "매매가 23억원(전용 평당 약 1,446만원). 직접 입주·사옥 활용 기준(임대 승계 없음) · 예상 취득세(4.6%) 약 1억 580만원. 규모·층수: 전용 약 159.05평 · 지상 9층 (총 지하 1층~지상 13층). 공용관리비: 월 182.1만원. 확인 스펙: 주차 편함 · 엘리베이터 유 · 냉난방기 있음 · 무권리 · 즉시입주 가능 · 대로변/코너 · 내부화장실.",
             "axis4": "지상 9층 · 전용 약 159.05평 대형 고층 호실 기준: 법인 본사·지사·기관 사옥, 금융·보험·컨설팅 지점, 대형 학원·교육센터, 중대형 병의원·클리닉 등 엘리베이터 접근 기반 업무·목적방문 시설 용도에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
-          }
+          },
+          "buildingSpec": {
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false
         }
       ]
     },
