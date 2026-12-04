@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796355969997,
+  "updatedAt": 1796357034595,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -75,6 +75,143 @@
     }
   ],
   "briefings": [
+    {
+      "id": "br_mx8fzk3h",
+      "customerName": "더불어민주당 대구광역시당",
+      "customerPhone": "",
+      "title": "메타타워V 매물 브리핑 자료",
+      "createdAt": "2026. 12. 04",
+      "updatedAt": 1796357033092,
+      "expiresAt": "",
+      "blindAddress": false,
+      "showComparisonTable": true,
+      "showMonthlyCost": false,
+      "includeVat": false,
+      "includeMaintVat": false,
+      "showYield": true,
+      "showMap": true,
+      "showDistrictReport": true,
+      "showSimulator": true,
+      "generalNote": "오늘 최가네부동산과 함께 현장에서 둘러보신 추천 매물 비교 리포트입니다. 초기 필요자금과 임대·매매 조건을 한눈에 비교해 보시고, 가장 마음에 드시는 1순위 매물을 선택해 주시면 렌트프리 및 세부 조건을 최우선으로 조율해 드리겠습니다.",
+      "attachedMemoIds": [
+        "memo_special_terms_rent"
+      ],
+      "customerPicks": [],
+      "viewCount": 0,
+      "lastViewedAt": "",
+      "lastViewedTs": 0,
+      "lastViewDevice": "",
+      "items": [
+        {
+          "itemId": "bldg_1796356043492",
+          "postId": "",
+          "propNo": "1",
+          "tradeType": "sale",
+          "isBuilding": true,
+          "title": "메타타워V",
+          "address": "대구광역시 수성구 범어동 43-8",
+          "currentFloor": "전층 (통건물)",
+          "totalFloor": "지하 3층~지상 10층",
+          "floor": "전층 (통건물) / 총 지하 3층~지상 10층",
+          "area": "대지 · 연면적 아래 기재",
+          "deposit": 1290000,
+          "rent": 7174,
+          "rentVat": true,
+          "managementFee": 2627,
+          "maintVat": true,
+          "premium": 0,
+          "premiumText": "무권리",
+          "salePrice": 2750000,
+          "buildingSpec": {
+            "landArea": "883.4",
+            "buildingArea": "652.96",
+            "grossFloorArea": "6467.07",
+            "zoning": "일반상업지역",
+            "landCategory": "대(垈)",
+            "roadAccess": "",
+            "bcrFar": "건폐율 약 73.91% / 용적률(연면적비) 약 522.82%",
+            "mainUseStructure": "근린생활시설·업무시설 / S.R.C",
+            "approvalDate": "1994.09.17",
+            "parkingInfo": "총 73대(자주식 25대, 기계식 48대)",
+            "elevatorInfo": "승용 2대",
+            "officialLandPrice": "",
+            "direction": "동향",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "badges": [
+            "엘리베이터 유",
+            "대로변/코너",
+            "역세권"
+          ],
+          "agentComment": "범어역 초역세권 메타타워V 매매자료입니다\n현재 공실은 2층, 10층인데 2층은 다음주에 피부과 계약예정입니다. \n10층 전용 약 109.3평이 있습니다. \n총 임대료수입은 보증금 12억9천만원, 월세 5891만원, 광고판 수익 1200만원, 중계기 수익 83만원, 공용관리비 2627만원입니다. 부가세별도금액입니다.",
+          "photos": [],
+          "coordinates": [
+            35.861045320454,
+            128.626006519713
+          ],
+          "autoSyncPost": false,
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 범어동 · 범어역 인근 · 대지 267.23평 · 연면적 1956.28평 · 지하 3층~지상 10층",
+            "axis1": "지하철 접근: 범어역(직선 약 250m · 도보 약 4분), 수성구청역(직선 약 510m · 도보 약 8분). 인접 도로·노선: 달구벌대로·동대구로, 대구도시철도 2호선 범어역·수성구청역 라인. 건물 설비: 주차 총 73대(자주식 25대, 기계식 48대) · 승강기 승용 2대.",
+            "axis2": "소재 권역: 대구 수성구 범어동. 용도지역: 일반상업지역 (지목: 대(垈)). 대구지방법원·대구지방검찰청 법조타운, 수성구청, 범어네거리 금융·업무·의료 빌딩가 및 범어동 주거·학원 밀집 구역이 인접해 있습니다.",
+            "axis3": "매매가 275억원(대지 평당 약 10,291만원 · 연면적 평당 약 1,406만원). 임대 현황: 보증금 13억 1,000만원 / 월세 7,174만원 (실투자금 261억 9,000만원 · 연 수익률 약 3.29%). 건축물 제원: 대지 883.4 · 건축 652.96 · 연면적 6467.07 · 규모 지하 3층~지상 10층 · 사용승인 1994.09.17 · 건폐/용적 건폐율 약 73.91% / 용적률(연면적비) 약 522.82%. 공용관리비: 월 2,627만원(부가세 별도). 확인 스펙: 엘리베이터 유 · 대로변/코너.",
+            "axis4": "단독·통건물(대지 약 267.23평 · 연면적 약 1956.28평 · 지하 3층~지상 10층) 기준: 기업·법인 단독 사옥, 층별 복합 임대수익 운영(저층 근린상가 + 상층부 오피스·병의원·학원), 사옥 겸 일부 층 임대 운용 등 건물 전체 활용 목적에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "_lastGeocodedAddr": "대구광역시 수성구 범어동 43-8",
+          "_addressDirty": false,
+          "officialDocs": [
+            {
+              "id": "doc_1796356965606_ccc4",
+              "docType": "건축물대장",
+              "fileName": "범어동 43-8 메타타워5.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@1452d9d1a2dbc23c180cc285cd80abdce067c438/docs/official_pdf_1796356954564_2l5x.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@9b5ed23e4c64977a52baafa40c8f8704c2a817e6/images/post_img_1796356957254_o54w_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@dc2df1207a756020f359c934ad23b5cd21f62310/images/post_img_1796356959629_rwgt_page_2.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@2ee7e3b52d88c894b5cdb680d46325f4e6f0f2f2/images/post_img_1796356961662_l6k1_page_3.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@33eff74b222b0c7a544b51cfcae877c43fb4ed33/images/post_img_1796356963379_boq6_page_4.png"
+              ],
+              "pageCount": 4,
+              "uploadedAt": 1796356965606
+            },
+            {
+              "id": "doc_1796356976093_abaz",
+              "docType": "토지대장",
+              "fileName": "범어동 43-8 메타타워5 토지대장.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@29b35a462d4779a8adc29504b5ce4ae287248919/docs/official_pdf_1796356970949_o740.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@44729e4dcc26099599948e17f01ff65dfadf1257/images/post_img_1796356974333_6xbv_page_1.png"
+              ],
+              "pageCount": 1,
+              "uploadedAt": 1796356976093
+            },
+            {
+              "id": "doc_1796357013785_f34v",
+              "docType": "도면",
+              "fileName": "2603_메타타워5_배치도,평면도(현황도면).pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@d06017a9bf722e531ce5007a9d2feb24841ea7d5/docs/official_pdf_1796356984733_3iwp.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@addbab5defaab6380bb1d4e0e28873ad5cc16963/images/post_img_1796356989020_kydv_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@aa1e4e1b14083b729c1c6af788907c416a4b431d/images/post_img_1796356992155_3yw4_page_2.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@bc6e31c83c8841f5d4c93b89f5b549c6a0603c79/images/post_img_1796356994227_nhpl_page_3.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@14e9f982794dd3baeca4ff5438603dbfcdf7b45d/images/post_img_1796356995717_2yi0_page_4.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e946dece3988f8c86812d7c65cba55d551602322/images/post_img_1796356998071_y13d_page_5.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c067ecc2c975908ad5098729f965bb116699550b/images/post_img_1796356999690_rnhz_page_6.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a636c33d7075a19b0b9348ff7cd86883201ec620/images/post_img_1796357005087_cqpa_page_7.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@f3f3282903a2a919a4f145e19302cffe1b87ba52/images/post_img_1796357007205_adpk_page_8.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e9742dcb5ccdfe05d90273bd9a833feb08a88007/images/post_img_1796357009439_mvxz_page_9.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@2232bc331ccaaee7ba4606eea6f7370520370ca0/images/post_img_1796357011669_7vtu_page_10.png"
+              ],
+              "pageCount": 10,
+              "uploadedAt": 1796357013785
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "br_mx89eiou",
       "customerName": "더불어민주당 대구광역시당",
