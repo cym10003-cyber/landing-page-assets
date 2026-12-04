@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796369528890,
+  "updatedAt": 1796369684013,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "메타타워V 매물 브리핑 자료",
       "createdAt": "2026. 12. 04",
-      "updatedAt": 1796369527492,
+      "updatedAt": 1796369682504,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -92,7 +92,7 @@
       "showMap": true,
       "showDistrictReport": true,
       "showSimulator": true,
-      "generalNote": "오늘 최가네부동산과 함께 현장에서 둘러보신 추천 매물 비교 리포트입니다. 초기 필요자금과 임대·매매 조건을 한눈에 비교해 보시고, 가장 마음에 드시는 1순위 매물을 선택해 주시면 렌트프리 및 세부 조건을 최우선으로 조율해 드리겠습니다.",
+      "generalNote": "메타타워V 브리핑 자료입니다. 궁금하신 점 있으시면 편하게 연락주세요.",
       "attachedMemoIds": [],
       "customerPicks": [],
       "viewCount": 2,
