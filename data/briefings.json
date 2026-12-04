@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796357938162,
+  "updatedAt": 1796357993572,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "메타타워V 매물 브리핑 자료",
       "createdAt": "2026. 12. 04",
-      "updatedAt": 1796357936862,
+      "updatedAt": 1796357991994,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -126,7 +126,7 @@
             "grossFloorArea": "6467.07",
             "zoning": "일반상업지역",
             "landCategory": "대(垈)",
-            "roadAccess": "",
+            "roadAccess": "70m x 10m 코너",
             "bcrFar": "건폐율 약 73.91% / 용적률(연면적비) 약 522.82%",
             "mainUseStructure": "근린생활시설·업무시설 / 철골철근콘크리트구조",
             "approvalDate": "1994.09.17",
