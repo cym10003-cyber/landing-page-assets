@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796341855798,
+  "updatedAt": 1796345026736,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -75,6 +75,94 @@
     }
   ],
   "briefings": [
+    {
+      "id": "br_mx89eiou",
+      "customerName": "건설근로자공제회 대구지사",
+      "customerPhone": "",
+      "title": "사무실 매물 리스트",
+      "createdAt": "2026. 12. 04",
+      "updatedAt": 1796345025736,
+      "expiresAt": "",
+      "blindAddress": false,
+      "showComparisonTable": true,
+      "showMonthlyCost": true,
+      "includeVat": true,
+      "includeMaintVat": false,
+      "showYield": false,
+      "showMap": true,
+      "showDistrictReport": true,
+      "showSimulator": false,
+      "generalNote": "",
+      "attachedMemoIds": [
+        "memo_doc_rent",
+        "memo_special_terms_rent"
+      ],
+      "customerPicks": [],
+      "viewCount": 0,
+      "lastViewedAt": "",
+      "lastViewedTs": 0,
+      "lastViewDevice": "",
+      "items": [
+        {
+          "itemId": "item_1796345025719_bmg0",
+          "postId": "1795395073187",
+          "propNo": "1814",
+          "tradeType": "rent",
+          "title": "중구 반월당역 초역세권 동양생명빌딩 업무시설 고정주차 3대 인테리어완비",
+          "address": "대구광역시 중구 남산동",
+          "currentFloor": "지상 15층",
+          "totalFloor": "지하 6층~지상 19층",
+          "floor": "지상 15층 / 총 지하 6층~지상 19층",
+          "area": "전용 약 82.05평",
+          "deposit": 0,
+          "rent": 812.7,
+          "rentVat": true,
+          "managementFee": 510.3,
+          "maintVat": true,
+          "premium": 0,
+          "premiumText": "무권리",
+          "salePrice": 0,
+          "badges": [
+            "주차 편함",
+            "엘리베이터 유",
+            "외부화장실",
+            "무권리",
+            "인테리어 완비",
+            "즉시입주 가능",
+            "대로변/코너",
+            "역세권"
+          ],
+          "agentComment": "• 계약면적 : 약 189.02평, 전용면적 : 약 82.05평\n• 임대료기준: 보증금 350,000원,월세 43,000원,공용관리비 27,000원(계약면적 평당)\n• 대형법인의 경우 보증금이 면제되며, 개인 및 중소업체는 보증금이 있습니다.",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1795394986763_kppj_KakaoTalk_20260602_083138948_28.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1795394988600_o6xw_KakaoTalk_20260602_083152263_06.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1795394990348_ncae_KakaoTalk_20260602_083138948_12.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1795394991809_5cxe_KakaoTalk_20260602_083138948_13.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1795394993336_fgev_KakaoTalk_20260602_083138948_15.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1795394994963_tp81_KakaoTalk_20260602_083138948_17.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1795394996186_a4vl_KakaoTalk_20260602_083138948_19.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1795394998340_zh6i_KakaoTalk_20260602_083138948_21.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1795395000001_cuhh_KakaoTalk_20260602_083138948_22.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1795395001626_y9g1_KakaoTalk_20260602_083138948_25.jpg"
+          ],
+          "officialDocs": [],
+          "coordinates": [
+            35.86537820973336,
+            128.59203636646274
+          ],
+          "autoSyncPost": false,
+          "districtReport": {
+            "enabled": true,
+            "zone": "중구 남산동 · 반월당역 인근 · 지상 15층 · 82.05평",
+            "axis1": "지하철 접근: 반월당역(직선 약 120m · 도보 약 2분), 중앙로역(직선 약 660m · 도보 약 10분). 인접 도로·노선: 달구벌대로·명덕로, 1·3호선 명덕역·2·3호선 청라언덕역·1·2호선 반월당역 인접. 확인된 접근 여건: 주차 편함 · 엘리베이터 유 · 대로변/코너 · 역세권.",
+            "axis2": "소재 권역: 대구 중구 남산동. 남산동 대단지 신축 아파트 주거지 및 반월당·명덕 교차 업무·근린 구역입니다.",
+            "axis3": "보증금 0원 / 월세 812.7만원(전용 평당 약 9.9만원) · 권리금 무권리. 규모·층수: 전용 약 82.05평 · 지상 15층 (총 지하 6층~지상 19층). 공용관리비: 월 510.3만원(부가세 별도). 확인 스펙: 주차 편함 · 엘리베이터 유 · 외부화장실 · 무권리 · 인테리어 완비 · 즉시입주 가능 · 대로변/코너.",
+            "axis4": "지상 15층 · 전용 약 82.05평 중대형 고층 호실 기준: 법인 사무실·지사, 전문 학원·어학원, 세무·법무·컨설팅 오피스, 스튜디오 등 엘리베이터 이용 목적방문 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          }
+        }
+      ]
+    },
     {
       "id": "br_mx6w9xqi",
       "customerName": "더불어민주당 대구광역시당",
