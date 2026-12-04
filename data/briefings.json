@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796353557009,
+  "updatedAt": 1796353634997,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "반월당 사무실 임대 매물 리스트",
       "createdAt": "2026. 12. 04",
-      "updatedAt": 1796353555201,
+      "updatedAt": 1796353633706,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -285,10 +285,10 @@
         {
           "itemId": "item_1796353555173_to5p",
           "postId": "1788505857186",
-          "propNo": "1701",
+          "propNo": "",
           "tradeType": "rent",
-          "title": "대구중구사무실임대 송림빌딩 중구 남산동 무권리 시설완비 상가임대",
-          "address": "대구광역시 중구 남산동",
+          "title": "송림빌딩 5층",
+          "address": "대구광역시 중구 남산동 375번지",
           "currentFloor": "지상 5층",
           "totalFloor": "지하 6층~지상 20층",
           "floor": "지상 5층 / 총 지하 6층~지상 20층",
@@ -310,7 +310,7 @@
             "즉시입주 가능",
             "대로변/코너"
           ],
-          "agentComment": "• 임대료기준: 보증금 35만원, 월세 3.5만원, 관리비 3만원(공급면적 평당)\n• 대형법인의 경우 보증금이 면제됩니다.\n• 건물주 직영관리로 매우 깔끔하게 관리되고 있습니다.",
+          "agentComment": "• 임대료기준: 보증금 35만원, 월세 3.5만원, 관리비 3만원(공급면적 평당)\n• 대형법인의 경우 보증금이 면제됩니다.\n• 건물주 직영관리로 매우 깔끔하게 관리되고 있습니다.\n• 주차 204대, 고정주차 4대 제공, 고객주차 1시간 무료",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788505823417_bupt_KakaoTalk_20260429_155120769_03.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788505825369_u3zm_KakaoTalk_20260429_155120769_05.jpg",
@@ -322,8 +322,8 @@
           ],
           "officialDocs": [],
           "coordinates": [
-            35.865821633289556,
-            128.58881771564486
+            35.865885576171,
+            128.588614346734
           ],
           "autoSyncPost": false,
           "districtReport": {
@@ -334,7 +334,9 @@
             "axis3": "보증금 0원 / 월세 532.8만원(전용 평당 약 6.8만원) · 권리금 무권리. 규모·층수: 전용 약 78.54평 · 지상 5층 (총 지하 6층~지상 20층). 공용관리비: 월 456.6만원(부가세 별도). 확인 스펙: 주차 편함 · 엘리베이터 유 · 외부화장실 · 무권리 · 인테리어 완비 · 즉시입주 가능 · 대로변/코너.",
             "axis4": "지상 5층 · 전용 약 78.54평 중대형 고층 호실 기준: 법인 사무실·지사, 전문 학원·어학원, 세무·법무·컨설팅 오피스, 스튜디오 등 엘리베이터 이용 목적방문 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
-          }
+          },
+          "_addressDirty": false,
+          "_lastGeocodedAddr": "대구광역시 중구 남산동 375번지"
         }
       ]
     },
