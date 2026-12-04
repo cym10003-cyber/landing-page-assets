@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796353741089,
+  "updatedAt": 1796355959352,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,12 +81,12 @@
       "customerPhone": "",
       "title": "반월당 사무실 임대 매물 리스트",
       "createdAt": "2026. 12. 04",
-      "updatedAt": 1796353739932,
+      "updatedAt": 1796355958248,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
       "showMonthlyCost": true,
-      "includeVat": true,
+      "includeVat": false,
       "includeMaintVat": false,
       "showYield": false,
       "showMap": true,
@@ -158,7 +158,25 @@
             "manualEdited": false
           },
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 중구 남산동 936-1번지"
+          "_lastGeocodedAddr": "대구광역시 중구 남산동 936-1번지",
+          "buildingSpec": {
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false
         },
         {
           "itemId": "item_1796345763637_eg06",
@@ -218,7 +236,25 @@
             "manualEdited": false
           },
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 중구 남산동 936-1번지"
+          "_lastGeocodedAddr": "대구광역시 중구 남산동 936-1번지",
+          "buildingSpec": {
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false
         },
         {
           "itemId": "item_1796345770746_gebp",
@@ -280,7 +316,25 @@
             "manualEdited": false
           },
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 중구 덕산동 110번지"
+          "_lastGeocodedAddr": "대구광역시 중구 덕산동 110번지",
+          "buildingSpec": {
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false
         },
         {
           "itemId": "item_1796353555173_to5p",
@@ -336,7 +390,25 @@
             "manualEdited": false
           },
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 중구 남산동 375번지"
+          "_lastGeocodedAddr": "대구광역시 중구 남산동 375번지",
+          "buildingSpec": {
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false
         }
       ]
     },
