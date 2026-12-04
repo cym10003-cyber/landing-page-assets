@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796358236178,
+  "updatedAt": 1796358408755,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -95,10 +95,10 @@
       "generalNote": "오늘 최가네부동산과 함께 현장에서 둘러보신 추천 매물 비교 리포트입니다. 초기 필요자금과 임대·매매 조건을 한눈에 비교해 보시고, 가장 마음에 드시는 1순위 매물을 선택해 주시면 렌트프리 및 세부 조건을 최우선으로 조율해 드리겠습니다.",
       "attachedMemoIds": [],
       "customerPicks": [],
-      "viewCount": 1,
-      "lastViewedAt": "12. 04. 13:23",
-      "lastViewedTs": 1796358236178,
-      "lastViewDevice": "PC",
+      "viewCount": 2,
+      "lastViewedAt": "12. 04. 13:26",
+      "lastViewedTs": 1796358408755,
+      "lastViewDevice": "카톡(모바일)",
       "items": [
         {
           "itemId": "bldg_1796356043492",
