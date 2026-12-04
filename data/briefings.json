@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796371065091,
+  "updatedAt": 1796371186772,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -565,7 +565,7 @@
       "customerPhone": "",
       "title": "달구벌대로 전용 100평 매매 매물 목록",
       "createdAt": "2026. 12. 03",
-      "updatedAt": 1796371063867,
+      "updatedAt": 1796371185144,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
