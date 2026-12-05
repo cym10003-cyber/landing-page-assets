@@ -5222,10 +5222,10 @@
         "네이버||1783999497103": 1
       },
       "inquiries": {
-        "call": 0,
+        "call": 1,
         "kakao": 0,
         "callback": 0,
-        "total": 0
+        "total": 1
       }
     }
   },
@@ -9139,11 +9139,11 @@
   "todayDate": "2026-12-05",
   "todayUniqueVisitors": 9,
   "inquiries": {
-    "call": 0,
+    "call": 1,
     "kakao": 1,
     "sms": 0,
     "callback": 1,
-    "total": 2
+    "total": 3
   },
   "postInquiries": {
     "1793769183620": {
@@ -9165,9 +9165,28 @@
       "title": "대구 수성구 범어동 무권리 시설완비 사무실 삼희빌딩 매물번호:1065",
       "propNumber": "1065",
       "lastAt": 1795995715770
+    },
+    "1783999497103": {
+      "call": 1,
+      "kakao": 0,
+      "sms": 0,
+      "callback": 0,
+      "total": 1,
+      "title": "대구 수성구 신매동 무권리 상가 임대 신매역 인근 매물번호:1509",
+      "propNumber": "1509",
+      "lastAt": 1796454739705
     }
   },
   "recentInquiries": [
+    {
+      "channel": "call",
+      "postId": "1783999497103",
+      "propNumber": "1509",
+      "title": "대구 수성구 신매동 무권리 상가 임대 신매역 인근 매물번호:1509",
+      "device": "mobile",
+      "timestamp": 1796454739706,
+      "date": "2026. 12. 5. 오후 4:12:19"
+    },
     {
       "channel": "kakao",
       "postId": "1783904094030",
