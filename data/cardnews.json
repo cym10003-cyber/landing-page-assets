@@ -1,0 +1,406 @@
+{
+  "updatedAt": 1796548021497,
+  "items": [
+    {
+      "projectId": "cn_1796548021494_imoh",
+      "projectName": "[#1820] 대구 수성구 시지동 1~3층 단독 통건물 사옥",
+      "postId": "1795674625976",
+      "listingNo": "1820",
+      "coverThumb": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@f971ad8f348a533562600b8e89df6e8ce497642e/images/post_img_1795671821629_w68t_KakaoTalk_20261124_154532858_01.jpg",
+      "updatedAt": 1796548021494,
+      "data": {
+        "id": "1795674625976",
+        "listingNo": "1820",
+        "title": "대구상가임대 사옥 통건물 달구벌대로 수성구 시지동 고산역 초역세권 주차 8대 시설완비 대구사무실임대 매물번호:1820",
+        "date": "2026. 11. 26",
+        "isSale": false,
+        "relatedUsed": [
+          "bathroom(#5563)",
+          "exterior(#5563)",
+          "parking(#5563)"
+        ],
+        "gallery": [
+          {
+            "alt": "KakaoTalk_20261124_154532858_01",
+            "url": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@f971ad8f348a533562600b8e89df6e8ce497642e/images/post_img_1795671821629_w68t_KakaoTalk_20261124_154532858_01.jpg",
+            "fname": "post_img_1795671821629_w68t_KakaoTalk_20261124_154532858_01.jpg",
+            "fromListing": "5563",
+            "tag": "외관 (#5563)"
+          },
+          {
+            "alt": "KakaoTalk_20261124_154532858_10",
+            "url": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e730c70ca39c93c7f6ae6baf7d204b83dc35fa82/images/post_img_1795671827439_jcdl_KakaoTalk_20261124_154532858_10.jpg",
+            "fname": "post_img_1795671827439_jcdl_KakaoTalk_20261124_154532858_10.jpg",
+            "fromListing": "5563",
+            "tag": "주차장 (#5563)"
+          },
+          {
+            "alt": "KakaoTalk_20261124_154609531_02",
+            "url": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@04e196ab0959e39632b566e3ed44c2aea47014d2/images/post_img_1795671807307_e5hb_KakaoTalk_20261124_154609531_02.jpg",
+            "fname": "post_img_1795671807307_e5hb_KakaoTalk_20261124_154609531_02.jpg",
+            "fromListing": "5563",
+            "tag": "화장실 (#5563)"
+          },
+          {
+            "alt": "KakaoTalk_20261124_154532858_14",
+            "url": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@806e2351a647e1615b0f4df655b5e61bdbcdb375/images/post_img_1795674474047_b4g1_KakaoTalk_20261124_154532858_14.jpg",
+            "fname": "post_img_1795674474047_b4g1_KakaoTalk_20261124_154532858_14.jpg",
+            "tag": "매물 사진 #1"
+          },
+          {
+            "alt": "KakaoTalk_20261124_154532858_16",
+            "url": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@647b3729f5f8e7fc671aba8ff41b534136546228/images/post_img_1795674475946_oo5j_KakaoTalk_20261124_154532858_16.jpg",
+            "fname": "post_img_1795674475946_oo5j_KakaoTalk_20261124_154532858_16.jpg",
+            "tag": "매물 사진 #2"
+          },
+          {
+            "alt": "KakaoTalk_20261124_154532858_18",
+            "url": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ba2a60298d8fd11d8d04fb257d4b6330042156e2/images/post_img_1795674477343_wpr4_KakaoTalk_20261124_154532858_18.jpg",
+            "fname": "post_img_1795674477343_wpr4_KakaoTalk_20261124_154532858_18.jpg",
+            "tag": "매물 사진 #3"
+          },
+          {
+            "alt": "KakaoTalk_20261124_154532858_19",
+            "url": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@828eb4db39ffcafda4191c918d7901bf06eb6106/images/post_img_1795674479034_yg1u_KakaoTalk_20261124_154532858_19.jpg",
+            "fname": "post_img_1795674479034_yg1u_KakaoTalk_20261124_154532858_19.jpg",
+            "tag": "매물 사진 #4"
+          },
+          {
+            "alt": "KakaoTalk_20261124_154532858_20",
+            "url": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@baea5f32887ed11ec078e817c9f2accfb6a01231/images/post_img_1795674480819_0x7b_KakaoTalk_20261124_154532858_20.jpg",
+            "fname": "post_img_1795674480819_0x7b_KakaoTalk_20261124_154532858_20.jpg",
+            "tag": "매물 사진 #5"
+          },
+          {
+            "alt": "KakaoTalk_20261124_154532858_22",
+            "url": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@507a40a4a68238b4deca87acaf59b1ec83fee39a/images/post_img_1795674482081_nqgk_KakaoTalk_20261124_154532858_22.jpg",
+            "fname": "post_img_1795674482081_nqgk_KakaoTalk_20261124_154532858_22.jpg",
+            "tag": "매물 사진 #6"
+          },
+          {
+            "alt": "KakaoTalk_20261124_154532858_23",
+            "url": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e7c0b5c8aa0984f7d9a058b6005723edf8bb1528/images/post_img_1795674483547_f7ux_KakaoTalk_20261124_154532858_23.jpg",
+            "fname": "post_img_1795674483547_f7ux_KakaoTalk_20261124_154532858_23.jpg",
+            "tag": "매물 사진 #7"
+          },
+          {
+            "alt": "KakaoTalk_20261124_154609531_04",
+            "url": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@4fa9a220380cdaeb86df8200aebd07cfb726ed85/images/post_img_1795674485440_hcrk_KakaoTalk_20261124_154609531_04.jpg",
+            "fname": "post_img_1795674485440_hcrk_KakaoTalk_20261124_154609531_04.jpg",
+            "tag": "매물 사진 #8"
+          },
+          {
+            "alt": "KakaoTalk_20261124_154609531_08",
+            "url": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@17de201df4afe2d159dd1d8bb0077210a63f5fc8/images/post_img_1795674486690_kkk9_KakaoTalk_20261124_154609531_08.jpg",
+            "fname": "post_img_1795674486690_kkk9_KakaoTalk_20261124_154609531_08.jpg",
+            "tag": "매물 사진 #9"
+          },
+          {
+            "alt": "KakaoTalk_20261124_154609531_11",
+            "url": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@adb0e9fa6e3e409a52e0057266fb9345091f4874/images/post_img_1795674488539_4v5p_KakaoTalk_20261124_154609531_11.jpg",
+            "fname": "post_img_1795674488539_4v5p_KakaoTalk_20261124_154609531_11.jpg",
+            "tag": "매물 사진 #10"
+          },
+          {
+            "alt": "KakaoTalk_20261124_154609531_14",
+            "url": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@4afae36e424cbe716df84f2e082c8d2e3a539e31/images/post_img_1795674490067_ic3w_KakaoTalk_20261124_154609531_14.jpg",
+            "fname": "post_img_1795674490067_ic3w_KakaoTalk_20261124_154609531_14.jpg",
+            "tag": "매물 사진 #11"
+          },
+          {
+            "alt": "KakaoTalk_20261124_154609531_16",
+            "url": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@772ee20ab5c64b94a5ec9ec349b9fa4a77439c2c/images/post_img_1795674491608_5rz5_KakaoTalk_20261124_154609531_16.jpg",
+            "fname": "post_img_1795674491608_5rz5_KakaoTalk_20261124_154609531_16.jpg",
+            "tag": "매물 사진 #12"
+          },
+          {
+            "alt": "KakaoTalk_20261124_154609531_20",
+            "url": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@f7bcbe841e389b2f1301037a24d69f4b966c47c1/images/post_img_1795674492925_jzpj_KakaoTalk_20261124_154609531_20.jpg",
+            "fname": "post_img_1795674492925_jzpj_KakaoTalk_20261124_154609531_20.jpg",
+            "tag": "매물 사진 #13"
+          },
+          {
+            "alt": "KakaoTalk_20261124_154609531_22",
+            "url": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@b0e329cfc368b77b2dba523723b13be8fe3cf409/images/post_img_1795674494237_hymg_KakaoTalk_20261124_154609531_22.jpg",
+            "fname": "post_img_1795674494237_hymg_KakaoTalk_20261124_154609531_22.jpg",
+            "tag": "매물 사진 #14"
+          }
+        ],
+        "images": {
+          "cover": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@f971ad8f348a533562600b8e89df6e8ce497642e/images/post_img_1795671821629_w68t_KakaoTalk_20261124_154532858_01.jpg",
+          "showroom": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@adb0e9fa6e3e409a52e0057266fb9345091f4874/images/post_img_1795674488539_4v5p_KakaoTalk_20261124_154609531_11.jpg",
+          "hall": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@507a40a4a68238b4deca87acaf59b1ec83fee39a/images/post_img_1795674482081_nqgk_KakaoTalk_20261124_154532858_22.jpg",
+          "elev": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ba2a60298d8fd11d8d04fb257d4b6330042156e2/images/post_img_1795674477343_wpr4_KakaoTalk_20261124_154532858_18.jpg",
+          "office": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@4afae36e424cbe716df84f2e082c8d2e3a539e31/images/post_img_1795674490067_ic3w_KakaoTalk_20261124_154609531_14.jpg",
+          "meeting": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@772ee20ab5c64b94a5ec9ec349b9fa4a77439c2c/images/post_img_1795674491608_5rz5_KakaoTalk_20261124_154609531_16.jpg",
+          "parking": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e730c70ca39c93c7f6ae6baf7d204b83dc35fa82/images/post_img_1795671827439_jcdl_KakaoTalk_20261124_154532858_10.jpg",
+          "bathroom": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@04e196ab0959e39632b566e3ed44c2aea47014d2/images/post_img_1795671807307_e5hb_KakaoTalk_20261124_154609531_02.jpg",
+          "agent": "agent.jpg"
+        },
+        "specs": [
+          {
+            "key": "위치(소재지)",
+            "value": "대구광역시 수성구 시지동",
+            "rawKey": "위치"
+          },
+          {
+            "key": "면적",
+            "value": "약 173.24평 (572.7㎡), 1~3층 복층",
+            "rawKey": "면적"
+          },
+          {
+            "key": "보증금",
+            "value": "1억원",
+            "rawKey": "보증금"
+          },
+          {
+            "key": "월세",
+            "value": "1,200만원 (부가세별도)",
+            "rawKey": "월세"
+          },
+          {
+            "key": "공용관리비",
+            "value": "없음",
+            "rawKey": "공용관리비"
+          },
+          {
+            "key": "개별관리비",
+            "value": "실비정산",
+            "rawKey": "개별관리비"
+          },
+          {
+            "key": "권리금(시설비)",
+            "value": "무권리",
+            "rawKey": "권리금(시설비)"
+          },
+          {
+            "key": "방 수",
+            "value": "해당사항없음",
+            "rawKey": "방 수"
+          },
+          {
+            "key": "욕실 수",
+            "value": "2개 (2층에 2개 있음)",
+            "rawKey": "욕실 수"
+          },
+          {
+            "key": "주차대수",
+            "value": "4대 (현황 약 8대 가능)",
+            "rawKey": "주차"
+          },
+          {
+            "key": "엘리베이터",
+            "value": "1대",
+            "rawKey": "엘리베이터"
+          },
+          {
+            "key": "총 층수",
+            "value": "지상 1층~지상 3층",
+            "rawKey": "총 층수"
+          },
+          {
+            "key": "해당 층수",
+            "value": "지상 1층~지상 3층",
+            "rawKey": "해당 층수"
+          },
+          {
+            "key": "방향",
+            "value": "남향 (건물 1층 주출입구 기준)",
+            "rawKey": "방향"
+          },
+          {
+            "key": "중개대상물 종류",
+            "value": "근린생활시설(사무소, 소매점)\n(건축물대장상 1종, 2종 구분이 없음)",
+            "rawKey": "중개대상물 종류"
+          },
+          {
+            "key": "사용승인일",
+            "value": "2022.05.12",
+            "rawKey": "사용승인일"
+          },
+          {
+            "key": "거래형태",
+            "value": "임대차계약 (월세)",
+            "rawKey": "거래형태"
+          },
+          {
+            "key": "입주가능일",
+            "value": "즉시 입주 (협의 가능)",
+            "rawKey": "입주가능일"
+          }
+        ],
+        "s1": {
+          "ribbonLeft": "최가네부동산 추천 매물",
+          "ribbonRight": "매물번호 1820",
+          "line1": "대구 수성구 시지동",
+          "line2Accent": "1~3층",
+          "line2Main": "단독 통건물 사옥",
+          "subTags": "고산역 초역세권 · 달구벌대로변 · 약 173.24평 · 무권리",
+          "priceText": "보증금 1억 / 월세 1,200만 (부가세별도 · 공용관리비 0원)",
+          "swipeText": "밀어서 보기 →",
+          "siteText": "choi114.com"
+        },
+        "s2": {
+          "badgeNum": "01",
+          "badgeLabel": "핵심 조건 요약",
+          "subNo": "매물번호 1820",
+          "titleAccent": "핵심 조건",
+          "titleMain": "한눈에 보기",
+          "cards": [
+            {
+              "label": "위치(소재지)",
+              "value": "대구광역시 수성구 시지동\n(고산역 초역세권)"
+            },
+            {
+              "label": "면적",
+              "value": "약 173.24평 (572.7㎡)\n1~3층 복층"
+            },
+            {
+              "label": "임대료 · 거래형태",
+              "value": "보증금 1억원 / 월세 1,200만원\n(임대차 월세 · 부가세별도)"
+            },
+            {
+              "label": "관리비 · 권리금",
+              "value": "공용관리비 없음 ·\n무권리"
+            },
+            {
+              "label": "승인일 · 방향",
+              "value": "2022.05.12 사용승인\n남향(건물 1층 주출입구 기준)"
+            },
+            {
+              "label": "입주 · 용도",
+              "value": "즉시 입주 (협의 가능) ·\n근린생활시설(사무소, 소매점)"
+            }
+          ],
+          "footLeft": "개별관리비 실비정산",
+          "footRight": "지상 1층~지상 3층 전 층 단독 사용"
+        },
+        "s3": {
+          "badgeNum": "02",
+          "badgeLabel": "입지 · 노출 강점",
+          "titleTop": "달구벌대로 + 고속도로",
+          "titleBotNavy": "이중 노출",
+          "titleBotGold": "압도적 광고효과",
+          "points": [
+            {
+              "title": "초역세권 교통 허브",
+              "desc": "대구 2호선 고산역 초역세권 & 수성IC 인접, 대구·경산·영남권 광역 이동 최적"
+            },
+            {
+              "title": "건물 전체 단독 브랜딩",
+              "desc": "타 업종 간섭 없이 외벽·옥상 간판 단독 활용, 고속도로에서도 건물 선명 노출"
+            },
+            {
+              "title": "여유로운 주차 환경",
+              "desc": "대장상 4대 / 현황 주차 약 8대 가능, 임직원 및 VIP 고객 방문 편리"
+            }
+          ],
+          "footerOffice": "최가네부동산공인중개사사무소",
+          "footerDesc": "대구 상업용 부동산 전문"
+        },
+        "s4": {
+          "badgeNum": "03",
+          "badgeLabel": "시설 · 옵션",
+          "titleTop": "초기 세팅비 확 줄이는",
+          "titleBot": "풀옵션 준신축 컨디션",
+          "items": [
+            {
+              "num": "01",
+              "title": "최상급 인테리어 완비",
+              "desc": "모던 쇼룸·오피스 마감 즉시 활용"
+            },
+            {
+              "num": "02",
+              "title": "천장형 냉난방기 9대",
+              "desc": "1·2·3층 각 층 3대씩 완벽 설치"
+            },
+            {
+              "num": "03",
+              "title": "엘리베이터 1대 운행",
+              "desc": "전 층 쾌적한 수직 이동 동선"
+            },
+            {
+              "num": "04",
+              "title": "호텔식 화장실 2개",
+              "desc": "2층 고급 분리형 화장실 구비"
+            }
+          ],
+          "footerOffice": "최가네부동산공인중개사사무소",
+          "footerDesc": "대구 상업용 부동산 전문"
+        },
+        "s5": {
+          "badge": "04  |  공간 활용 · 추천 업종",
+          "head1": "층별 약",
+          "headAccent": "57.74평",
+          "head2": "(190.9㎡) 입체 복합 운영",
+          "cols": [
+            {
+              "floor": "1F",
+              "sub": "(약 57.74평)",
+              "desc": "브랜드 쇼룸 · 플래그십 스토어 · 전시장 · VIP 라운지"
+            },
+            {
+              "floor": "2F",
+              "sub": "(약 57.74평)",
+              "desc": "고객 상담존 · 확장 전시 공간 또는 오피스 (호텔식 화장실 2개)"
+            },
+            {
+              "floor": "3F",
+              "sub": "(약 57.74평)",
+              "desc": "본사 임직원 업무공간 · 임원실 · 회의실 · 백오피스"
+            }
+          ],
+          "recLabel": "추천 업종",
+          "recBiz": "기업 단독 사옥(건설·제조·IT·유통·의료기기) · 가구/가전 전시장 · 브랜드 매장"
+        },
+        "s6": {
+          "badgeNum": "05",
+          "badgeLabel": "전문가 인사이트",
+          "title1": "왜 시지동",
+          "title2": "1820번",
+          "title3": "단독 통건물인가?",
+          "quote": "초기 매입 자금 수십억 원을 묶어두지 않고도 신축급 단독 사옥의 위상을 즉시 확보하는 가장 영리한 레버리지 카드",
+          "kpis": [
+            {
+              "big": "0원",
+              "desc": "바닥 권리금 · 공용관리비 부담 제로"
+            },
+            {
+              "big": "173.24평",
+              "desc": "1~3층 단독 사용으로 브랜드 독립성 극대화"
+            },
+            {
+              "big": "즉시 입주",
+              "desc": "인테리어 · 냉난방기 9대 완비로 빠른 오픈"
+            }
+          ]
+        },
+        "s7": {
+          "tag": "06  |  공인중개사법 표시·광고 의무 기재사항",
+          "title": "매물번호 1820 상세 정보",
+          "footerLine1": "최가네부동산공인중개사사무소  |  대표 최이명  |  010-3548-4000",
+          "footerLine2": "대구광역시 수성구 수성동1가 72-3번지  |  등록번호 27260-2024-00085  |  매수신청대리인 12-25-21"
+        },
+        "s8": {
+          "pill": "상가 · 사무실 · 사옥 중개 전문",
+          "subNo": "매물번호 1820",
+          "headline": "현장 투어 ·\n맞춤 상담",
+          "repPrefix": "최가네부동산 대표소장",
+          "repName": "최이명",
+          "phone": "010-3548-4000",
+          "tel": "(유선 053-746-7114)",
+          "ch1Label": "지도로 보는 실매물",
+          "ch1Val": "choi114.com",
+          "ch2": "인스타 @cym10003",
+          "ch3Label": "네이버 블로그",
+          "ch3Val": "최가네부동산로그",
+          "trustLine1": "대구지방고용노동청 · 대형법인 ·",
+          "trustLine2": "병의원 · 대형학원 다수 중개 실적",
+          "legal1": "최가네부동산공인중개사사무소  |  대표 최이명",
+          "legal2": "대구광역시 수성구 수성동1가 72-3번지",
+          "legal3": "등록번호 제27260-2024-00085호  |  매수신청대리인 12-25-21"
+        }
+      }
+    }
+  ]
+}
