@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 10455,
-  "todayPageviews": 6,
+  "totalPageviews": 10456,
+  "todayPageviews": 7,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -5139,19 +5139,21 @@
     },
     "2026-12-06": {
       "date": "2026-12-06",
-      "count": 6,
+      "count": 7,
       "uniqueCount": 5,
       "referrers": {
-        "네이버 (Naver)": 4,
+        "네이버 (Naver)": 5,
         "구글 (Google)": 1,
         "직접 접속 / 카카오톡 링크": 1
       },
       "postViews": {
-        "1787186694285": 1
+        "1787186694285": 1,
+        "1784085319871": 1
       },
       "likes": {},
       "inflowLandings": {
-        "네이버||1787186694285": 1
+        "네이버||1787186694285": 1,
+        "네이버||1784085319871": 1
       },
       "inquiries": {
         "call": 0,
