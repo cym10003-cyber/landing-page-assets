@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 10503,
-  "todayPageviews": 33,
+  "totalPageviews": 10504,
+  "todayPageviews": 34,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -5065,7 +5065,7 @@
     },
     "2026-12-07": {
       "date": "2026-12-07",
-      "count": 33,
+      "count": 34,
       "uniqueCount": 14,
       "referrers": {
         "직접 접속 / 카카오톡 링크": 10,
