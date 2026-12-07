@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796610512452,
+  "updatedAt": 1796610609307,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -104,11 +104,11 @@
           "at": "12. 07. 11:28",
           "ts": 1796610512452,
           "device": "PC",
-          "staySec": 0
+          "staySec": 97
         }
       ],
-      "totalStaySec": 0,
-      "maxStaySec": 0,
+      "totalStaySec": 97,
+      "maxStaySec": 97,
       "pdfCount": 0,
       "callCount": 0,
       "mapClickCount": 0,
@@ -203,7 +203,8 @@
             "manualEdited": false
           }
         }
-      ]
+      ],
+      "lastEngagedTs": 1796610609307
     },
     {
       "id": "br_mx8fzk3h",
