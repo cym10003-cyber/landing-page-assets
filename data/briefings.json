@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796610077780,
+  "updatedAt": 1796610135248,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "황금메딕스타워 6층",
       "createdAt": "2026. 12. 07",
-      "updatedAt": 1796610076759,
+      "updatedAt": 1796610134125,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -112,30 +112,139 @@
           "postId": "1783991717982",
           "propNo": "1049",
           "tradeType": "rent",
-          "isBuilding": false,
+          "isBuilding": true,
           "buildingSpec": {
-            "landArea": "",
-            "buildingArea": "",
-            "grossFloorArea": "",
-            "zoning": "",
+            "landArea": "1,009.7㎡ (약 305.43평)",
+            "buildingArea": "600.91㎡ (약 181.77평)",
+            "grossFloorArea": "5,754.47㎡ (약 1,740.72평)",
+            "zoning": "근린상업지역 외 1 · 시가지경관지구(중심)",
             "landCategory": "",
             "roadAccess": "",
-            "bcrFar": "",
-            "mainUseStructure": "",
-            "approvalDate": "2022.03.18",
-            "parkingInfo": "74대",
-            "elevatorInfo": "2대",
+            "bcrFar": "건폐율 59.51% / 용적률 506.64%",
+            "mainUseStructure": "제1종근린생활시설(의원,소매점),제2종근린생활시설(에어로빅장,체력단련장,사무소) / 철근콘크리트구조",
+            "approvalDate": "2022. 03. 18",
+            "parkingInfo": "총 74대 (자주식 4 · 기계식 70)",
+            "elevatorInfo": "승용 1대 · 비상용 1대",
             "officialLandPrice": "",
             "direction": "서향(건물 1층 주출입구 기준)",
             "evacuationNote": ""
           },
-          "floorRows": [],
+          "floorRows": [
+            {
+              "floor": "지하 1층",
+              "use": "주차장및기계실",
+              "area": "638.93㎡ (약 193.28평)",
+              "deposit": 0,
+              "rent": 0,
+              "maint": 0,
+              "note": ""
+            },
+            {
+              "floor": "지상 1층",
+              "use": "제1종근린생활시설(소매점)",
+              "area": "431.99㎡ (약 130.68평)",
+              "deposit": 0,
+              "rent": 0,
+              "maint": 0,
+              "note": ""
+            },
+            {
+              "floor": "지상 2층",
+              "use": "업무시설(사무소)",
+              "area": "517.2㎡ (약 156.45평)",
+              "deposit": 0,
+              "rent": 0,
+              "maint": 0,
+              "note": ""
+            },
+            {
+              "floor": "지상 3층",
+              "use": "업무시설(사무소)",
+              "area": "517.2㎡ (약 156.45평)",
+              "deposit": 0,
+              "rent": 0,
+              "maint": 0,
+              "note": ""
+            },
+            {
+              "floor": "지상 4층",
+              "use": "제1종근린생활시설(의원)",
+              "area": "517.2㎡ (약 156.45평)",
+              "deposit": 0,
+              "rent": 0,
+              "maint": 0,
+              "note": ""
+            },
+            {
+              "floor": "지상 5층",
+              "use": "업무시설(사무소)",
+              "area": "499.84㎡ (약 151.2평)",
+              "deposit": 0,
+              "rent": 0,
+              "maint": 0,
+              "note": ""
+            },
+            {
+              "floor": "지상 6층",
+              "use": "노유자시설(노인복지시설), 제1종근린생활시설(의원)",
+              "area": "499.84㎡ (약 151.2평)",
+              "deposit": 0,
+              "rent": 0,
+              "maint": 0,
+              "note": ""
+            },
+            {
+              "floor": "지상 7층",
+              "use": "업무시설(사무소)",
+              "area": "499.84㎡ (약 151.2평)",
+              "deposit": 0,
+              "rent": 0,
+              "maint": 0,
+              "note": ""
+            },
+            {
+              "floor": "지상 8층",
+              "use": "업무시설(사무소)",
+              "area": "499.84㎡ (약 151.2평)",
+              "deposit": 0,
+              "rent": 0,
+              "maint": 0,
+              "note": ""
+            },
+            {
+              "floor": "지상 9층",
+              "use": "제2종근린생활시설(에어로빅장)",
+              "area": "499.84㎡ (약 151.2평)",
+              "deposit": 0,
+              "rent": 0,
+              "maint": 0,
+              "note": ""
+            },
+            {
+              "floor": "지상 10층",
+              "use": "제2종근린생활시설(체력단련장)",
+              "area": "483.35㎡ (약 146.21평)",
+              "deposit": 0,
+              "rent": 0,
+              "maint": 0,
+              "note": ""
+            },
+            {
+              "floor": "지상 11층",
+              "use": "업무시설(사무소)",
+              "area": "149.4㎡ (약 45.19평)",
+              "deposit": 0,
+              "rent": 0,
+              "maint": 0,
+              "note": ""
+            }
+          ],
           "title": "황금메딕스타워 6층",
-          "address": "대구광역시 수성구 황금동 662번지",
-          "currentFloor": "지상 6층",
+          "address": "대구광역시 수성구 황금동 662",
+          "currentFloor": "전층 (통건물)",
           "totalFloor": "지하 1층~지상 11층",
-          "floor": "지상 6층 / 총 지하 1층~지상 11층",
-          "area": "전용 약 50평",
+          "floor": "전층 (통건물) / 총 지하 1층~지상 11층",
+          "area": "대지 305.4평 / 연면적 1,740.7평",
           "deposit": 3000,
           "rent": 200,
           "rentVat": true,
@@ -165,7 +274,22 @@
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1783991679861_eucl_KakaoTalk_20260306_123902355_20.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1783991685176_1a7n_KakaoTalk_20260306_123902355_08.jpg"
           ],
-          "officialDocs": [],
+          "officialDocs": [
+            {
+              "id": "doc_1796610087525_g4fs",
+              "docType": "건축물대장",
+              "fileName": "황금동 662.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@b4d25c48bb37b0c486878ada3915f565639caea5/docs/official_pdf_1796610070664_87qr.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@339c25be9d042231ec0aeb615c5fe1c19f79d428/images/post_img_1796610073369_mv9h_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@926d6874e1f9caef84bbcd79fbc5fd0a12c24f27/images/post_img_1796610075841_uray_page_2.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@eb056a400683c9822c8521583f43e35c99cdd82e/images/post_img_1796610083248_63n8_page_3.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ad487e49a9c85d5de42aae3c91b347b94b4ff9c7/images/post_img_1796610085675_qgh0_page_4.png"
+              ],
+              "pageCount": 4,
+              "uploadedAt": 1796610087525
+            }
+          ],
           "coordinates": [
             35.848049263399,
             128.625540150621
@@ -173,15 +297,15 @@
           "autoSyncPost": false,
           "districtReport": {
             "enabled": true,
-            "zone": "수성구 황금동 · 황금역 인근 · 지하 1층~지상 11층",
-            "axis1": "지하철 접근: 황금역(직선 약 340m · 도보 약 5분), 수성구민운동장역(직선 약 840m · 도보 약 13분). 인접 도로·노선: 동대구로·청수로·들안로, 대구도시철도 3호선 황금역·어린이세상역 라인. 건물 설비: 주차 74대 · 승강기 2대.",
-            "axis2": "소재 권역: 대구 수성구 황금동. 황금네거리 중심 상업·의료 시설, 캐슬골드파크 등 대단지 아파트 주거지 및 들안길 외식 상권이 인접해 있습니다.",
-            "axis3": "보증금 3,000만원 / 월세 200만원(전용 평당 약 4만원) · 권리금 무권리. 건축물 제원: 규모 지하 1층~지상 11층 · 사용승인 2022.03.18. 공용관리비: 월 62만원(부가세 별도). 확인 스펙: 주차 편함 · 엘리베이터 유 · 외부화장실 · 무권리 · 즉시입주 가능 · 대로변/코너.",
-            "axis4": "단독·통건물(지하 1층~지상 11층) 기준: 기업·법인 단독 사옥, 층별 복합 임대수익 운영(저층 근린상가 + 상층부 오피스·병의원·학원), 사옥 겸 일부 층 임대 운용 등 건물 전체 활용 목적에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "zone": "수성구 황금동 · 황금역 인근 · 대지 305.43평 · 연면적 1740.72평 · 지하 1층~지상 11층",
+            "axis1": "지하철 접근: 황금역(직선 약 360m · 도보 약 6분), 수성구민운동장역(직선 약 860m · 도보 약 13분). 인접 도로·노선: 동대구로·청수로·들안로, 대구도시철도 3호선 황금역·어린이세상역 라인. 건물 설비: 주차 총 74대 (자주식 4 · 기계식 70) · 승강기 승용 1대 · 비상용 1대.",
+            "axis2": "소재 권역: 대구 수성구 황금동. 용도지역: 근린상업지역 외 1 · 시가지경관지구(중심). 황금네거리 중심 상업·의료 시설, 캐슬골드파크 등 대단지 아파트 주거지 및 들안길 외식 상권이 인접해 있습니다.",
+            "axis3": "보증금 3,000만원 / 월세 200만원(전용 평당 약 0.7만원) · 권리금 무권리. 건축물 제원: 대지 1,009.7㎡ (약 305.43평) · 건축 600.91㎡ (약 181.77평) · 연면적 5,754.47㎡ (약 1,740.72평) · 규모 지하 1층~지상 11층 · 사용승인 2022. 03. 18 · 건폐/용적 건폐율 59.51% / 용적률 506.64%. 층별 구성: 총 12개 층 기재 (층별 합계 약 1740.71평). 공용관리비: 월 62만원(부가세 별도). 확인 스펙: 주차 편함 · 엘리베이터 유 · 외부화장실 · 무권리 · 즉시입주 가능 · 대로변/코너 · 렌트프리 협의.",
+            "axis4": "단독·통건물(대지 약 305.43평 · 연면적 약 1740.72평 · 지하 1층~지상 11층) 기준: 기업·법인 단독 사옥, 층별 복합 임대수익 운영(저층 근린상가 + 상층부 오피스·병의원·학원), 사옥 겸 일부 층 임대 운용 등 건물 전체 활용 목적에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
           },
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 수성구 황금동 662번지"
+          "_lastGeocodedAddr": "대구광역시 수성구 황금동 662"
         }
       ]
     },
