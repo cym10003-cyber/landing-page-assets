@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796610278887,
+  "updatedAt": 1796610499601,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "황금메딕스타워 6층",
       "createdAt": "2026. 12. 07",
-      "updatedAt": 1796610277796,
+      "updatedAt": 1796610498290,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -92,7 +92,7 @@
       "showMap": true,
       "showDistrictReport": true,
       "showSimulator": false,
-      "generalNote": "오늘 최가네부동산과 함께 보신 매물 비교 리포트입니다. 초기 자금과 임대·매매 조건을 비교해 보시고, 우선 검토하실 매물을 알려주시면 렌트프리 등 세부 조건 조율해 드리겠습니다.",
+      "generalNote": "오늘 최가네부동산과 함께 보신 매물 비교 리포트입니다. 결정해주시면 렌트프리 등 세부 조건 조율해 드리겠습니다.",
       "attachedMemoIds": [],
       "customerPicks": [],
       "viewCount": 0,
@@ -130,7 +130,7 @@
             "evacuationNote": ""
           },
           "floorRows": [],
-          "title": "대구 수성구 황금동 무권리 사무실 임대 주차편리 어린이세상인근 대로변",
+          "title": "황금메딕스타워 6층",
           "address": "대구광역시 수성구 황금동",
           "currentFloor": "지상 6층",
           "totalFloor": "지하 1층~지상 11층",
@@ -150,9 +150,10 @@
             "외부화장실",
             "무권리",
             "즉시입주 가능",
-            "대로변/코너"
+            "대로변/코너",
+            "렌트프리 협의"
           ],
-          "agentComment": "• 황금동 수성구청 이전 예정지 옆 신축빌딩\n• 주차 매우편리, 인근 주차 편리, 건물내 고정주차 3대 제공\n• 추천업종 : 사무실, 학원 등",
+          "agentComment": "• 황금동 수성구청 이전 예정지 옆 신축빌딩 황금메딕스타워\n• 공급면적 약 62.51평, 전용면적 약 50평\n• 주차 74대로 매우편리, 인근 주차(어린이세상) 편리, 건물내 고정주차 3대 제공, 고객주차 1시간 500원\n• 제1종근린생활시설(의원)이며, 옆의 주간보호센터는 노유자시설(노인복지시설)로 등록되어 있음\n• 4층에 재활소아과가 있음",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1783991668157_gmcw_KakaoTalk_20260306_123902355_03.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1783991669955_ouii_KakaoTalk_20260306_123902355_06.jpg",
@@ -164,7 +165,22 @@
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1783991679861_eucl_KakaoTalk_20260306_123902355_20.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1783991685176_1a7n_KakaoTalk_20260306_123902355_08.jpg"
           ],
-          "officialDocs": [],
+          "officialDocs": [
+            {
+              "id": "doc_1796610465144_5w63",
+              "docType": "건축물대장",
+              "fileName": "황금동 662.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@544606694ff3317b5a419c290f1fffbc3fd64aab/docs/official_pdf_1796610452469_ae0p.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@70e56836849c66e49031b2b1a09892d3572ed563/images/post_img_1796610455529_636u_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c2a3e4203ffd694dbd1e0c6b90e9806c23a5d951/images/post_img_1796610458230_1g10_page_2.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@f0dee00bf10ab22e70785eb0a216732de38e752b/images/post_img_1796610460612_j2ww_page_3.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c297b780b03b5add03bed58a2e32f8b28000a550/images/post_img_1796610462705_de3f_page_4.png"
+              ],
+              "pageCount": 4,
+              "uploadedAt": 1796610465145
+            }
+          ],
           "coordinates": [
             35.84799144265607,
             128.6252984404564
