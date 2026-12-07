@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796610076673,
+  "updatedAt": 1796610077780,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "황금메딕스타워 6층",
       "createdAt": "2026. 12. 07",
-      "updatedAt": 1796610075563,
+      "updatedAt": 1796610076759,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -93,9 +93,7 @@
       "showDistrictReport": true,
       "showSimulator": false,
       "generalNote": "오늘 최가네부동산과 함께 보신 매물 비교 리포트입니다. 초기 자금과 임대·매매 조건을 비교해 보시고, 우선 검토하실 매물을 알려주시면 렌트프리 등 세부 조건 조율해 드리겠습니다.",
-      "attachedMemoIds": [
-        "memo_special_terms_rent"
-      ],
+      "attachedMemoIds": [],
       "customerPicks": [],
       "viewCount": 0,
       "lastViewedAt": "",
