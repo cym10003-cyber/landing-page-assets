@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796610499601,
+  "updatedAt": 1796610512452,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -95,11 +95,18 @@
       "generalNote": "오늘 최가네부동산과 함께 보신 매물 비교 리포트입니다. 결정해주시면 렌트프리 등 세부 조건 조율해 드리겠습니다.",
       "attachedMemoIds": [],
       "customerPicks": [],
-      "viewCount": 0,
-      "lastViewedAt": "",
-      "lastViewedTs": 0,
-      "lastViewDevice": "",
-      "viewHistory": [],
+      "viewCount": 1,
+      "lastViewedAt": "12. 07. 11:28",
+      "lastViewedTs": 1796610512452,
+      "lastViewDevice": "PC",
+      "viewHistory": [
+        {
+          "at": "12. 07. 11:28",
+          "ts": 1796610512452,
+          "device": "PC",
+          "staySec": 0
+        }
+      ],
       "totalStaySec": 0,
       "maxStaySec": 0,
       "pdfCount": 0,
