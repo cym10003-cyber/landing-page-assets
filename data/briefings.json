@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796610184610,
+  "updatedAt": 1796610188188,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "황금메딕스타워 6층",
       "createdAt": "2026. 12. 07",
-      "updatedAt": 1796610183478,
+      "updatedAt": 1796610187139,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
