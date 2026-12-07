@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796610139595,
+  "updatedAt": 1796610184610,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -81,7 +81,7 @@
       "customerPhone": "",
       "title": "황금메딕스타워 6층",
       "createdAt": "2026. 12. 07",
-      "updatedAt": 1796610138529,
+      "updatedAt": 1796610183478,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -129,121 +129,12 @@
             "direction": "서향(건물 1층 주출입구 기준)",
             "evacuationNote": ""
           },
-          "floorRows": [
-            {
-              "floor": "지하 1층",
-              "use": "주차장및기계실",
-              "area": "638.93㎡ (약 193.28평)",
-              "deposit": 0,
-              "rent": 0,
-              "maint": 0,
-              "note": ""
-            },
-            {
-              "floor": "지상 1층",
-              "use": "제1종근린생활시설(소매점)",
-              "area": "431.99㎡ (약 130.68평)",
-              "deposit": 0,
-              "rent": 0,
-              "maint": 0,
-              "note": ""
-            },
-            {
-              "floor": "지상 2층",
-              "use": "업무시설(사무소)",
-              "area": "517.2㎡ (약 156.45평)",
-              "deposit": 0,
-              "rent": 0,
-              "maint": 0,
-              "note": ""
-            },
-            {
-              "floor": "지상 3층",
-              "use": "업무시설(사무소)",
-              "area": "517.2㎡ (약 156.45평)",
-              "deposit": 0,
-              "rent": 0,
-              "maint": 0,
-              "note": ""
-            },
-            {
-              "floor": "지상 4층",
-              "use": "제1종근린생활시설(의원)",
-              "area": "517.2㎡ (약 156.45평)",
-              "deposit": 0,
-              "rent": 0,
-              "maint": 0,
-              "note": ""
-            },
-            {
-              "floor": "지상 5층",
-              "use": "업무시설(사무소)",
-              "area": "499.84㎡ (약 151.2평)",
-              "deposit": 0,
-              "rent": 0,
-              "maint": 0,
-              "note": ""
-            },
-            {
-              "floor": "지상 6층",
-              "use": "노유자시설(노인복지시설), 제1종근린생활시설(의원)",
-              "area": "499.84㎡ (약 151.2평)",
-              "deposit": 0,
-              "rent": 0,
-              "maint": 0,
-              "note": ""
-            },
-            {
-              "floor": "지상 7층",
-              "use": "업무시설(사무소)",
-              "area": "499.84㎡ (약 151.2평)",
-              "deposit": 0,
-              "rent": 0,
-              "maint": 0,
-              "note": ""
-            },
-            {
-              "floor": "지상 8층",
-              "use": "업무시설(사무소)",
-              "area": "499.84㎡ (약 151.2평)",
-              "deposit": 0,
-              "rent": 0,
-              "maint": 0,
-              "note": ""
-            },
-            {
-              "floor": "지상 9층",
-              "use": "제2종근린생활시설(에어로빅장)",
-              "area": "499.84㎡ (약 151.2평)",
-              "deposit": 0,
-              "rent": 0,
-              "maint": 0,
-              "note": ""
-            },
-            {
-              "floor": "지상 10층",
-              "use": "제2종근린생활시설(체력단련장)",
-              "area": "483.35㎡ (약 146.21평)",
-              "deposit": 0,
-              "rent": 0,
-              "maint": 0,
-              "note": ""
-            },
-            {
-              "floor": "지상 11층",
-              "use": "업무시설(사무소)",
-              "area": "149.4㎡ (약 45.19평)",
-              "deposit": 0,
-              "rent": 0,
-              "maint": 0,
-              "note": ""
-            }
-          ],
+          "floorRows": [],
           "title": "황금메딕스타워 6층",
           "address": "대구광역시 수성구 황금동 662",
-          "currentFloor": "전층 (통건물)",
+          "currentFloor": "6층",
           "totalFloor": "지하 1층~지상 11층",
-          "floor": "전층 (통건물) / 총 지하 1층~지상 11층",
+          "floor": "6층 / 총 지하 1층~지상 11층",
           "area": "대지 305.4평 / 연면적 1,740.7평",
           "deposit": 3000,
           "rent": 200,
