@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796715233527,
+  "updatedAt": 1796715362348,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -1536,11 +1536,17 @@
           "_lastGeocodedAddr": "대구광역시 수성구 범어동 189-6번지"
         }
       ],
-      "viewCount": 2,
-      "lastViewedAt": "12. 08. 16:33",
-      "lastViewedTs": 1796715233527,
+      "viewCount": 3,
+      "lastViewedAt": "12. 08. 16:36",
+      "lastViewedTs": 1796715362348,
       "lastViewDevice": "PC",
       "viewHistory": [
+        {
+          "at": "12. 08. 16:36",
+          "ts": 1796715362348,
+          "device": "PC",
+          "staySec": 0
+        },
         {
           "at": "12. 08. 16:33",
           "ts": 1796715233527,
