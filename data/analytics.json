@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 10532,
-  "todayPageviews": 18,
+  "totalPageviews": 10533,
+  "todayPageviews": 19,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -5027,7 +5027,7 @@
     },
     "2026-12-08": {
       "date": "2026-12-08",
-      "count": 18,
+      "count": 19,
       "uniqueCount": 7,
       "referrers": {
         "ChatGPT (AI 추천 검색)": 1,
