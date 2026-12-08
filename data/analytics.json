@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 10539,
-  "todayPageviews": 25,
+  "totalPageviews": 10540,
+  "todayPageviews": 26,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -5027,13 +5027,13 @@
     },
     "2026-12-08": {
       "date": "2026-12-08",
-      "count": 25,
-      "uniqueCount": 11,
+      "count": 26,
+      "uniqueCount": 12,
       "referrers": {
         "ChatGPT (AI 추천 검색)": 1,
         "직접 접속 / 카카오톡 링크": 8,
         "perplexity.ai": 1,
-        "네이버 (Naver)": 4
+        "네이버 (Naver)": 5
       },
       "postViews": {
         "1794530971808": 4,
@@ -8964,7 +8964,7 @@
     }
   },
   "todayDate": "2026-12-08",
-  "todayUniqueVisitors": 11,
+  "todayUniqueVisitors": 12,
   "inquiries": {
     "call": 1,
     "kakao": 1,
