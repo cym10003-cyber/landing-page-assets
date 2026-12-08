@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796631667263,
+  "updatedAt": 1796703053808,
   "memos": [
     {
       "id": "memo_doc_rent",
@@ -728,9 +728,9 @@
       "generalNote": "오늘 최가네부동산과 함께 현장에서 둘러보신 추천 매물 비교 리포트입니다. 매매 조건을 한눈에 비교해 보시고, 가장 마음에 드시는 1순위 매물을 선택해 주시면 세부 조건을 최우선으로 조율해 드리겠습니다.",
       "attachedMemoIds": [],
       "customerPicks": [],
-      "viewCount": 2,
-      "lastViewedAt": "12. 06. 10:19",
-      "lastViewedTs": 1796519965604,
+      "viewCount": 3,
+      "lastViewedAt": "12. 08. 13:10",
+      "lastViewedTs": 1796703053808,
       "lastViewDevice": "PC",
       "items": [
         {
@@ -1095,6 +1095,14 @@
           },
           "floorRows": [],
           "isBuilding": false
+        }
+      ],
+      "viewHistory": [
+        {
+          "at": "12. 08. 13:10",
+          "ts": 1796703053808,
+          "device": "PC",
+          "staySec": 0
         }
       ]
     },
