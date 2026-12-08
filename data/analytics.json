@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 10522,
-  "todayPageviews": 8,
+  "totalPageviews": 10523,
+  "todayPageviews": 9,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -5027,7 +5027,7 @@
     },
     "2026-12-08": {
       "date": "2026-12-08",
-      "count": 8,
+      "count": 9,
       "uniqueCount": 4,
       "referrers": {
         "ChatGPT (AI 추천 검색)": 1,
@@ -5035,7 +5035,7 @@
         "perplexity.ai": 1
       },
       "postViews": {
-        "1794530971808": 2
+        "1794530971808": 3
       },
       "likes": {},
       "inflowLandings": {},
