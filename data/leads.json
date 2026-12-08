@@ -1,5 +1,19 @@
 [
   {
+    "id": 1796715208884,
+    "type": "buyer",
+    "status": "new",
+    "name": "테스트",
+    "phone": "010-1234-5678",
+    "category": "상가/사무실",
+    "location": "-",
+    "floor": "전체층",
+    "pyeong": "-",
+    "budget": "-",
+    "notes": "",
+    "date": "2026. 12. 8. 오후 4:33:28"
+  },
+  {
     "id": 1796199749314,
     "type": "seller",
     "status": "new",
