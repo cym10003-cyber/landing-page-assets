@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796800991618,
+  "updatedAt": 1796801281058,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "만촌동 1036-28번지 제일빌딩 4층",
       "createdAt": "2026. 12. 09",
-      "updatedAt": 1796794232721,
+      "updatedAt": 1796801279530,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -177,7 +177,7 @@
           },
           "floorRows": [],
           "title": "만촌동 1036-28번지 제일빌딩 4층",
-          "address": "대구광역시 수성구 만촌동",
+          "address": "대구광역시 수성구 만촌동 1036-28번지",
           "currentFloor": "지상 4층",
           "totalFloor": "지하 1층~지상 5층",
           "floor": "지상 4층 / 총 지하 1층~지상 5층",
@@ -246,8 +246,8 @@
             }
           ],
           "coordinates": [
-            35.85901873492954,
-            128.64166527986526
+            35.859402257884,
+            128.641689563469
           ],
           "districtReport": {
             "enabled": true,
@@ -270,10 +270,11 @@
             "body": "",
             "updatedAt": ""
           },
-          "autoSyncPost": false
+          "autoSyncPost": false,
+          "_addressDirty": false,
+          "_lastGeocodedAddr": "대구광역시 수성구 만촌동 1036-28번지"
         }
-      ],
-      "lastEngagedTs": 1796794462341
+      ]
     },
     {
       "id": "br_mxcn2qh0",
