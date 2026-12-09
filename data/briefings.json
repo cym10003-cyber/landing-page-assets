@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796803032701,
+  "updatedAt": 1796803059137,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -132,7 +132,7 @@
           "staySec": 7
         }
       ],
-      "totalStaySec": 113,
+      "totalStaySec": 120,
       "maxStaySec": 84,
       "pdfCount": 0,
       "callCount": 0,
@@ -263,7 +263,8 @@
           "_lastGeocodedAddr": "대구광역시 수성구 만촌동 1036-28번지",
           "autoSyncPost": false
         }
-      ]
+      ],
+      "lastEngagedTs": 1796803059137
     },
     {
       "id": "br_mxfnv4a5",
