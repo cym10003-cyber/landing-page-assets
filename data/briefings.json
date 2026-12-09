@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796801956540,
+  "updatedAt": 1796801977339,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,9 +92,9 @@
       "customerPhone": "",
       "title": "만촌동",
       "createdAt": "2026. 12. 09",
-      "updatedAt": 1796801955045,
+      "updatedAt": 1796801975850,
       "expiresAt": "",
-      "blindAddress": true,
+      "blindAddress": false,
       "showComparisonTable": true,
       "showMonthlyCost": true,
       "includeVat": true,
@@ -149,7 +149,7 @@
           },
           "floorRows": [],
           "title": "달구벌대로 귀한 학원 수성구청역학원가 수성구 만촌동 인테리어완비",
-          "address": "대구광역시 수성구 만촌동",
+          "address": "대구광역시 수성구 만촌동 1036-28",
           "currentFloor": "지상 4층",
           "totalFloor": "지하 1층~지상 5층",
           "floor": "지상 4층 / 총 지하 1층~지상 5층",
@@ -192,8 +192,8 @@
           ],
           "officialDocs": [],
           "coordinates": [
-            35.85901873492954,
-            128.64166527986526
+            35.859402257884,
+            128.641689563469
           ],
           "districtReport": {
             "enabled": true,
@@ -215,7 +215,9 @@
             "title": "",
             "body": "",
             "updatedAt": ""
-          }
+          },
+          "_addressDirty": false,
+          "_lastGeocodedAddr": "대구광역시 수성구 만촌동 1036-28"
         }
       ]
     },
