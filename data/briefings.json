@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796794233334,
+  "updatedAt": 1796794235143,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "만촌동 1036-28번지 제일빌딩 4층",
       "createdAt": "2026. 12. 09",
-      "updatedAt": 1796794231331,
+      "updatedAt": 1796794233870,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -106,9 +106,7 @@
       "showRealTradeBrief": false,
       "showCommercialBrief": false,
       "generalNote": "검토해보시고 보시려면 편하게 연락주세요^^",
-      "attachedMemoIds": [
-        "memo_special_terms_rent"
-      ],
+      "attachedMemoIds": [],
       "customerPicks": [],
       "viewCount": 0,
       "lastViewedAt": "",
