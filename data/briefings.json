@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796802506424,
+  "updatedAt": 1796803032701,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -88,11 +88,11 @@
   "briefings": [
     {
       "id": "br_mxftgvp3",
-      "customerName": "학원",
+      "customerName": "SF247학원",
       "customerPhone": "",
       "title": "만촌동 1036-28번지 제일빌딩 4층",
       "createdAt": "2026. 12. 09",
-      "updatedAt": 1796802156018,
+      "updatedAt": 1796803031370,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -263,8 +263,7 @@
           "_lastGeocodedAddr": "대구광역시 수성구 만촌동 1036-28번지",
           "autoSyncPost": false
         }
-      ],
-      "lastEngagedTs": 1796802506424
+      ]
     },
     {
       "id": "br_mxfnv4a5",
