@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796801983967,
+  "updatedAt": 1796801986596,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,14 +92,14 @@
       "customerPhone": "",
       "title": "만촌동",
       "createdAt": "2026. 12. 09",
-      "updatedAt": 1796801980837,
+      "updatedAt": 1796801981567,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
       "showMonthlyCost": true,
       "includeVat": true,
       "includeMaintVat": false,
-      "showYield": true,
+      "showYield": false,
       "showMap": true,
       "showDistrictReport": true,
       "showSimulator": false,
