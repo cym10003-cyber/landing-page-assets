@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796801886976,
+  "updatedAt": 1796801956540,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -86,6 +86,139 @@
     }
   ],
   "briefings": [
+    {
+      "id": "br_mxftgvp3",
+      "customerName": "학원",
+      "customerPhone": "",
+      "title": "만촌동",
+      "createdAt": "2026. 12. 09",
+      "updatedAt": 1796801955045,
+      "expiresAt": "",
+      "blindAddress": true,
+      "showComparisonTable": true,
+      "showMonthlyCost": true,
+      "includeVat": true,
+      "includeMaintVat": false,
+      "showYield": true,
+      "showMap": true,
+      "showDistrictReport": true,
+      "showSimulator": true,
+      "showRealTradeBrief": true,
+      "showCommercialBrief": true,
+      "generalNote": "원장님 검토해보시고 보시려면 편하게 연락주세요^^",
+      "attachedMemoIds": [
+        "memo_doc_rent",
+        "memo_special_terms_rent"
+      ],
+      "customerPicks": [],
+      "viewCount": 0,
+      "lastViewedAt": "",
+      "lastViewedTs": 0,
+      "lastViewDevice": "",
+      "viewHistory": [],
+      "totalStaySec": 0,
+      "maxStaySec": 0,
+      "pdfCount": 0,
+      "callCount": 0,
+      "mapClickCount": 0,
+      "favCount": 0,
+      "items": [
+        {
+          "itemId": "item_1796801955019_7jc4",
+          "postId": "1796792457579",
+          "propNo": "1855",
+          "tradeType": "rent",
+          "isBuilding": false,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "1997.01.20",
+            "parkingInfo": "6대",
+            "elevatorInfo": "1대",
+            "officialLandPrice": "",
+            "direction": "남향(건물 1층 주출입구 기준)",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "title": "달구벌대로 귀한 학원 수성구청역학원가 수성구 만촌동 인테리어완비",
+          "address": "대구광역시 수성구 만촌동",
+          "currentFloor": "지상 4층",
+          "totalFloor": "지하 1층~지상 5층",
+          "floor": "지상 4층 / 총 지하 1층~지상 5층",
+          "area": "약 82.03평",
+          "deposit": 5000,
+          "rent": 280,
+          "rentVat": true,
+          "managementFee": 65,
+          "maintVat": false,
+          "premium": 0,
+          "premiumText": "초소액(천장형냉난방기 비용)",
+          "salePrice": 0,
+          "badges": [
+            "엘리베이터 유",
+            "내부화장실",
+            "냉난방기 있음",
+            "무권리",
+            "인테리어 완비",
+            "룸/칸막이 완비",
+            "즉시입주 가능",
+            "대로변/코너"
+          ],
+          "agentComment": "• 수성구 만촌동 수성구청역 학원가 귀한 학원 매물\n• 인테리어완비, 주차 6대, 엘리베이터 1대\n• 시설비 부담없는 소액(천장형냉난방기 3대) 있음",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c9a632a794521c87ce1fb5e73dfb6161b192c2b9/images/post_img_1796792362621_9evh_KakaoTalk_20261209_123649256_18.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@efe1de8011c84bed5e5d6db55e77ac1967b8d330/images/post_img_1796792365208_ujs9_KakaoTalk_20261209_123649256_19.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@89c0ddc7167710da40b88ed4ea33b15b3a4892d0/images/post_img_1796792367373_3ijb_KakaoTalk_20261209_123649256_20.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@98980c8149f71da4f53568e8cbe3282a9b0bdfc2/images/post_img_1796792369492_swhg_KakaoTalk_20261209_123649256_21.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@3614147663631598342f3c6e22fdf3636a44050a/images/post_img_1796792371779_l55w_KakaoTalk_20261209_123649256_22.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@460bf9c1f31433a664886d68c661b1c9d88a5f61/images/post_img_1796792373973_ndud_KakaoTalk_20261209_123649256_23.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@2d0b8b820c801d090a3146ef710e70b3e173dbb8/images/post_img_1796792376043_9olz_KakaoTalk_20261209_123649256_24.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@9a406747cf1f592a0d237a6e0f6866bb258fda93/images/post_img_1796792377639_cy4s_KakaoTalk_20261209_123649256_25.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@d970a01938d61f87cb09b608053f296cebda3ecd/images/post_img_1796792379508_u9va_KakaoTalk_20261209_123649256_27.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@1908e7ac12803ce2557dc9135da5184ae0405607/images/post_img_1796792381411_d298_KakaoTalk_20261209_123649256_28.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@5ff60d542ff6c0f66c9226273b7460504d8c6970/images/post_img_1796792383507_uesl_KakaoTalk_20261209_123715573_02.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@f9a73c12fc84d7252fb1d0b3961d12d95b83e21c/images/post_img_1796792385573_9hs9_KakaoTalk_20261209_123715573_04.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e9562becfd84e94c9151f4dd3420b3c15adf09f7/images/post_img_1796792387263_jdqh_KakaoTalk_20261209_123715573_06.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ebc5d51cd708a9f427319deab33dfe7a9ebb5b84/images/post_img_1796792389273_4bud_KakaoTalk_20261209_123715573_11.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a7f645d2059add1e83bcf84afb712f0909dc0db6/images/post_img_1796792390942_jhg4_KakaoTalk_20261209_123715573_12.jpg"
+          ],
+          "officialDocs": [],
+          "coordinates": [
+            35.85901873492954,
+            128.64166527986526
+          ],
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 만촌동 · 만촌역 인근 · 지상 4층 · 전용 82.03평",
+            "axis1": "지하철 접근: 만촌역(직선 약 350m · 도보 약 5분), 담티역(직선 약 960m · 도보 약 15분). 인접 도로·노선: 달구벌대로·청호로·화랑로, 대구도시철도 2호선 만촌역·담티역 라인. 건물 설비: 주차 6대 · 승강기 1대.",
+            "axis2": "소재 권역: 대구 수성구 만촌동. 만촌네거리 상업·업무 밀집 구간, 만촌역 인근 주상복합 및 아파트 주거지, 수성구 학군(오성·경신·혜화·대륜 등) 및 생활·의료 시설이 형성되어 있습니다.",
+            "axis3": "보증금 5,000만원 / 월세 280만원(전용 평당 약 3.4만원) · 권리금 무권리. 규모·층수: 약 82.03평 · 지상 4층 (총 지하 1층~지상 5층). 건축물 현황: 사용승인 1997.01.20. 공용관리비: 월 65만원. 확인 스펙: 엘리베이터 유 · 내부화장실 · 냉난방기 있음 · 무권리 · 인테리어 완비 · 룸/칸막이 완비 · 즉시입주 가능.",
+            "axis4": "지상 4층 · 전용 약 82.03평 중대형 고층 호실 기준: 법인 사무실·지사, 전문 학원·어학원, 세무·법무·컨설팅 오피스, 스튜디오 등 엘리베이터 이용 목적방문 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          }
+        }
+      ]
+    },
     {
       "id": "br_mxfnv4a5",
       "customerName": "관리형독서실",
