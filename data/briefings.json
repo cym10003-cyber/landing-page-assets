@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796802176734,
+  "updatedAt": 1796802191035,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -124,7 +124,7 @@
       "maxStaySec": 7,
       "pdfCount": 0,
       "callCount": 0,
-      "mapClickCount": 0,
+      "mapClickCount": 1,
       "favCount": 0,
       "items": [
         {
@@ -252,7 +252,7 @@
           "autoSyncPost": false
         }
       ],
-      "lastEngagedTs": 1796802176734
+      "lastEngagedTs": 1796802191035
     },
     {
       "id": "br_mxfnv4a5",
