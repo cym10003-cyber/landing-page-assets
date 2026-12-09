@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796801982052,
+  "updatedAt": 1796801983967,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "만촌동",
       "createdAt": "2026. 12. 09",
-      "updatedAt": 1796801979645,
+      "updatedAt": 1796801980837,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -102,7 +102,7 @@
       "showYield": true,
       "showMap": true,
       "showDistrictReport": true,
-      "showSimulator": true,
+      "showSimulator": false,
       "showRealTradeBrief": false,
       "showCommercialBrief": false,
       "generalNote": "원장님 검토해보시고 보시려면 편하게 연락주세요^^",
