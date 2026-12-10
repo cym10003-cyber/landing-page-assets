@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796883684717,
+  "updatedAt": 1796884069168,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -462,7 +462,7 @@
       "customerPhone": "",
       "title": "황금메딕스타워 6층",
       "createdAt": "2026. 12. 07",
-      "updatedAt": 1796883683702,
+      "updatedAt": 1796884067220,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -676,7 +676,7 @@
             "대로변/코너",
             "역세권"
           ],
-          "agentComment": "• 현재 철거된 상태로 바로 인테리어 가능합니다.\n• 천장형냉난방기 2대, 벽걸이에어컨 1대 기본옵션\n• 주차 20대, 건물뒤에 자주식주차장이 있음, 고정주차 1대, 고객주차 무료, 주차관리인이 있음\n• 전용 약 50평 정도 예상\n• 월세 최대한 조율해보겠습니다.",
+          "agentComment": "• 현재 철거된 상태로 바로 인테리어 가능합니다.\n• 천장형냉난방기 2대, 벽걸이에어컨 1대 기본옵션\n• 주차 20대, 건물뒤에 자주식주차장이 있음, 고정주차 1대, 고객주차 무료, 주차관리인이 있음\n• 전용 약 50평 정도 예상\n• 월세 최대한 조율해보겠습니다.\n• 제2종근린생활시설(학원)",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784791411987_5b75_KakaoTalk_20260723_160623106_01.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784791413840_cr55_KakaoTalk_20260723_160623106_03.jpg",
@@ -694,7 +694,23 @@
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784791435589_i7xf_KakaoTalk_20260723_160623106_29.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784791437440_ay8s_KakaoTalk_20260723_160634262_05.jpg"
           ],
-          "officialDocs": [],
+          "officialDocs": [
+            {
+              "id": "doc_1796883994395_spq8",
+              "docType": "건축물대장",
+              "fileName": "수성동1가 72-2.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@2e42dd84cf84776c0201572ca07d79b59b82c099/docs/official_pdf_1796883979363_1tub.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ad038db2d5af6edb3b6e4557f44b4f77e4ceb58a/images/post_img_1796883982193_9mvs_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c5293219e0aa388367ab2c13f1ecd5f3cc47f36e/images/post_img_1796883984402_mnt2_page_2.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@0e99d870be0cb2e1b9d99ce2db8402c731372457/images/post_img_1796883987032_dpa5_page_3.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@dba64f141bd60579d66019c1d761d08241933fa1/images/post_img_1796883989289_rm8y_page_4.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c161b9e0ace96d99a89ed851b3cd76e761333cb2/images/post_img_1796883991654_mo8m_page_5.png"
+              ],
+              "pageCount": 5,
+              "uploadedAt": 1796883994395
+            }
+          ],
           "coordinates": [
             35.859470486575,
             128.612564210134
@@ -771,14 +787,28 @@
             "대로변/코너",
             "역세권"
           ],
-          "agentComment": "• 대구은행역 초역세권, 인테리어 완비된 사무실\n• 중앙홀, 칸막이공간 9개\n• 천장형냉난방기 설치됨, 엘리베이터있음\n• 주차 현황상 10대 정도 가능하며, 고정주차 1대 제공",
+          "agentComment": "• 대구은행역 초역세권, 인테리어 완비된 사무실\n• 중앙홀, 칸막이공간 9개\n• 천장형냉난방기 설치됨, 엘리베이터있음\n• 주차 현황상 10대 정도 가능하며, 고정주차 1대 제공\n• 제1종근린생활시설(의원)",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@51301676ee56800796534e52068356fb7f026992/images/post_img_1796342930642_sh91_KakaoTalk_20261204_075902705.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@afe0082ca3cc56b9a03745578217eda83256042a/images/post_img_1796342932383_9yh2_KakaoTalk_20261204_075902705_01.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c60c3b8a075458ea7c13c50965be398817cff8d7/images/post_img_1796342933855_03k1_KakaoTalk_20261204_075902705_02.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c8bd19d39a8967ecb31d1905d19266c6bd9917d4/images/post_img_1796342935751_x82q_KakaoTalk_20261204_075902705_03.jpg"
           ],
-          "officialDocs": [],
+          "officialDocs": [
+            {
+              "id": "doc_1796884063075_6i6n",
+              "docType": "건축물대장",
+              "fileName": "수성동1가 37-4.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@fc6c3af0fc139decbbe1abcc726806280378f3f7/docs/official_pdf_1796884053241_xq04.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@7b57b0c9666cee0910efdc4eae0a8a9ca5300d04/images/post_img_1796884056108_4jid_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@3a0d3a2419ee7b2729d0d5cb636a057b4bb63a17/images/post_img_1796884058606_dy7d_page_2.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@3dcc7ecc846381451fc8ac42b7e719fb9045075f/images/post_img_1796884060628_3vee_page_3.png"
+              ],
+              "pageCount": 3,
+              "uploadedAt": 1796884063075
+            }
+          ],
           "coordinates": [
             35.858998836884,
             128.613735748741
@@ -833,7 +863,7 @@
             "evacuationNote": ""
           },
           "floorRows": [],
-          "title": "K빌딩",
+          "title": "K빌딩 2층",
           "address": "대구광역시 수성구 중동 29-5번지",
           "currentFloor": "지상 2층",
           "totalFloor": "지하 1층~지상 6층",
@@ -855,7 +885,7 @@
             "즉시입주 가능",
             "대로변/코너"
           ],
-          "agentComment": "• 수성구 중동 대로변의 주차 편리한 무권리 사무실\n• 고정주차 3~4대, 주차관리원이 있어 주차 매우 편리\n• 내부화장실 2개, 엘베\n• 전용 약 50평 정도",
+          "agentComment": "• 수성구 중동 대로변의 주차 편리한 무권리 사무실\n• 주차 18대(자주식), 고정주차 3대, 주차관리원이 있어 주차 매우 편리\n• 내부화장실 2개, 엘베\n• 전용 약 50평\n• 제1종근린생활시설(의원)",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016084730_hw04_KakaoTalk_20251030_091352764_02.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016086201_fp81_KakaoTalk_20251030_091352764_05.jpg",
@@ -922,8 +952,8 @@
             "evacuationNote": ""
           },
           "floorRows": [],
-          "title": "대구 수성구 중동 인테리어완비 무권리 사무실 임대 상가",
-          "address": "대구광역시 수성구 중동",
+          "title": "K빌딩 5층",
+          "address": "대구광역시 수성구 중동 29-5번지",
           "currentFloor": "지상 5층",
           "totalFloor": "지하 1층~지상 6층",
           "floor": "지상 5층 / 총 지하 1층~지상 6층",
@@ -945,7 +975,7 @@
             "즉시입주 가능",
             "대로변/코너"
           ],
-          "agentComment": "• 수성구 중동 대로변의 주차 편리한 무권리 사무실\n• 고정주차 4대, 주차관리원이 있어 주차 매우 편리\n• 내부화장실 2개, 엘베",
+          "agentComment": "• 수성구 중동 대로변의 주차 편리한 무권리 사무실\n• 주차 18대(자주식), 고정주차 4대, 주차관리원이 있어 주차 매우 편리\n• 내부화장실 2개, 엘베\n• 5층 전층이며 전용 약 90평\n• 기타일반업무시설(사무소)",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016190405_0sdu_KakaoTalk_20251030_091235963_13.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016192207_1d2g_KakaoTalk_20251030_091235963_14.jpg",
@@ -962,8 +992,8 @@
           ],
           "officialDocs": [],
           "coordinates": [
-            35.849752466566805,
-            128.61338675022128
+            35.849815246579,
+            128.613565093192
           ],
           "districtReport": {
             "enabled": true,
@@ -985,7 +1015,9 @@
             "title": "",
             "body": "",
             "updatedAt": ""
-          }
+          },
+          "_addressDirty": false,
+          "_lastGeocodedAddr": "대구광역시 수성구 중동 29-5번지"
         }
       ]
     },
