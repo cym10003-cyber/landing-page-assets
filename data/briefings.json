@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796884069168,
+  "updatedAt": 1796884215327,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -462,7 +462,7 @@
       "customerPhone": "",
       "title": "황금메딕스타워 6층",
       "createdAt": "2026. 12. 07",
-      "updatedAt": 1796884067220,
+      "updatedAt": 1796884214174,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -676,7 +676,7 @@
             "대로변/코너",
             "역세권"
           ],
-          "agentComment": "• 현재 철거된 상태로 바로 인테리어 가능합니다.\n• 천장형냉난방기 2대, 벽걸이에어컨 1대 기본옵션\n• 주차 20대, 건물뒤에 자주식주차장이 있음, 고정주차 1대, 고객주차 무료, 주차관리인이 있음\n• 전용 약 50평 정도 예상\n• 월세 최대한 조율해보겠습니다.\n• 제2종근린생활시설(학원)",
+          "agentComment": "• 현재 철거된 상태로 바로 인테리어 가능합니다.\n• 천장형냉난방기 2대, 벽걸이에어컨 1대 기본옵션\n• 주차 20대, 건물뒤에 자주식주차장이 있음, 고정주차 1대, 고객주차 무료, 주차관리인이 있음\n• 전용 약 50평 정도 예상\n• 월세 최대한 조율해보겠습니다.\n• 본 건물 다른 매물이 3층에도 있습니다.  약 66.89평/보5000만/월250만/관35만  \n• 제2종근린생활시설(학원)",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784791411987_5b75_KakaoTalk_20260723_160623106_01.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784791413840_cr55_KakaoTalk_20260723_160623106_03.jpg",
@@ -898,7 +898,21 @@
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016098551_9w12_KakaoTalk_20251030_091352764_22.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016100174_x8qs_KakaoTalk_20251030_091352764_23.jpg"
           ],
-          "officialDocs": [],
+          "officialDocs": [
+            {
+              "id": "doc_1796884108229_u314",
+              "docType": "건축물대장",
+              "fileName": "중동 29-5.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@0c0db786a3584c9f1e1695abe0e5cb8052f9b931/docs/official_pdf_1796884098324_1fae.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@f3067a6edf5c26cb4df15ce2ae07356fab644d19/images/post_img_1796884101252_337m_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@7f9edf728e332855ab25c3605a64b293ba1e0f3e/images/post_img_1796884103606_abpt_page_2.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@d6a367762099bf84de0e2e530ccc0ce60668f972/images/post_img_1796884106139_3xx6_page_3.png"
+              ],
+              "pageCount": 3,
+              "uploadedAt": 1796884108229
+            }
+          ],
           "coordinates": [
             35.849815246579,
             128.613565093192
@@ -990,7 +1004,21 @@
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016206590_xuee_KakaoTalk_20251030_091247336_05.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016208389_w1y3_KakaoTalk_20251030_091247336_06.jpg"
           ],
-          "officialDocs": [],
+          "officialDocs": [
+            {
+              "id": "doc_1796884122061_kd3e",
+              "docType": "건축물대장",
+              "fileName": "중동 29-5.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@b3cbc6813f862e107b82a39cd1919768cf673830/docs/official_pdf_1796884112742_v6j2.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@8c27f0e934a9a510568e01575316349c529d24c9/images/post_img_1796884115421_nprx_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@b2213885fb295e8a4ab4b16199d3e1200d247bce/images/post_img_1796884117949_pvjm_page_2.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@bd961b560be0a4b3186a1225b98c6ecb40fa7f7f/images/post_img_1796884120302_wvyv_page_3.png"
+              ],
+              "pageCount": 3,
+              "uploadedAt": 1796884122061
+            }
+          ],
           "coordinates": [
             35.849815246579,
             128.613565093192
