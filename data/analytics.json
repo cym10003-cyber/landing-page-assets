@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 10670,
-  "todayPageviews": 32,
+  "totalPageviews": 10671,
+  "todayPageviews": 33,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -4933,11 +4933,11 @@
     },
     "2026-12-10": {
       "date": "2026-12-10",
-      "count": 32,
+      "count": 33,
       "uniqueCount": 16,
       "referrers": {
         "직접 접속 / 카카오톡 링크": 10,
-        "네이버 (Naver)": 8,
+        "네이버 (Naver)": 9,
         "perplexity.ai": 1
       },
       "postViews": {
