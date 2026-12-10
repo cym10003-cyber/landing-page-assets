@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796883553793,
+  "updatedAt": 1796883684717,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -462,7 +462,7 @@
       "customerPhone": "",
       "title": "황금메딕스타워 6층",
       "createdAt": "2026. 12. 07",
-      "updatedAt": 1796883551817,
+      "updatedAt": 1796883683702,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -833,8 +833,8 @@
             "evacuationNote": ""
           },
           "floorRows": [],
-          "title": "대구 수성구 중동 무권리 사무실 임대",
-          "address": "대구광역시 수성구 중동",
+          "title": "K빌딩",
+          "address": "대구광역시 수성구 중동 29-5번지",
           "currentFloor": "지상 2층",
           "totalFloor": "지하 1층~지상 6층",
           "floor": "지상 2층 / 총 지하 1층~지상 6층",
@@ -855,7 +855,7 @@
             "즉시입주 가능",
             "대로변/코너"
           ],
-          "agentComment": "• 수성구 중동 대로변의 주차 편리한 무권리 사무실\n• 고정주차 3-4대, 주차관리원이 있어 주차 매우 편리\n• 내부화장실 2개, 엘베",
+          "agentComment": "• 수성구 중동 대로변의 주차 편리한 무권리 사무실\n• 고정주차 3~4대, 주차관리원이 있어 주차 매우 편리\n• 내부화장실 2개, 엘베\n• 전용 약 50평 정도",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016084730_hw04_KakaoTalk_20251030_091352764_02.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016086201_fp81_KakaoTalk_20251030_091352764_05.jpg",
@@ -870,8 +870,8 @@
           ],
           "officialDocs": [],
           "coordinates": [
-            35.849752466566805,
-            128.6135905981064
+            35.849815246579,
+            128.613565093192
           ],
           "districtReport": {
             "enabled": true,
@@ -880,6 +880,98 @@
             "axis2": "소재 권역: 대구 수성구 중동. 수성구 중동 아파트·주택 주거지와 효성병원 등 의료·근린생활시설이 위치한 구역입니다.",
             "axis3": "보증금 5,000만원 / 월세 180만원(전용 평당 약 2.5만원) · 권리금 무권리. 규모·층수: 약 72평 · 지상 2층 (총 지하 1층~지상 6층). 건축물 현황: 사용승인 2005.12.20. 공용관리비: 월 50만원. 확인 스펙: 주차 편함 · 엘리베이터 유 · 내부화장실 · 무권리 · 즉시입주 가능 · 대로변/코너.",
             "axis4": "지상 2층 · 전용 약 72평 중대형 저층 호실 기준: 병의원·학원·필라테스/피트니스, 법인 사무실, 중대형 전문음식점 등 간판 노출과 계단·엘리베이터 접근을 병행하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "_addressDirty": false,
+          "_lastGeocodedAddr": "대구광역시 수성구 중동 29-5번지"
+        },
+        {
+          "itemId": "item_1796883683663_1mwl",
+          "postId": "1784016220099",
+          "propNo": "1348",
+          "tradeType": "rent",
+          "isBuilding": false,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "2005.12.20",
+            "parkingInfo": "18대",
+            "elevatorInfo": "1대",
+            "officialLandPrice": "",
+            "direction": "남향(건물 1층 주출입구 기준)",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "title": "대구 수성구 중동 인테리어완비 무권리 사무실 임대 상가",
+          "address": "대구광역시 수성구 중동",
+          "currentFloor": "지상 5층",
+          "totalFloor": "지하 1층~지상 6층",
+          "floor": "지상 5층 / 총 지하 1층~지상 6층",
+          "area": "약 112평",
+          "deposit": 5000,
+          "rent": 250,
+          "rentVat": true,
+          "managementFee": 80,
+          "maintVat": false,
+          "premium": 0,
+          "premiumText": "무권리",
+          "salePrice": 0,
+          "badges": [
+            "주차 편함",
+            "엘리베이터 유",
+            "내부화장실",
+            "무권리",
+            "인테리어 완비",
+            "즉시입주 가능",
+            "대로변/코너"
+          ],
+          "agentComment": "• 수성구 중동 대로변의 주차 편리한 무권리 사무실\n• 고정주차 4대, 주차관리원이 있어 주차 매우 편리\n• 내부화장실 2개, 엘베",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016190405_0sdu_KakaoTalk_20251030_091235963_13.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016192207_1d2g_KakaoTalk_20251030_091235963_14.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016193399_x5rh_KakaoTalk_20251030_091235963_15.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016195237_bctu_KakaoTalk_20251030_091235963_18.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016196993_k4e2_KakaoTalk_20251030_091235963_21.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016198561_gk7t_KakaoTalk_20251030_091235963_23.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016200132_98pz_KakaoTalk_20251030_091235963_26.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016201847_5n3x_KakaoTalk_20251030_091235963_28.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016203443_uc7c_KakaoTalk_20251030_091247336.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016205191_3amj_KakaoTalk_20251030_091247336_04.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016206590_xuee_KakaoTalk_20251030_091247336_05.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784016208389_w1y3_KakaoTalk_20251030_091247336_06.jpg"
+          ],
+          "officialDocs": [],
+          "coordinates": [
+            35.849752466566805,
+            128.61338675022128
+          ],
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 중동 · 수성구민운동장역 인근 · 지상 5층 · 전용 112평",
+            "axis1": "지하철 접근: 수성구민운동장역(직선 약 290m · 도보 약 4분), 수성시장역(직선 약 630m · 도보 약 10분). 인접 도로·노선: 청수로·신천동로·수성로, 3호선 수성구민운동장역·황금역 접근. 건물 설비: 주차 18대 · 승강기 1대.",
+            "axis2": "소재 권역: 대구 수성구 중동. 수성구 중동 아파트·주택 주거지와 효성병원 등 의료·근린생활시설이 위치한 구역입니다.",
+            "axis3": "보증금 5,000만원 / 월세 250만원(전용 평당 약 2.2만원) · 권리금 무권리. 규모·층수: 약 112평 · 지상 5층 (총 지하 1층~지상 6층). 건축물 현황: 사용승인 2005.12.20. 공용관리비: 월 80만원. 확인 스펙: 주차 편함 · 엘리베이터 유 · 내부화장실 · 무권리 · 인테리어 완비 · 즉시입주 가능 · 대로변/코너.",
+            "axis4": "지상 5층 · 전용 약 112평 대형 고층 호실 기준: 법인 본사·지사·기관 사옥, 금융·보험·컨설팅 지점, 대형 학원·교육센터, 중대형 병의원·클리닉 등 엘리베이터 접근 기반 업무·목적방문 시설 용도에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
           },
           "realTradeBrief": {
