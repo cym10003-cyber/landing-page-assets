@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796887539612,
+  "updatedAt": 1796888288751,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -487,7 +487,7 @@
           "at": "12. 10. 16:25",
           "ts": 1796887539612,
           "device": "모바일",
-          "staySec": 0
+          "staySec": 3600
         },
         {
           "at": "12. 10. 16:22",
@@ -544,7 +544,7 @@
           "staySec": 30
         }
       ],
-      "totalStaySec": 4160,
+      "totalStaySec": 7760,
       "maxStaySec": 3600,
       "pdfCount": 1,
       "callCount": 0,
@@ -1078,7 +1078,7 @@
           "_lastGeocodedAddr": "대구광역시 수성구 중동 29-5번지"
         }
       ],
-      "lastEngagedTs": 1796887346840
+      "lastEngagedTs": 1796888288751
     },
     {
       "id": "br_mx8fzk3h",
