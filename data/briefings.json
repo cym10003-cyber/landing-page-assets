@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796882675289,
+  "updatedAt": 1796882706572,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -462,7 +462,7 @@
       "customerPhone": "",
       "title": "황금메딕스타워 6층",
       "createdAt": "2026. 12. 07",
-      "updatedAt": 1796882673866,
+      "updatedAt": 1796882705160,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -704,6 +704,88 @@
             "axis2": "소재 권역: 대구 수성구 수성동1가. 신천 수변 축, 수성동1가 대단지 아파트(신세계·롯데캐슬 등) 주거지 및 달구벌대로 업무·근린 상업시설이 인접해 있습니다.",
             "axis3": "보증금 5,000만원 / 월세 250만원(전용 평당 약 3.7만원) · 권리금 무권리. 규모·층수: 약 66.89평 · 지상 6층 (총 지하 1층~지상 8층). 건축물 현황: 사용승인 2007.08.27. 공용관리비: 월 35만원. 확인 스펙: 주차 편함 · 엘리베이터 유 · 외부화장실 · 냉난방기 있음 · 무권리 · 인테리어 완비 · 즉시입주 가능.",
             "axis4": "지상 6층 · 전용 약 66.89평 중대형 고층 호실 기준: 병의원·전문 클리닉, 법인 사무실·지사, 전문 학원·어학원, 세무·법무·컨설팅 오피스, 스튜디오 등 엘리베이터 이용 목적방문 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          }
+        },
+        {
+          "itemId": "item_1796882705121_s08j",
+          "postId": "1796343020165",
+          "propNo": "1846",
+          "tradeType": "rent",
+          "isBuilding": false,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "1990.08.10",
+            "parkingInfo": "x (현황상 건물 안쪽에 주차장이 있으며 10대정도 가능)",
+            "elevatorInfo": "x (현황상 엘리베이터가 있음)",
+            "officialLandPrice": "",
+            "direction": "동향(건물 1층 주출입구 기준)",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "title": "대구은행역 수성구 수성동1가 인테리어최상급 칸막이공간9개 엘베 주차가능 상가",
+          "address": "대구광역시 수성구 수성동1가",
+          "currentFloor": "지상 3층",
+          "totalFloor": "지하 1층~지상 5층",
+          "floor": "지상 3층 / 총 지하 1층~지상 5층",
+          "area": "약 85.82평",
+          "deposit": 5000,
+          "rent": 250,
+          "rentVat": true,
+          "managementFee": 10,
+          "maintVat": false,
+          "premium": 0,
+          "premiumText": "소액 문의 (적극협의 가능)",
+          "salePrice": 0,
+          "badges": [
+            "냉난방기 있음",
+            "무권리",
+            "인테리어 완비",
+            "룸/칸막이 완비",
+            "즉시입주 가능",
+            "대로변/코너",
+            "역세권"
+          ],
+          "agentComment": "• 대구은행역 초역세권, 인테리어 완비된 사무실\n• 중앙홀, 칸막이공간 9개\n• 천장형냉난방기 설치됨, 엘리베이터있음",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@51301676ee56800796534e52068356fb7f026992/images/post_img_1796342930642_sh91_KakaoTalk_20261204_075902705.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@afe0082ca3cc56b9a03745578217eda83256042a/images/post_img_1796342932383_9yh2_KakaoTalk_20261204_075902705_01.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c60c3b8a075458ea7c13c50965be398817cff8d7/images/post_img_1796342933855_03k1_KakaoTalk_20261204_075902705_02.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c8bd19d39a8967ecb31d1905d19266c6bd9917d4/images/post_img_1796342935751_x82q_KakaoTalk_20261204_075902705_03.jpg"
+          ],
+          "officialDocs": [],
+          "coordinates": [
+            35.85891785578162,
+            128.61392050981522
+          ],
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 수성동1가 · 대구은행역 인근 · 지상 3층 · 전용 85.82평",
+            "axis1": "지하철 접근: 대구은행역(직선 약 130m · 도보 약 2분), 수성시장역(직선 약 570m · 도보 약 9분). 인접 도로·노선: 달구벌대로·신천동로·신천대로, 2호선 대구은행역·3호선 수성시장역 인접. 건물 설비: 주차 x (현황상 건물 안쪽에 주차장이 있으며 10대정도 가능) · 승강기 x (현황상 엘리베이터가 있음).",
+            "axis2": "소재 권역: 대구 수성구 수성동1가. 신천 수변 축, 수성동1가 대단지 아파트(신세계·롯데캐슬 등) 주거지 및 달구벌대로 업무·근린 상업시설이 인접해 있습니다.",
+            "axis3": "보증금 5,000만원 / 월세 250만원(전용 평당 약 2.9만원) · 권리금 협의. 규모·층수: 약 85.82평 · 지상 3층 (총 지하 1층~지상 5층). 건축물 현황: 사용승인 1990.08.10. 공용관리비: 월 10만원. 확인 스펙: 냉난방기 있음 · 무권리 · 인테리어 완비 · 룸/칸막이 완비 · 즉시입주 가능 · 대로변/코너.",
+            "axis4": "지상 3층 · 전용 약 85.82평 중대형 저층 호실 기준: 병의원·학원·필라테스/피트니스, 법인 사무실, 중대형 전문음식점 등 간판 노출과 계단·엘리베이터 접근을 병행하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
           },
           "realTradeBrief": {
