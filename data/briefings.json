@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796967488969,
+  "updatedAt": 1796968226175,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -284,7 +284,7 @@
       "customerPhone": "",
       "title": "관리형독서실 추천 매물리스트",
       "createdAt": "2026. 12. 09",
-      "updatedAt": 1796967488744,
+      "updatedAt": 1796968225279,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -515,7 +515,8 @@
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e618c4cf4d879e80505e682e099c1b8ebf71448f/images/post_img_1796967155868_lwdz_KakaoTalk_20261211_141202750_21.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@f22487ab975cac1f3dab6ed384c6a1b569291fae/images/post_img_1796967158084_5h87_KakaoTalk_20261211_141202750_24.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@62d443d647210e1812eb6b262271baaea32b3106/images/post_img_1796967161427_3tzj_KakaoTalk_20261211_141202750_25.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@156c1d834c83b2eab3e2f07e9ececb474f97da10/images/post_img_1796967165974_2atq_KakaoTalk_20261211_141202750_26.jpg"
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@156c1d834c83b2eab3e2f07e9ececb474f97da10/images/post_img_1796967165974_2atq_KakaoTalk_20261211_141202750_26.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@daace6bac2f186d812d98a572b2f3d34f2d43c4f/images/post_img_1796968212127_i5jb_____________.jpg"
           ],
           "coordinates": [
             35.858633050629,
@@ -577,6 +578,39 @@
               ],
               "pageCount": 3,
               "uploadedAt": 1796961293659
+            },
+            {
+              "id": "doc_1796968190845_j7mr",
+              "docType": "도면",
+              "fileName": "진주빌딩 교육연구시설(학원) 평면도.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e50d30284cfcde2058dd85d663b7e44fc3061f0e/docs/official_pdf_1796968185262_bg0b.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@2ab6cf6d9a886e947a29a46fd239a667b1ea45ca/images/post_img_1796968188423_tfrn_page_1.png"
+              ],
+              "pageCount": 1,
+              "uploadedAt": 1796968190845
+            },
+            {
+              "id": "doc_1796968201036_mdsv",
+              "docType": "도면",
+              "fileName": "진주빌딩 13층 간판 시안.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@d54f9999cb26c6d2cdc727e21aa966135acf2c98/docs/official_pdf_1796968196406_ehcp.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@9c8b14fbdaf2bcc2635e10377c62966dc7607806/images/post_img_1796968198370_1e97_page_1.png"
+              ],
+              "pageCount": 1,
+              "uploadedAt": 1796968201036
+            },
+            {
+              "id": "doc_1796968204798_o166",
+              "docType": "도면",
+              "fileName": "진주빌딩 외부간판 시안.jpg",
+              "pdfUrl": "",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@f77fd2ed5d2ed07dba257b3e877433b4fdae287c/images/post_img_1796968201052_qdqs_____________.jpg"
+              ],
+              "pageCount": 1,
+              "uploadedAt": 1796968204798
             }
           ]
         },
