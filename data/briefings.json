@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796969178550,
+  "updatedAt": 1796969192949,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -108,11 +108,18 @@
       "generalNote": "원장님 진주빌딩 6층 임대료조건과 내부사진, 도면, 간판시안 보내드립니다^^",
       "attachedMemoIds": [],
       "customerPicks": [],
-      "viewCount": 0,
-      "lastViewedAt": "",
-      "lastViewedTs": 0,
-      "lastViewDevice": "",
-      "viewHistory": [],
+      "viewCount": 1,
+      "lastViewedAt": "12. 11. 15:06",
+      "lastViewedTs": 1796969192949,
+      "lastViewDevice": "PC",
+      "viewHistory": [
+        {
+          "at": "12. 11. 15:06",
+          "ts": 1796969192949,
+          "device": "PC",
+          "staySec": 0
+        }
+      ],
       "totalStaySec": 0,
       "maxStaySec": 0,
       "pdfCount": 0,
