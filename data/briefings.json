@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796968565802,
+  "updatedAt": 1796968763166,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "범어동 206-3번지 진주빌딩 6층",
       "createdAt": "2026. 12. 11",
-      "updatedAt": 1796968565586,
+      "updatedAt": 1796968763130,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -107,7 +107,6 @@
       "showCommercialBrief": false,
       "generalNote": "원장님 진주빌딩 6층 임대료조건과 내부사진, 도면, 간판시안 보내드립니다^^",
       "attachedMemoIds": [
-        "memo_doc_rent",
         "memo_special_terms_rent"
       ],
       "customerPicks": [],
@@ -148,8 +147,8 @@
             "evacuationNote": ""
           },
           "floorRows": [],
-          "title": "대구학원임대 무권리 사무실 범어동 수성구청역 초역세권 달구벌대로 신축 진주빌딩",
-          "address": "대구광역시 수성구 범어동",
+          "title": "범어동 206-3번지 진주빌딩 6층",
+          "address": "대구광역시 수성구 범어동 206-3번지",
           "currentFloor": "지상 6층",
           "totalFloor": "지하 1층~지상 13층",
           "floor": "지상 6층 / 총 지하 1층~지상 13층",
@@ -172,7 +171,7 @@
             "대로변/코너",
             "역세권"
           ],
-          "agentComment": "• 범어동 달구벌대로 최신축 무권리 진주빌딩\n• 주차 49대, 고정주차 2대 제공, 고객주차 1시간 무료\n• 엘리베이터 2대, 내부화장실 2개",
+          "agentComment": "• 범어동 달구벌대로 최신축 무권리 진주빌딩\n• 공급 약 99.4평 (328.62㎡), 전용 약 90평 (297.52㎡)\n• 주차 49대, 고정주차 2대, 고객주차 1시간 무료\n• 엘리베이터 2대, 내부화장실 2개\n• 천장형냉난방기 6대 기본옵션\n• 교육연구시설(학원)",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@0b49f6712aaef4bb9b8fb631e831aa2471a6e945/images/post_img_1796966697200_f2e3_KakaoTalk_20261211_141202750_05.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@9047f50ffb54c760a207f4e4831d1ec790cf1b40/images/post_img_1796966177635_eqga_KakaoTalk_20261211_141202750_06.jpg",
@@ -186,14 +185,66 @@
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@06acfbd2882b538e7d4b7fb309d36b4a2d1d7c14/images/post_img_1796966195663_ebpx_KakaoTalk_20261211_141202750_15.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@503caa8e2efa76f45d0c1876fbe65c4e544ef7dc/images/post_img_1796966197529_zi3l_KakaoTalk_20261211_141202750_16.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@383ac6f0bde7819ec0ffd7a299218e4619fea40a/images/post_img_1796966199596_sjuu_KakaoTalk_20261211_141202750_17.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@54d88ede36b50d4c809776d7b0c6b97554dd5bba/images/post_img_1796966201722_cvdx_KakaoTalk_20261211_141202750_20.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@8b4cbc01536379e3b637c48674af1769514d4b46/images/post_img_1796966203849_jzd0_KakaoTalk_20261211_141202750_21.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@9b382baf7da95f2e744783cdcda6e5ec3a886b3e/images/post_img_1796966206171_k3ko_KakaoTalk_20261211_141202750_25.jpg"
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@fdb5e8c10ba0850cc8316d9860343c1b2aac5268/images/post_img_1796968678484_rnr6_KakaoTalk_20261211_141202750_04.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@7094b7a576c9f66e1c7235fde6c4d0d7832d943a/images/post_img_1796968680969_doxu_KakaoTalk_20261211_141202750_07.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@1f8ae3bfb093fba85e4b7cd8269af8eef33c91eb/images/post_img_1796968683227_szif_KakaoTalk_20261211_141202750_20.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@2f0aa0beb2eac954452f2a3db242c0eb5adc88b2/images/post_img_1796968686491_vek2_KakaoTalk_20261211_141202750_21.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@fe66bde0b79ff194a97cc57ac94cf899539cdbce/images/post_img_1796968689316_4147_KakaoTalk_20261211_141202750_24.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@3d6b5123db55fc626a78edc3a3c5886bc422ee38/images/post_img_1796968692490_8c5a_KakaoTalk_20261211_141202750_25.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a738527ae589d611ff35262ecbe5a4209fe3ed65/images/post_img_1796968695874_qo5z_KakaoTalk_20261211_141202750_26.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@249e59e820d22f2ff4344cb1cbf577e1d2e008ae/images/post_img_1796968717441_m313_____________.jpg"
           ],
-          "officialDocs": [],
+          "officialDocs": [
+            {
+              "id": "doc_1796968737856_77eg",
+              "docType": "건축물대장",
+              "fileName": "범어동 206-3 진주빌딩 건축물대장.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@55343cf0151c78187dfd213a7c01b96dd03f52fc/docs/official_pdf_1796968727331_cisg.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@5c4b607afa324c3c5f7c973353a8e65c72f2a123/images/post_img_1796968730809_yey3_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@51205ac001bc9ce7499be52ad4d9184235bdc8eb/images/post_img_1796968733303_kvnc_page_2.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@9d2df6c57079f09460180b6057d336ffdc0074b4/images/post_img_1796968735688_7bic_page_3.png"
+              ],
+              "pageCount": 3,
+              "uploadedAt": 1796968737856
+            },
+            {
+              "id": "doc_1796968742718_cc1w",
+              "docType": "도면",
+              "fileName": "진주빌딩 교육연구시설(학원) 평면도.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@b285e7025a4de33226ee7405ead32e732abf159e/docs/official_pdf_1796968732708_5ie2.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a55b9721da501f56cb01a9f168c1da55ee4e3702/images/post_img_1796968740016_pxxg_page_1.png"
+              ],
+              "pageCount": 1,
+              "uploadedAt": 1796968742718
+            },
+            {
+              "id": "doc_1796968754799_64td",
+              "docType": "도면",
+              "fileName": "진주빌딩 13층 간판 시안.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a361435f5895dd562845427aac293e0d04871166/docs/official_pdf_1796968748919_xwce.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@9a492a67bb2de30f78c1cde9c0cbac6d2902efbb/images/post_img_1796968751712_7rc0_page_1.png"
+              ],
+              "pageCount": 1,
+              "uploadedAt": 1796968754799
+            },
+            {
+              "id": "doc_1796968758608_uui1",
+              "docType": "도면",
+              "fileName": "진주빌딩 외부간판 시안.jpg",
+              "pdfUrl": "",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@dbee57c3aab256fed2368d2671743f9b09d1c730/images/post_img_1796968754813_w3p5_____________.jpg"
+              ],
+              "pageCount": 1,
+              "uploadedAt": 1796968758608
+            }
+          ],
           "coordinates": [
-            35.858536415957545,
-            128.63738983869555
+            35.858633050629,
+            128.637405908032
           ],
           "districtReport": {
             "enabled": true,
@@ -215,7 +266,9 @@
             "title": "",
             "body": "",
             "updatedAt": ""
-          }
+          },
+          "_addressDirty": false,
+          "_lastGeocodedAddr": "대구광역시 수성구 범어동 206-3번지"
         }
       ]
     },
