@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796968241861,
+  "updatedAt": 1796968303782,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -284,7 +284,7 @@
       "customerPhone": "",
       "title": "관리형독서실 추천 매물리스트",
       "createdAt": "2026. 12. 09",
-      "updatedAt": 1796968241447,
+      "updatedAt": 1796968303557,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -613,137 +613,6 @@
               "uploadedAt": 1796968204798
             }
           ]
-        },
-        {
-          "itemId": "item_1796961317690_kp66",
-          "postId": "1796961029413",
-          "propNo": "1859",
-          "tradeType": "rent",
-          "isBuilding": false,
-          "buildingSpec": {
-            "exclusiveArea": "약 92.75평 (306.62㎡)",
-            "supplyArea": "약 141.07평 (466.36㎡)",
-            "landArea": "",
-            "buildingArea": "",
-            "grossFloorArea": "",
-            "zoning": "",
-            "landCategory": "",
-            "roadAccess": "",
-            "bcrFar": "",
-            "mainUseStructure": "교육연구시설(학원)",
-            "approvalDate": "2024.07.26",
-            "parkingInfo": "61대",
-            "elevatorInfo": "2대",
-            "officialLandPrice": "",
-            "direction": "서향(건물 1층 주출입구 기준)",
-            "evacuationNote": ""
-          },
-          "floorRows": [],
-          "title": "만촌동 1036-2번지 수성엠비션타워 9층",
-          "address": "대구광역시 수성구 만촌동 1036-2번지",
-          "currentFloor": "지상 9층",
-          "totalFloor": "지하 2층~지상 10층",
-          "floor": "지상 9층 / 총 지하 2층~지상 10층",
-          "area": "전용 약 92.75평",
-          "deposit": 10000,
-          "rent": 830,
-          "rentVat": true,
-          "managementFee": 91.7,
-          "maintVat": true,
-          "premium": 0,
-          "premiumText": "무권리",
-          "salePrice": 0,
-          "badges": [
-            "주차 편함",
-            "엘리베이터 유",
-            "외부화장실",
-            "무권리",
-            "렌트프리 협의",
-            "인테리어 완비",
-            "룸/칸막이 완비",
-            "대로변/코너"
-          ],
-          "agentComment": "•공급 약 141.07평 (466.36㎡), 전용 약 92.75평 (306.62㎡)\n• 주차 61대, 고정주차 유료로 2대 가능(1대 8만원), 고객주차 30분 1000원\n• 협약주차장: 만촌동 1036-26번지, 월주차 13만원 부가세포함, 추가 제한없음, 1시간 3000원\n• 엘리베이터 2대, 외부화장실 2개\n• 교육연구시설(학원)",
-          "photos": [
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@6fccbb6f1aede0ef3f09170adfae956ad40ad10e/images/post_img_1796960918338_kh5z_KakaoTalk_20250929_085742641_12.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@81914f625bbc31b296d2068369b48a58b5c646bc/images/post_img_1796960924955_hjlo_KakaoTalk_20250929_085742641_13.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@2e0c09478d1f572b7bec709202e5da5408cef61b/images/post_img_1796960926921_4ctz_KakaoTalk_20250929_085742641_14.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@64ea42d06204e82616105e4d6c05ecfef371138a/images/post_img_1796960928861_4obz_KakaoTalk_20250929_085742641_15.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@bec6cb33a34c5732afdc547a29446a6a1d8edded/images/post_img_1796960930972_k81q_KakaoTalk_20250929_085742641_16.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ff0317c776dcb146877fbbd2a2e23f458c1332d3/images/post_img_1796960933146_vxtw_KakaoTalk_20250929_085742641_17.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@1b38c21e32dc79cfa9ff25ee11ee6936831cc62e/images/post_img_1796960935372_bg3w_KakaoTalk_20250929_085742641_18.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@5acb4451c32bba7f2ac7b35fe72042c1208eb4be/images/post_img_1796960937171_6zr1_KakaoTalk_20250929_085742641_19.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@6da24c128762d774c431f06d4d5684437ed820f9/images/post_img_1796960939234_jxsw_KakaoTalk_20250929_085742641_20.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@0274e5cae6a167fe79b89dd14f140003bd4bca88/images/post_img_1796960940910_t6hz_KakaoTalk_20250929_100119145_06.jpg"
-          ],
-          "officialDocs": [
-            {
-              "id": "doc_1796961545447_ehcq",
-              "docType": "건축물대장",
-              "fileName": "만촌동 1036-2 수성엠비션타워 903호.pdf",
-              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@623a4d10425da7db63257386f9980f6c6eae2df3/docs/official_pdf_1796961538152_gytu.pdf",
-              "pageImages": [
-                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c2dcd7f658f526732e70058649d7ad1a17a3a898/images/post_img_1796961540301_t31e_page_1.png",
-                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@0435e2a21e6fafa9ece0da2a80b39960e45b3278/images/post_img_1796961542847_wgaj_page_2.png"
-              ],
-              "pageCount": 2,
-              "uploadedAt": 1796961545447
-            },
-            {
-              "id": "doc_1796961552861_vhgu",
-              "docType": "건축물대장",
-              "fileName": "만촌동 1036-2 수성엠비션타워 904호.pdf",
-              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@5b5d06b017123f7ede62f890607aac57b4e3b8cb/docs/official_pdf_1796961545458_0fx5.pdf",
-              "pageImages": [
-                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@2793b73db90054af88b4495455abb0f2e85afe7c/images/post_img_1796961548268_ipe6_page_1.png",
-                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@9c06392775cb3cd842d792b86f522a5bb3eb5197/images/post_img_1796961550346_enus_page_2.png"
-              ],
-              "pageCount": 2,
-              "uploadedAt": 1796961552861
-            },
-            {
-              "id": "doc_1796961567734_sjyi",
-              "docType": "건축물대장",
-              "fileName": "만촌동 1036-2 수성엠비션타워.pdf",
-              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@890faa1e409f96079c6100cb9d93c291d65e5a34/docs/official_pdf_1796961552869_34ph.pdf",
-              "pageImages": [
-                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ba803b72a60f3b6fdf93b8e7f865c5529c8d3ee3/images/post_img_1796961556023_q1rg_page_1.png",
-                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@7837796d89ba893f71ed6e5adb5c1b240ba28895/images/post_img_1796961558448_8th7_page_2.png",
-                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@b7536bbcb80cca1f849379ead63f0f8be4719817/images/post_img_1796961561033_oxn7_page_3.png",
-                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@786ec6037bc0dfa22ef2f55dc2ee68d1cb0acdb0/images/post_img_1796961563229_8mqy_page_4.png",
-                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@d3c214f630fa94a109b5db6ba20f78742e953a3b/images/post_img_1796961565628_lghr_page_5.png"
-              ],
-              "pageCount": 5,
-              "uploadedAt": 1796961567734
-            }
-          ],
-          "coordinates": [
-            35.85917552192954,
-            128.64069968461993
-          ],
-          "districtReport": {
-            "enabled": true,
-            "zone": "수성구 만촌동 · 만촌역 인근 · 지상 9층 · 전용 92.75평",
-            "axis1": "지하철 접근: 만촌역(직선 약 440m · 도보 약 7분), 수성구청역(직선 약 920m · 도보 약 14분). 인접 도로·노선: 달구벌대로·청호로·화랑로, 대구도시철도 2호선 만촌역·담티역 라인. 건물 설비: 주차 61대 · 승강기 2대.",
-            "axis2": "소재 권역: 대구 수성구 만촌동. 만촌네거리 상업·업무 밀집 구간, 만촌역 인근 주상복합 및 아파트 주거지, 수성구 학군(오성·경신·혜화·대륜 등) 및 생활·의료 시설이 형성되어 있습니다.",
-            "axis3": "보증금 1억원 / 월세 830만원(전용 평당 약 8.9만원) · 권리금 무권리. 규모·층수: 전용 약 92.75평 (306.62㎡) · 공급 약 141.07평 (466.36㎡) · 전용률 65.7% · 지상 9층 (총 지하 2층~지상 10층). 건축물 현황: 용도/구조 교육연구시설(학원) · 사용승인 2024.07.26. 공용관리비: 월 91.7만원(부가세 별도). 확인 스펙: 주차 편함 · 엘리베이터 유 · 외부화장실 · 무권리 · 렌트프리 협의 · 인테리어 완비 · 룸/칸막이 완비.",
-            "axis4": "지상 9층 · 전용 약 92.75평 대형 고층 호실 기준: 법인 본사·지사·기관 사옥, 금융·보험·컨설팅 지점, 대형 학원·교육센터, 중대형 병의원·클리닉 등 엘리베이터 접근 기반 업무·목적방문 시설 용도에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
-            "manualEdited": false
-          },
-          "realTradeBrief": {
-            "enabled": false,
-            "title": "",
-            "body": "",
-            "updatedAt": ""
-          },
-          "commercialBrief": {
-            "enabled": false,
-            "title": "",
-            "body": "",
-            "updatedAt": ""
-          },
-          "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 수성구 만촌동 1036-2번지"
         }
       ]
     },
