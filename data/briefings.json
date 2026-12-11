@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796966948881,
+  "updatedAt": 1796967228580,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -284,7 +284,7 @@
       "customerPhone": "",
       "title": "관리형독서실 추천 매물리스트",
       "createdAt": "2026. 12. 09",
-      "updatedAt": 1796961637627,
+      "updatedAt": 1796967228592,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -469,7 +469,7 @@
         {
           "itemId": "stealth_1796961100556",
           "postId": "",
-          "propNo": "",
+          "propNo": "1858",
           "tradeType": "rent",
           "title": "범어동 206-3번지 진주빌딩 6층",
           "address": "대구광역시 수성구 범어동 206-3번지",
@@ -481,7 +481,7 @@
           "rent": 900,
           "rentVat": true,
           "managementFee": 138,
-          "maintVat": false,
+          "maintVat": true,
           "premium": 0,
           "premiumText": "무권리",
           "salePrice": 0,
@@ -494,8 +494,28 @@
             "역세권",
             "대로변/코너"
           ],
-          "agentComment": "• 주차 49대, 고정주차 2대, 고객주차 1시간 무료\n• 엘리베이터 2대, 화장실 2개\n• 천장형냉난방기 기본옵션\n• 교육연구시설(학원)",
-          "photos": [],
+          "agentComment": "• 공급 약 99.4평 (328.62㎡), 전용 약 90평 (297.52㎡)\n• 주차 49대, 고정주차 2대, 고객주차 1시간 무료\n• 엘리베이터 2대, 내부화장실 2개\n• 천장형냉난방기 6대 기본옵션\n• 교육연구시설(학원)",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@cc2b350b4081a7a35a6589e2e52e7920a93406e1/images/post_img_1796967038123_t9zu_KakaoTalk_20261211_141202750_05.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@161f51636db5795d3af035ba4a10f6d7a802befe/images/post_img_1796967042209_lld1_KakaoTalk_20261211_141202750_06.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@d34547b08288fa9909657d46822baf0b2704077b/images/post_img_1796967045719_0gh1_KakaoTalk_20261211_141202750_08.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@13fb02108690d6f9cfc9e05b096b86b863af1f5c/images/post_img_1796967048941_dqy8_KakaoTalk_20261211_141202750_09.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@cde3e858c22e27ef0b926b2e6a24c3ad0d19e0f8/images/post_img_1796967052276_rqqc_KakaoTalk_20261211_141202750_10.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@b83fa23d340d3fa7f2d985f0b06f6e21c21b5a04/images/post_img_1796967055297_j2fc_KakaoTalk_20261211_141202750_11.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@f85d849e4197a226fcf88797032b27cd05942f48/images/post_img_1796967057666_cman_KakaoTalk_20261211_141202750_12.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@837fecc14537b121dc948b5a7073cb4f02d13294/images/post_img_1796967060694_8drj_KakaoTalk_20261211_141202750_13.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@8e22b0fcfa2b68c6aef11f370a9d0b406446e42a/images/post_img_1796967063815_pq2j_KakaoTalk_20261211_141202750_14.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@d20fc6134b593484c8614d5e44e07621eb9850e9/images/post_img_1796967067100_p7xi_KakaoTalk_20261211_141202750_15.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a688e9d23621ff168a349005c01da38f98ff428b/images/post_img_1796967070212_8mob_KakaoTalk_20261211_141202750_16.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@316c0938e20fb6bb1f6d3a99e7238cbf5c9873fc/images/post_img_1796967073542_u3wr_KakaoTalk_20261211_141202750_17.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@cf930a352073fb1a28ac83d63d29cc9969dc58d7/images/post_img_1796967146396_ac80_KakaoTalk_20261211_141202750_04.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@9eda60393d7f9c7c6d8ba71ba2d43932d568e0a2/images/post_img_1796967149183_3z0l_KakaoTalk_20261211_141202750_07.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@772f38dd9dcf31a6feaefef5d4a91f88fbb6009c/images/post_img_1796967152780_eecu_KakaoTalk_20261211_141202750_20.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e618c4cf4d879e80505e682e099c1b8ebf71448f/images/post_img_1796967155868_lwdz_KakaoTalk_20261211_141202750_21.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@f22487ab975cac1f3dab6ed384c6a1b569291fae/images/post_img_1796967158084_5h87_KakaoTalk_20261211_141202750_24.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@62d443d647210e1812eb6b262271baaea32b3106/images/post_img_1796967161427_3tzj_KakaoTalk_20261211_141202750_25.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@156c1d834c83b2eab3e2f07e9ececb474f97da10/images/post_img_1796967165974_2atq_KakaoTalk_20261211_141202750_26.jpg"
+          ],
           "coordinates": [
             35.858633050629,
             128.637405908032
@@ -608,7 +628,7 @@
             "룸/칸막이 완비",
             "대로변/코너"
           ],
-          "agentComment": "• 주차 61대, 고정주차 유료로 2대 가능(1대 8만원), 고객주차 30분 1000원\n• 협약주차장: 만촌동 1036-26번지, 월주차 13만원 부가세포함, 추가 제한없음, 1시간 3000원\n• 엘리베이터 2대, 외부화장실 2개\n• 교육연구시설(학원)",
+          "agentComment": "•공급 약 141.07평 (466.36㎡), 전용 약 92.75평 (306.62㎡)\n• 주차 61대, 고정주차 유료로 2대 가능(1대 8만원), 고객주차 30분 1000원\n• 협약주차장: 만촌동 1036-26번지, 월주차 13만원 부가세포함, 추가 제한없음, 1시간 3000원\n• 엘리베이터 2대, 외부화장실 2개\n• 교육연구시설(학원)",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@6fccbb6f1aede0ef3f09170adfae956ad40ad10e/images/post_img_1796960918338_kh5z_KakaoTalk_20250929_085742641_12.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@81914f625bbc31b296d2068369b48a58b5c646bc/images/post_img_1796960924955_hjlo_KakaoTalk_20250929_085742641_13.jpg",
