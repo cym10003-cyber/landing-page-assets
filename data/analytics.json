@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 10721,
-  "todayPageviews": 1,
+  "totalPageviews": 10722,
+  "todayPageviews": 2,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -4809,7 +4809,7 @@
     },
     "2026-12-12": {
       "date": "2026-12-12",
-      "count": 1,
+      "count": 2,
       "uniqueCount": 1,
       "referrers": {},
       "postViews": {
