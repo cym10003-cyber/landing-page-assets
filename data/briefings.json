@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796987310842,
+  "updatedAt": 1796992938694,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -318,11 +318,17 @@
       "generalNote": "원장님 검토해보시고 보시려면 편하게 연락주세요^^",
       "attachedMemoIds": [],
       "customerPicks": [],
-      "viewCount": 5,
-      "lastViewedAt": "12. 11. 13:04",
-      "lastViewedTs": 1796961870651,
-      "lastViewDevice": "PC",
+      "viewCount": 6,
+      "lastViewedAt": "12. 11. 21:42",
+      "lastViewedTs": 1796992938694,
+      "lastViewDevice": "모바일",
       "viewHistory": [
+        {
+          "at": "12. 11. 21:42",
+          "ts": 1796992938694,
+          "device": "모바일",
+          "staySec": 0
+        },
         {
           "at": "12. 11. 13:04",
           "ts": 1796961870651,
