@@ -4874,10 +4874,10 @@
         "네이버||1788399545617": 1
       },
       "inquiries": {
-        "call": 0,
+        "call": 1,
         "kakao": 0,
         "callback": 0,
-        "total": 0
+        "total": 1
       }
     }
   },
@@ -8791,11 +8791,11 @@
   "todayDate": "2026-12-11",
   "todayUniqueVisitors": 8,
   "inquiries": {
-    "call": 1,
+    "call": 2,
     "kakao": 1,
     "sms": 0,
     "callback": 1,
-    "total": 3
+    "total": 4
   },
   "postInquiries": {
     "1793769183620": {
@@ -8830,6 +8830,15 @@
     }
   },
   "recentInquiries": [
+    {
+      "channel": "call",
+      "postId": "general",
+      "propNumber": "",
+      "title": "홈페이지 공통 문의",
+      "device": "desktop",
+      "timestamp": 1796954279486,
+      "date": "2026. 12. 11. 오전 10:57:59"
+    },
     {
       "channel": "call",
       "postId": "1783999497103",
