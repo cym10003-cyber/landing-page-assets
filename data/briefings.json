@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796969393942,
+  "updatedAt": 1796969444457,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -132,7 +132,7 @@
           "staySec": 0
         }
       ],
-      "totalStaySec": 241,
+      "totalStaySec": 322,
       "maxStaySec": 201,
       "pdfCount": 0,
       "callCount": 0,
@@ -288,7 +288,7 @@
           "_lastGeocodedAddr": "대구광역시 수성구 범어동 206-3번지"
         }
       ],
-      "lastEngagedTs": 1796969393942
+      "lastEngagedTs": 1796969444457
     },
     {
       "id": "br_mxftgvp3",
