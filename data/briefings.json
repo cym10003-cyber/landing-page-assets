@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796987181893,
+  "updatedAt": 1796987187398,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -519,7 +519,7 @@
           "at": "12. 11. 20:06",
           "ts": 1796987181893,
           "device": "PC",
-          "staySec": 0
+          "staySec": 5
         },
         {
           "at": "12. 11. 15:04",
@@ -570,7 +570,7 @@
           "staySec": 0
         }
       ],
-      "totalStaySec": 253,
+      "totalStaySec": 258,
       "maxStaySec": 212,
       "pdfCount": 0,
       "callCount": 0,
@@ -848,7 +848,8 @@
             }
           ]
         }
-      ]
+      ],
+      "lastEngagedTs": 1796987187398
     },
     {
       "id": "br_mxcn2qh0",
