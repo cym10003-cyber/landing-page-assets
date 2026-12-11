@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796961589433,
+  "updatedAt": 1796961638369,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -276,9 +276,9 @@
       "id": "br_mxfnv4a5",
       "customerName": "관리형독서실",
       "customerPhone": "",
-      "title": "만촌동 1036-28번지 제일빌딩 4층",
+      "title": "관리형독서실 추천 매물리스트",
       "createdAt": "2026. 12. 09",
-      "updatedAt": 1796961588472,
+      "updatedAt": 1796961637627,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
