@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796968763166,
+  "updatedAt": 1796968765455,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "범어동 206-3번지 진주빌딩 6층",
       "createdAt": "2026. 12. 11",
-      "updatedAt": 1796968763130,
+      "updatedAt": 1796968764448,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -106,9 +106,7 @@
       "showRealTradeBrief": false,
       "showCommercialBrief": false,
       "generalNote": "원장님 진주빌딩 6층 임대료조건과 내부사진, 도면, 간판시안 보내드립니다^^",
-      "attachedMemoIds": [
-        "memo_special_terms_rent"
-      ],
+      "attachedMemoIds": [],
       "customerPicks": [],
       "viewCount": 0,
       "lastViewedAt": "",
