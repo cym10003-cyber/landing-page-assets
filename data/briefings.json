@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797051855494,
+  "updatedAt": 1797051924255,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -3720,9 +3720,12 @@
           "at": "12. 12. 14:04",
           "ts": 1797051855494,
           "device": "모바일",
-          "staySec": 0
+          "staySec": 69
         }
-      ]
+      ],
+      "totalStaySec": 69,
+      "maxStaySec": 69,
+      "lastEngagedTs": 1797051924255
     },
     {
       "id": "br_mwil8hy9",
