@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796992954186,
+  "updatedAt": 1797051855494,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -3709,6 +3709,18 @@
           "rentVat": true,
           "_lastGeocodedAddr": "대구광역시 수성구 범어동 33-16 범어353타워",
           "_addressDirty": false
+        }
+      ],
+      "viewCount": 1,
+      "lastViewedAt": "12. 12. 14:04",
+      "lastViewedTs": 1797051855494,
+      "lastViewDevice": "모바일",
+      "viewHistory": [
+        {
+          "at": "12. 12. 14:04",
+          "ts": 1797051855494,
+          "device": "모바일",
+          "staySec": 0
         }
       ]
     },
