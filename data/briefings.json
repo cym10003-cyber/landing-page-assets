@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797051924255,
+  "updatedAt": 1797051962049,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -3245,7 +3245,7 @@
       "customerPhone": "",
       "title": "범어동 및 수성구 피부과 추천 매물입니다.",
       "createdAt": "2026. 11. 16",
-      "updatedAt": 1796284588446,
+      "updatedAt": 1797051960852,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -3254,9 +3254,32 @@
       "includeMaintVat": true,
       "showYield": false,
       "showMap": true,
+      "showDistrictReport": true,
+      "showSimulator": false,
+      "showRealTradeBrief": true,
+      "showCommercialBrief": true,
+      "showFireSafetyBrief": true,
       "generalNote": "안녕하세요 최가네부동산입니다. 범어동 및 수성구 피부과 추천 매물 안내해드리겠습니다.",
       "attachedMemoIds": [],
       "customerPicks": [],
+      "viewCount": 1,
+      "lastViewedAt": "12. 12. 14:04",
+      "lastViewedTs": 1797051855494,
+      "lastViewDevice": "모바일",
+      "viewHistory": [
+        {
+          "at": "12. 12. 14:04",
+          "ts": 1797051855494,
+          "device": "모바일",
+          "staySec": 69
+        }
+      ],
+      "totalStaySec": 69,
+      "maxStaySec": 69,
+      "pdfCount": 0,
+      "callCount": 0,
+      "mapClickCount": 0,
+      "favCount": 0,
       "items": [
         {
           "itemId": "item_1794802592214_qw94",
@@ -3303,7 +3326,61 @@
             128.6242309212685
           ],
           "autoSyncPost": false,
-          "rentVat": true
+          "rentVat": true,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false,
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 범어동 · 범어역 도보 1분 · 지상 4층 · 456.2㎡(138평)",
+            "axis1": "지하철 접근: 2호선 범어역(출구 기준 약 120m · 도보 약 1분, 초역세권), 3호선 수성구민운동장역(출구 기준 약 760m · 도보 약 10분). 인접 도로·노선: 달구벌대로·동대구로, 대구도시철도 2호선 범어역 라인. 확인된 접근·설비 여건: 주차 편함 · 엘리베이터 유 · 대로변/코너.",
+            "axis2": "소재 권역: 대구 수성구 범어동. 범어네거리 금융·업무·의료 빌딩가, 대구지방법원·대구지방검찰청 법조타운 및 범어동 핵심 주거·상업 권역이 인접해 있습니다.",
+            "axis3": "보증금 2억원 / 월세 450만원(부가세 별도 · 평당 약 3.3만원) · 권리금 무권리. 규모·층수: 약 456.2㎡(약 138평) · 지상 4층 (총 지하 1층~지상 6층). 공용관리비: 월 480만원(부가세 별도 · 월세+관리비 월 930만원). 확인 스펙: 내부화장실 · 인테리어 완비 · 즉시입주 가능 · 렌트프리 협의.",
+            "axis4": "지상 4층 · 약 456.2㎡(약 138평) 대형 중층 호실 기준: 대형 학원·관리형 독서실·교육센터, 중대형 병의원·클리닉, 법인 본사·지사, 금융·보험·컨설팅 오피스 등 승강기 접근성과 층별 독립성을 활용하는 목적방문·업무 시설에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          }
         },
         {
           "itemId": "stealth_1794802709241",
@@ -3348,7 +3425,61 @@
           "autoSyncPost": false,
           "rentVat": true,
           "_lastGeocodedAddr": "대구광역시 수성구 범어동 43-8 메타타워V",
-          "_addressDirty": false
+          "_addressDirty": false,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false,
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 범어동 · 범어역 도보 2분 · 지상 2층 · 전용 432.4㎡(130.8평)",
+            "axis1": "지하철 접근: 2호선 범어역(출구 기준 약 150m · 도보 약 2분, 초역세권), 2호선 수성구청역(출구 기준 약 840m · 도보 약 11분). 인접 도로·노선: 달구벌대로·동대구로, 대구도시철도 2호선 범어역 라인. 확인된 접근·설비 여건: 주차 편함 · 대로변/코너.",
+            "axis2": "소재 권역: 대구 수성구 범어동. 범어네거리 금융·업무·의료 빌딩가, 대구지방법원·대구지방검찰청 법조타운 및 범어동 핵심 주거·상업 권역이 인접해 있습니다.",
+            "axis3": "보증금 1억 5,000만원 / 월세 675만원(부가세 별도 · 전용 평당 약 5.2만원) · 권리금 무권리. 규모·층수: 전용 약 432.4㎡(약 130.8평) · 지상 2층 (총 지하 3층~지상 10층). 공용관리비: 월 484.5만원(부가세 별도 · 월세+관리비 월 1,159.5만원). 확인 스펙: 즉시입주 가능 · 외부화장실 · 높은 층고/노출천장 · 렌트프리 협의.",
+            "axis4": "지상 2층 · 전용 약 432.4㎡(약 130.8평) 중대형 저층 호실 기준: 학원·교육시설, 병의원·클리닉, 필라테스·피트니스, 법인 사무실, 중대형 전문음식점 등 간판 노출과 계단·승강기 접근을 병행하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          }
         },
         {
           "itemId": "item_1794803289058_is20",
@@ -3397,7 +3528,61 @@
             128.62960070371628
           ],
           "autoSyncPost": false,
-          "rentVat": true
+          "rentVat": true,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false,
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 범어동 · 범어역 도보 3분 · 지상 10층 · 전용 571.9㎡(173평)",
+            "axis1": "지하철 접근: 2호선 범어역(출구 기준 약 270m · 도보 약 3분), 2호선 수성구청역(출구 기준 약 480m · 도보 약 6분). 인접 도로·노선: 달구벌대로·동대구로, 대구도시철도 2호선 범어역 라인. 확인된 접근·설비 여건: 주차 편함 · 엘리베이터 유 · 대로변/코너.",
+            "axis2": "소재 권역: 대구 수성구 범어동. 범어네거리 금융·업무·의료 빌딩가, 대구지방법원·대구지방검찰청 법조타운 및 범어동 핵심 주거·상업 권역이 인접해 있습니다.",
+            "axis3": "보증금 2억원 / 월세 1,400만원(부가세 별도 · 전용 평당 약 8.1만원) · 권리금 무권리. 규모·층수: 전용 약 571.9㎡(약 173평) · 지상 10층 (총 지하 3층 ~ 지상 11층). 공용관리비: 월 311.6만원(부가세 별도 · 월세+관리비 월 1,711.6만원). 확인 스펙: 외부화장실 · 즉시입주 가능 · 테라스/베란다 · 렌트프리 협의.",
+            "axis4": "지상 10층 · 전용 약 571.9㎡(약 173평) 대형 고층 호실 기준: 법인 본사·지사·기관 사옥, 금융·보험·컨설팅 지점, 대형 학원·교육센터, 중대형 병의원·클리닉 등 조망·정숙성과 승강기 접근 기반의 업무·목적방문 시설에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          }
         },
         {
           "itemId": "item_1794803475302_30lx",
@@ -3442,7 +3627,61 @@
             128.6331841349602
           ],
           "autoSyncPost": false,
-          "rentVat": true
+          "rentVat": true,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false,
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 범어동 · 수성구청역 도보 2분 · 지상 5층 · 전용 304.1㎡(92평)",
+            "axis1": "지하철 접근: 2호선 수성구청역(출구 기준 약 160m · 도보 약 2분, 초역세권), 2호선 범어역(출구 기준 약 580m · 도보 약 7분). 인접 도로·노선: 달구벌대로·범어로, 대구도시철도 2호선 수성구청역·만촌역 라인. 확인된 접근·설비 여건: 주차 편함 · 엘리베이터 유 · 대로변/코너.",
+            "axis2": "소재 권역: 대구 수성구 범어동. 수성구청역~만촌역 달구벌대로변 핵심 학원·교육 밀집 구역, 수성구청 및 범어·만촌 대단지 아파트 주거 배후가 바로 인접해 있습니다.",
+            "axis3": "보증금 1억원 / 월세 820만원(부가세 별도 · 전용 평당 약 8.9만원) · 권리금 무권리. 규모·층수: 전용 약 304.1㎡(약 92평) · 지상 5층 (총 지하 1층~지상 12층). 공용관리비: 월 145.8만원(부가세 별도 · 월세+관리비 월 965.8만원). 확인 스펙: 외부화장실 · 즉시입주 가능 · 렌트프리 협의.",
+            "axis4": "지상 5층 · 전용 약 304.1㎡(약 92평) 대형 중층 호실 기준: 대형 학원·관리형 독서실·교육센터, 중대형 병의원·클리닉, 법인 본사·지사, 금융·보험·컨설팅 오피스 등 승강기 접근성과 층별 독립성을 활용하는 목적방문·업무 시설에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          }
         },
         {
           "itemId": "stealth_1794803654969",
@@ -3481,7 +3720,61 @@
           "autoSyncPost": false,
           "rentVat": true,
           "_lastGeocodedAddr": "대구광역시 수성구 206-3",
-          "_addressDirty": false
+          "_addressDirty": false,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false,
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 · 수성구청역 도보 1분 · 지상 3층 · 전용 284.3㎡(86평)",
+            "axis1": "지하철 접근: 2호선 수성구청역(출구 기준 약 110m · 도보 약 1분, 초역세권), 2호선 만촌역(출구 기준 약 610m · 도보 약 8분). 인접 도로·노선: 달구벌대로·동대구로·신천동로 및 도시철도 2·3호선 권역. 확인된 접근·설비 여건: 주차 편함 · 대로변/코너.",
+            "axis2": "소재 권역: 대구 수성구. 수성구 주거·업무·교육·의료 시설이 분포한 구역입니다.",
+            "axis3": "보증금 1억원 / 월세 900만원(부가세 별도 · 전용 평당 약 10.5만원) · 권리금 무권리. 규모·층수: 전용 약 284.3㎡(약 86평) · 지상 3층 (총 지상 13층). 공용관리비: 월 132만원(부가세 별도 · 월세+관리비 월 1,032만원). 확인 스펙: 냉난방기 있음 · 즉시입주 가능 · 렌트프리 협의 · 외부화장실.",
+            "axis4": "지상 3층 · 전용 약 284.3㎡(약 86평) 중대형 저층 호실 기준: 학원·교육시설, 병의원·클리닉, 필라테스·피트니스, 법인 사무실, 중대형 전문음식점 등 간판 노출과 계단·승강기 접근을 병행하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          }
         },
         {
           "itemId": "item_1794804276000_eb3c",
@@ -3525,7 +3818,61 @@
             128.64176720380783
           ],
           "autoSyncPost": false,
-          "rentVat": true
+          "rentVat": true,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false,
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 범어동 · 만촌역 도보 3분 · 지상 3층 · 전용 426.4㎡(129평)",
+            "axis1": "지하철 접근: 2호선 만촌역(출구 기준 약 210m · 도보 약 3분), 2호선 수성구청역(출구 기준 약 510m · 도보 약 6분). 인접 도로·노선: 달구벌대로·범어로, 대구도시철도 2호선 수성구청역·만촌역 라인. 확인된 접근·설비 여건: 주차 편함 · 엘리베이터 유 · 대로변/코너.",
+            "axis2": "소재 권역: 대구 수성구 범어동. 수성구청역~만촌역 달구벌대로변 핵심 학원·교육 밀집 구역, 수성구청 및 범어·만촌 대단지 아파트 주거 배후가 바로 인접해 있습니다.",
+            "axis3": "보증금 2억원 / 월세 1,400만원(부가세 별도 · 전용 평당 약 10.9만원) · 권리금 무권리. 규모·층수: 전용 약 426.4㎡(약 129평) · 지상 3층 (총 지하 1층~지상 11층). 공용관리비: 월 240.5만원(부가세 별도 · 월세+관리비 월 1,640.5만원). 확인 스펙: 외부화장실 · 즉시입주 가능.",
+            "axis4": "지상 3층 · 전용 약 426.4㎡(약 129평) 중대형 저층 호실 기준: 학원·교육시설, 병의원·클리닉, 필라테스·피트니스, 법인 사무실, 중대형 전문음식점 등 간판 노출과 계단·승강기 접근을 병행하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          }
         },
         {
           "itemId": "stealth_1794804574987",
@@ -3574,7 +3921,61 @@
           "autoSyncPost": false,
           "rentVat": true,
           "_lastGeocodedAddr": "대구광역시 수성구 만촌동 1036-2 수성엠비션타워",
-          "_addressDirty": false
+          "_addressDirty": false,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false,
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 만촌동 · 만촌역 도보 4분 · 지상 5층 · 전용 508.1㎡(153.71평)",
+            "axis1": "지하철 접근: 2호선 만촌역(출구 기준 약 310m · 도보 약 4분), 2호선 수성구청역(출구 기준 약 410m · 도보 약 5분). 인접 도로·노선: 달구벌대로·청호로, 대구도시철도 2호선 만촌역·수성구청역 라인. 확인된 접근·설비 여건: 주차 편함 · 대로변/코너.",
+            "axis2": "소재 권역: 대구 수성구 만촌동. 만촌네거리~수성구청역 달구벌대로변 학원·의료·업무 밀집 축, 만촌역 주상복합 및 수성구 핵심 학군(오성·경신·혜화·대륜 등) 주거 배후가 형성되어 있습니다.",
+            "axis3": "보증금 2억원 / 월세 1,510만원(부가세 별도 · 전용 평당 약 9.8만원) · 권리금 무권리. 규모·층수: 전용 약 508.1㎡(약 153.71평) · 지상 5층 (총 지하 2층~지상 10층). 공용관리비: 월 152만원(부가세 별도 · 월세+관리비 월 1,662만원). 확인 스펙: 내부화장실 · 냉난방기 있음 · 즉시입주 가능 · 렌트프리 협의.",
+            "axis4": "지상 5층 · 전용 약 508.1㎡(약 153.71평) 대형 중층 호실 기준: 대형 학원·관리형 독서실·교육센터, 중대형 병의원·클리닉, 법인 본사·지사, 금융·보험·컨설팅 오피스 등 승강기 접근성과 층별 독립성을 활용하는 목적방문·업무 시설에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          }
         },
         {
           "itemId": "item_1794804875988_axuo",
@@ -3618,7 +4019,61 @@
             128.6466890573502
           ],
           "autoSyncPost": false,
-          "rentVat": true
+          "rentVat": true,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false,
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 만촌동 · 만촌역 도보 2분 · 지상 9층 · 전용 525.8㎡(159.05평)",
+            "axis1": "지하철 접근: 2호선 만촌역(출구 기준 약 140m · 도보 약 2분, 초역세권), 2호선 담티역(출구 기준 약 710m · 도보 약 9분). 인접 도로·노선: 달구벌대로·청호로, 대구도시철도 2호선 만촌역·수성구청역 라인. 확인된 접근·설비 여건: 주차 편함 · 엘리베이터 유 · 대로변/코너.",
+            "axis2": "소재 권역: 대구 수성구 만촌동. 만촌네거리~수성구청역 달구벌대로변 학원·의료·업무 밀집 축, 만촌역 주상복합 및 수성구 핵심 학군(오성·경신·혜화·대륜 등) 주거 배후가 형성되어 있습니다.",
+            "axis3": "보증금 1억 5,000만원 / 월세 750만원(부가세 별도 · 전용 평당 약 4.7만원) · 권리금 무권리. 규모·층수: 전용 약 525.8㎡(약 159.05평) · 지상 9층 (총 지하 1층~지상 13층). 공용관리비: 월 182.1만원(부가세 별도 · 월세+관리비 월 932.1만원). 확인 스펙: 냉난방기 있음 · 즉시입주 가능.",
+            "axis4": "지상 9층 · 전용 약 525.8㎡(약 159.05평) 대형 고층 호실 기준: 법인 본사·지사·기관 사옥, 금융·보험·컨설팅 지점, 대형 학원·교육센터, 중대형 병의원·클리닉 등 조망·정숙성과 승강기 접근 기반의 업무·목적방문 시설에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          }
         },
         {
           "itemId": "item_1794805105933_617r",
@@ -3670,7 +4125,61 @@
           "autoSyncPost": false,
           "rentVat": true,
           "_lastGeocodedAddr": "대구광역시 수성구 만촌동 1041-1 만촌역태왕디아너스",
-          "_addressDirty": false
+          "_addressDirty": false,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false,
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 만촌동 · 만촌역 도보 2분 · 지상 12층 · 전용 336.2㎡(101.69평)",
+            "axis1": "지하철 접근: 2호선 만촌역(출구 기준 약 190m · 도보 약 2분, 초역세권), 2호선 담티역(출구 기준 약 700m · 도보 약 9분). 인접 도로·노선: 달구벌대로·청호로, 대구도시철도 2호선 만촌역·수성구청역 라인. 확인된 접근·설비 여건: 주차 편함 · 엘리베이터 유 · 대로변/코너.",
+            "axis2": "소재 권역: 대구 수성구 만촌동. 만촌네거리~수성구청역 달구벌대로변 학원·의료·업무 밀집 축, 만촌역 주상복합 및 수성구 핵심 학군(오성·경신·혜화·대륜 등) 주거 배후가 형성되어 있습니다.",
+            "axis3": "보증금 1억원 / 월세 650만원(부가세 별도 · 전용 평당 약 6.4만원) · 권리금 무권리. 규모·층수: 전용 약 336.2㎡(약 101.69평) · 지상 12층 (총 지하 1층~지상 23층). 공용관리비: 월 233만원(부가세 별도 · 월세+관리비 월 883만원). 확인 스펙: 외부화장실 · 냉난방기 있음 · 인테리어 완비 · 즉시입주 가능.",
+            "axis4": "지상 12층 · 전용 약 336.2㎡(약 101.69평) 대형 고층 호실 기준: 법인 본사·지사·기관 사옥, 금융·보험·컨설팅 지점, 대형 학원·교육센터, 중대형 병의원·클리닉 등 조망·정숙성과 승강기 접근 기반의 업무·목적방문 시설에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          }
         },
         {
           "itemId": "stealth_1794805221044",
@@ -3708,24 +4217,63 @@
           "autoSyncPost": false,
           "rentVat": true,
           "_lastGeocodedAddr": "대구광역시 수성구 범어동 33-16 범어353타워",
-          "_addressDirty": false
+          "_addressDirty": false,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false,
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 범어동 · 범어역 도보 4분 · 지상 12층 · 전용 423.7㎡(128.18평)",
+            "axis1": "지하철 접근: 2호선 범어역(출구 기준 약 280m · 도보 약 4분), 2호선 수성구청역(출구 기준 약 870m · 도보 약 11분). 인접 도로·노선: 달구벌대로·동대구로, 대구도시철도 2호선 범어역 라인. 확인된 접근·설비 여건: 주차 편함 · 대로변/코너.",
+            "axis2": "소재 권역: 대구 수성구 범어동. 범어네거리 금융·업무·의료 빌딩가, 대구지방법원·대구지방검찰청 법조타운 및 범어동 핵심 주거·상업 권역이 인접해 있습니다.",
+            "axis3": "보증금 2억원 / 월세 1,400만원(부가세 별도 · 전용 평당 약 10.9만원) · 권리금 무권리. 규모·층수: 전용 약 423.7㎡(약 128.18평) · 지상 12층 (총 지하 1층~지상 15층). 공용관리비: 월 225만원(부가세 별도 · 월세+관리비 월 1,625만원). 확인 스펙: 즉시입주 가능 · 외부화장실 · 렌트프리 협의.",
+            "axis4": "지상 12층 · 전용 약 423.7㎡(약 128.18평) 대형 고층 호실 기준: 법인 본사·지사·기관 사옥, 금융·보험·컨설팅 지점, 대형 학원·교육센터, 중대형 병의원·클리닉 등 조망·정숙성과 승강기 접근 기반의 업무·목적방문 시설에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          }
         }
-      ],
-      "viewCount": 1,
-      "lastViewedAt": "12. 12. 14:04",
-      "lastViewedTs": 1797051855494,
-      "lastViewDevice": "모바일",
-      "viewHistory": [
-        {
-          "at": "12. 12. 14:04",
-          "ts": 1797051855494,
-          "device": "모바일",
-          "staySec": 69
-        }
-      ],
-      "totalStaySec": 69,
-      "maxStaySec": 69,
-      "lastEngagedTs": 1797051924255
+      ]
     },
     {
       "id": "br_mwil8hy9",
