@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 10754,
-  "todayPageviews": 11,
+  "totalPageviews": 10755,
+  "todayPageviews": 12,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -4732,10 +4732,10 @@
     },
     "2026-12-13": {
       "date": "2026-12-13",
-      "count": 11,
-      "uniqueCount": 6,
+      "count": 12,
+      "uniqueCount": 7,
       "referrers": {
-        "직접 접속 / 카카오톡 링크": 2,
+        "직접 접속 / 카카오톡 링크": 3,
         "네이버 (Naver)": 2,
         "구글 (Google)": 1,
         "m.findjob.co.kr": 1
@@ -8663,7 +8663,7 @@
     }
   },
   "todayDate": "2026-12-13",
-  "todayUniqueVisitors": 6,
+  "todayUniqueVisitors": 7,
   "inquiries": {
     "call": 3,
     "kakao": 1,
