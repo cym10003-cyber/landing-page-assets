@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 10759,
-  "todayPageviews": 16,
+  "totalPageviews": 10760,
+  "todayPageviews": 17,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -4732,11 +4732,11 @@
     },
     "2026-12-13": {
       "date": "2026-12-13",
-      "count": 16,
+      "count": 17,
       "uniqueCount": 10,
       "referrers": {
         "직접 접속 / 카카오톡 링크": 5,
-        "네이버 (Naver)": 4,
+        "네이버 (Naver)": 5,
         "구글 (Google)": 1,
         "m.findjob.co.kr": 1
       },
