@@ -4744,10 +4744,10 @@
       "likes": {},
       "inflowLandings": {},
       "inquiries": {
-        "call": 0,
+        "call": 1,
         "kakao": 0,
         "callback": 0,
-        "total": 0
+        "total": 1
       }
     }
   },
@@ -8661,11 +8661,11 @@
   "todayDate": "2026-12-13",
   "todayUniqueVisitors": 4,
   "inquiries": {
-    "call": 2,
+    "call": 3,
     "kakao": 1,
     "sms": 0,
     "callback": 1,
-    "total": 4
+    "total": 5
   },
   "postInquiries": {
     "1793769183620": {
@@ -8700,6 +8700,15 @@
     }
   },
   "recentInquiries": [
+    {
+      "channel": "call",
+      "postId": "general",
+      "propNumber": "",
+      "title": "홈페이지 공통 문의",
+      "device": "mobile",
+      "timestamp": 1797121014789,
+      "date": "2026. 12. 13. 오전 9:16:54"
+    },
     {
       "channel": "call",
       "postId": "general",
