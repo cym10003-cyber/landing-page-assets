@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797108840674,
+  "updatedAt": 1797211091613,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -3292,11 +3292,17 @@
       "generalNote": "안녕하세요 최가네부동산입니다. 범어동 및 수성구 피부과 추천 매물 안내해드리겠습니다.",
       "attachedMemoIds": [],
       "customerPicks": [],
-      "viewCount": 1,
-      "lastViewedAt": "12. 12. 14:04",
-      "lastViewedTs": 1797051855494,
+      "viewCount": 2,
+      "lastViewedAt": "12. 14. 10:18",
+      "lastViewedTs": 1797211091613,
       "lastViewDevice": "모바일",
       "viewHistory": [
+        {
+          "at": "12. 14. 10:18",
+          "ts": 1797211091613,
+          "device": "모바일",
+          "staySec": 0
+        },
         {
           "at": "12. 12. 14:04",
           "ts": 1797051855494,
