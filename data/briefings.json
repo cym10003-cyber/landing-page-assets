@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797211091613,
+  "updatedAt": 1797211096827,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -3301,7 +3301,7 @@
           "at": "12. 14. 10:18",
           "ts": 1797211091613,
           "device": "모바일",
-          "staySec": 0
+          "staySec": 5
         },
         {
           "at": "12. 12. 14:04",
@@ -3310,7 +3310,7 @@
           "staySec": 69
         }
       ],
-      "totalStaySec": 69,
+      "totalStaySec": 74,
       "maxStaySec": 69,
       "pdfCount": 0,
       "callCount": 0,
@@ -4309,7 +4309,8 @@
             "updatedAt": ""
           }
         }
-      ]
+      ],
+      "lastEngagedTs": 1797211096827
     },
     {
       "id": "br_mwil8hy9",
