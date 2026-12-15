@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 10915,
-  "todayPageviews": 2,
+  "totalPageviews": 10916,
+  "todayPageviews": 3,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -4592,14 +4592,14 @@
     },
     "2026-12-16": {
       "date": "2026-12-16",
-      "count": 2,
+      "count": 3,
       "uniqueCount": 2,
       "referrers": {
         "네이버 검색 (Search)": 1
       },
       "postViews": {
         "1795161679519": 1,
-        "1788500753072": 1
+        "1788500753072": 2
       },
       "likes": {},
       "inflowLandings": {
