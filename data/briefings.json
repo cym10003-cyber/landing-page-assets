@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797455842935,
+  "updatedAt": 1797455844295,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -1555,9 +1555,9 @@
       "generalNote": "메타타워V 브리핑 자료입니다. 궁금하신 점 있으시면 편하게 연락주세요.",
       "attachedMemoIds": [],
       "customerPicks": [],
-      "viewCount": 7,
-      "lastViewedAt": "12. 17. 05:41",
-      "lastViewedTs": 1797453683778,
+      "viewCount": 8,
+      "lastViewedAt": "12. 17. 06:17",
+      "lastViewedTs": 1797455844295,
       "lastViewDevice": "PC",
       "items": [
         {
@@ -1682,6 +1682,12 @@
         }
       ],
       "viewHistory": [
+        {
+          "at": "12. 17. 06:17",
+          "ts": 1797455844295,
+          "device": "PC",
+          "staySec": 0
+        },
         {
           "at": "12. 17. 05:41",
           "ts": 1797453683778,
