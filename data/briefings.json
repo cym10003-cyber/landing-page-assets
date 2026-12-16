@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797453491695,
+  "updatedAt": 1797453680697,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -5153,11 +5153,17 @@
           "maintVat": false
         }
       ],
-      "viewCount": 2,
-      "lastViewedAt": "12. 16. 22:16",
-      "lastViewedTs": 1797426979355,
+      "viewCount": 3,
+      "lastViewedAt": "12. 17. 05:41",
+      "lastViewedTs": 1797453680697,
       "lastViewDevice": "PC",
       "viewHistory": [
+        {
+          "at": "12. 17. 05:41",
+          "ts": 1797453680697,
+          "device": "PC",
+          "staySec": 0
+        },
         {
           "at": "12. 16. 22:16",
           "ts": 1797426979355,
