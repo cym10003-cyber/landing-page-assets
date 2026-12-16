@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797380343964,
+  "updatedAt": 1797380575517,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -2025,7 +2025,7 @@
       "customerPhone": "",
       "title": "달구벌대로 전용 100평 매매 매물 목록",
       "createdAt": "2026. 12. 03",
-      "updatedAt": 1797380343237,
+      "updatedAt": 1797380574801,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -2552,7 +2552,24 @@
             "역세권"
           ],
           "agentComment": "• 전용면적 약 174.23평 (575.97㎡), 공급면적 약 286.04평 (945.6183㎡)\n• 공용관리비 공급면적의 평당 8000원\n• 주차 총 107대 (자주식 9대, 기계식 98대)\n• 엘리베이터 3대\n• 제1종근린생활시설(의원)\n• 토지대장: 1,234.6㎡ (약 373.5평) / 지목 대 / 일반상업지역\n• 토지특성: 접도 광대세각(폭 25m 이상 대로 + 8m 미만 도로 코너) · 평지 · 부정형\n• 개별공시지가: ㎡당 470만원 (평당 약 1,554만원 · 2026년 기준) (2022→2026 -3.3%) · 매매가 대비 공시지가 0.53배\n• 도시계획조례 기준: 일반상업지역 건폐율 70% / 용적률 1,000% 이하",
-          "photos": [],
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@7638ff0b175ffebb148818f9cf9f4a70a2ec2eea/images/post_img_1797380418322_ko81_KakaoTalk_20241128_142246122_06.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@44c8e73dc029a4189b1a061eb92a5ff62bee7245/images/post_img_1797380420691_54mi_KakaoTalk_20241128_142246122_07.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@98e296f5f2954efaddec83949e312143d9d32490/images/post_img_1797380423746_8am2_KakaoTalk_20241128_142246122_08.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@296c311e30299b937af7a481d24bc3f66e5099b5/images/post_img_1797380426655_ovwt_KakaoTalk_20241128_142246122_11.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@39231210d6954df2e5692f6bddc55755fbf7f9a5/images/post_img_1797380429556_v0qh_KakaoTalk_20241128_142246122_12.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a28caf1a84e5d962517b3911c746a2ef897dc1e1/images/post_img_1797380431641_6677_KakaoTalk_20241128_142246122_13.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@39ae0057fdbf66663004eb9495973769ecfb9e28/images/post_img_1797380433848_rjhp_KakaoTalk_20241128_142246122_14.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ea4addc89b25a116480b1a5f397692ce81eb7ed8/images/post_img_1797380436448_0m8k_KakaoTalk_20241128_142246122_16.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ca344ce3fc290e51eeacec78e9b67bb59aaafb4f/images/post_img_1797380439555_uydf_KakaoTalk_20241128_142246122_17.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ac1f11d21f019e9bfa50abbc6a38d150a6b6adb1/images/post_img_1797380532551_sp3y_KakaoTalk_20241128_142246122_05.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@56512bdf47c8a5fa55590d0b0eb9e9047fafc3ff/images/post_img_1797380535680_x9re_KakaoTalk_20241128_142246122_18.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@9458d11f73eca13b8298c0eb2eb5371f89cf4a90/images/post_img_1797380557650_s13q_KakaoTalk_20241128_142246122.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@37ef0c9e21f02a5f4dc39b4ff2053d01a14451c8/images/post_img_1797380560651_n5xz_KakaoTalk_20241128_142246122_01.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@84e06625e6472ad2dcb00cefef90d79e3db07b4b/images/post_img_1797380563805_41dp_KakaoTalk_20241128_142246122_02.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@9f2367399c107521dc7644081515ffd3e03d0c45/images/post_img_1797380566817_t6w6_KakaoTalk_20241128_142246122_03.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@4702a3bfaa0380f2d95f2c1252e2a3bdcb098c71/images/post_img_1797380569628_feus_KakaoTalk_20241128_142246122_04.jpg"
+          ],
           "coordinates": [
             35.857895568878,
             128.556374781093
@@ -2581,8 +2598,8 @@
             "enabled": true,
             "zone": "서구 내당동 · 두류역 도보 1분 · 대지 1,234.6㎡(373.5평) · 연면적 13,960.9㎡(4,223.1평) · 지하 2층~지상 15층",
             "axis1": "지하철 접근: 2호선 두류역(출구 기준 약 70m · 도보 약 1분, 초역세권), 2호선 내당역(출구 기준 약 740m · 도보 약 9분). 접도 현황: 광대세각 (폭 25m 이상 대로 + 8m 미만 도로 코너 · 평지 · 부정형). 인접 도로·노선: 달구벌대로·서대구로, 2호선 내당역·반고개역·두류역 라인. 건물 설비·입지: 주차 총 107대 (자주식 9 · 기계식 98) · 승강기 승용 2대 · 비상용 1대.",
-            "axis2": "소재 권역: 대구 서구 내당동. 용도지역: 일반상업지역 · 시가지경관지구(중심) · 상대보호구역 (지목: 대) · 개별공시지가 ㎡당 470만원 (평당 약 1,554만원 · 2026년 기준). 서구·달서구 경계 주거지, 반고개·두류네거리 근린·의료 상권이 인접해 있습니다.",
-            "axis3": "매매가 31억원(대지 평당 약 830만원 · 연면적 평당 약 73만원). 직접 입주·사옥 활용 기준(임대 승계 없음) · 예상 취득세(4.6%) 약 1억 4,260만원. 건축물 제원: 대지 1,234.6㎡(약 373.46평) · 건축 882.42㎡(약 266.93평) · 연면적 13,960.86㎡(약 4,223.14평) · 규모 지하 2층~지상 15층 · 주용도/구조 제1종근린생활시설 / 철골철근콘크리트구조 · 사용승인 2022. 12. 16 · 건폐/용적 건폐율 71.47% / 용적률 976.74%. 공용관리비: 월 229만원. 확인 스펙: 즉시입주 가능 · 외부화장실.",
+            "axis2": "소재 권역: 대구 서구 내당동. 용도지역: 일반상업지역, 상대보호구역, 도시지역 (지목: 대) · 개별공시지가 ㎡당 470만원 (평당 약 1,554만원 · 2026년 기준). 서구·달서구 경계 주거지, 반고개·두류네거리 근린·의료 상권이 인접해 있습니다.",
+            "axis3": "매매가 31억원(대지 평당 약 830만원 · 연면적 평당 약 73만원). 직접 입주·사옥 활용 기준(임대 승계 없음) · 예상 취득세(4.6%) 약 1억 4,260만원. 건축물 제원: 대지 1,234.6㎡(약 373.5평) · 건축 882.42㎡(약 266.93평) · 연면적 13,960.86㎡(약 4,223.14평) · 규모 지하 2층~지상 15층 · 주용도/구조 제1종근린생활시설 / 철골철근콘크리트구조 · 사용승인 2022. 12. 16 · 건폐/용적 건폐율 71.47% / 용적률 976.74% · 방향 남동향 (건물 1층 주출입구 기준). 공용관리비: 월 229만원. 확인 스펙: 즉시입주 가능 · 외부화장실.",
             "axis4": "건축물대장 주용도(제1종근린생활시설 / 철골철근콘크리트구조) 확인 기준 · 단독·통건물(대지 1,234.6㎡(약 373.5평) · 연면적 13,960.9㎡(약 4,223.1평) · 지하 2층~지상 15층) 기준: 기업·법인 단독 사옥, 층별 복합 임대수익 운영(저층 근린상가 + 상층부 오피스·병의원·학원), 사옥 겸 일부 층 임대 운용 등 건물 전체 활용 목적에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
           },
