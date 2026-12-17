@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797473991275,
+  "updatedAt": 1797474165083,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "두산동 한성스퀘어 7층 705호",
       "createdAt": "2026. 12. 17",
-      "updatedAt": 1797473673906,
+      "updatedAt": 1797474166122,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -143,7 +143,7 @@
       "maxStaySec": 89,
       "pdfCount": 0,
       "callCount": 0,
-      "mapClickCount": 1,
+      "mapClickCount": 0,
       "favCount": 0,
       "items": [
         {
@@ -194,7 +194,7 @@
             "대로변/코너",
             "역세권"
           ],
-          "agentComment": "• 전용면적 약 46.62평 (154.1475㎡), 공급면적 약 56.31평 (186.1579㎡)\n• 두산동 황금역 초역세권 유동인구 많은 위치 한성스퀘어\n• 7층에 위치해 조망 좋음, 모양이 반듯해 활용도가 높음\n• 주차 61대로 주차가 매우 편리하고, 고객주차 무료, 임차인 주차 무료\n• 바로 옆에 진양택시에 고객주차(주말주차) 계약 가능\n• 홈플러스 지하주차장 평일 1일주차 4000원, 주말 1일주차 3000원, 월정기주차 7.7만원(모두의 주차장 어플) \n• 제1종근린생활시설(의원)",
+          "agentComment": "• 전용면적 약 46.62평 (154.1475㎡), 공급면적 약 56.31평 (186.1579㎡)\n• 두산동 황금역 초역세권 유동인구 많은 위치 한성스퀘어\n• 7층에 위치해 조망 좋음, 모양이 반듯해 활용도가 높음\n• 주차 61대로 주차가 매우 편리하고, 고객주차 무료, 임차인 주차 무료\n• 바로 옆에 진양택시에 고객주차(주말주차) 계약 가능\n• 홈플러스 지하주차장 평일 1일주차 4000원, 주말 1일주차 3000원, 월정기주차 7.7만원(모두의 주차장 어플) \n• 같은 7층 701호에 닥터드림재활의학과의원이 있음\n• 제1종근린생활시설(의원)",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1790834827149_7545_KakaoTalk_20261001_112214725_11.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1790834828872_jdly_KakaoTalk_20261001_112214725_12.jpg",
@@ -253,8 +253,7 @@
           "_addressDirty": false,
           "_lastGeocodedAddr": "대구광역시 수성구 두산동 99번지"
         }
-      ],
-      "lastEngagedTs": 1797473964435
+      ]
     },
     {
       "id": "br_mxiklek1",
