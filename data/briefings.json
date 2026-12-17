@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797473412798,
+  "updatedAt": 1797473434112,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "한성빌딩",
       "createdAt": "2026. 12. 17",
-      "updatedAt": 1797473413846,
+      "updatedAt": 1797473435123,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -108,8 +108,7 @@
       "showFireSafetyBrief": false,
       "generalNote": "",
       "attachedMemoIds": [
-        "memo_doc_rent",
-        "memo_special_terms_rent"
+        "memo_doc_rent"
       ],
       "customerPicks": [],
       "viewCount": 0,
