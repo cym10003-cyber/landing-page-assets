@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 11019,
-  "todayPageviews": 19,
+  "totalPageviews": 11020,
+  "todayPageviews": 20,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -4575,7 +4575,7 @@
     },
     "2026-12-17": {
       "date": "2026-12-17",
-      "count": 19,
+      "count": 20,
       "uniqueCount": 11,
       "referrers": {
         "구글 (Google)": 1,
@@ -4594,7 +4594,8 @@
         "1797390615364": 1,
         "1792552477457": 1,
         "1791242541977": 1,
-        "1788499307845": 1
+        "1788499307845": 1,
+        "1784791877898": 1
       },
       "likes": {},
       "inflowLandings": {
