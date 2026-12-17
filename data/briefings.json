@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797473964366,
+  "updatedAt": 1797473964435,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -118,7 +118,7 @@
           "at": "12. 17. 11:17",
           "ts": 1797473875737,
           "device": "모바일",
-          "staySec": 0
+          "staySec": 89
         },
         {
           "at": "12. 17. 11:16",
@@ -133,8 +133,8 @@
           "staySec": 0
         }
       ],
-      "totalStaySec": 15,
-      "maxStaySec": 15,
+      "totalStaySec": 104,
+      "maxStaySec": 89,
       "pdfCount": 0,
       "callCount": 0,
       "mapClickCount": 1,
@@ -248,7 +248,7 @@
           "_lastGeocodedAddr": "대구광역시 수성구 두산동 99번지"
         }
       ],
-      "lastEngagedTs": 1797473964366
+      "lastEngagedTs": 1797473964435
     },
     {
       "id": "br_mxiklek1",
