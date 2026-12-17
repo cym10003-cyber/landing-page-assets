@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797492929588,
+  "updatedAt": 1797492977080,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -472,7 +472,7 @@
       "customerPhone": "",
       "title": "만촌동 1036-28번지 제일빌딩 4층",
       "createdAt": "2026. 12. 09",
-      "updatedAt": 1797492928178,
+      "updatedAt": 1797492976726,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -711,11 +711,11 @@
             "fields": {
               "buildingOverview": {
                 "enabled": true,
-                "value": ""
+                "value": "규모 지하 1층~지상 5층 · 해당층 지상 4층 · 승강기 1대"
               },
               "areaDetail": {
                 "enabled": true,
-                "value": ""
+                "value": "약 82.03평"
               },
               "floorRestroom": {
                 "enabled": true,
@@ -727,7 +727,7 @@
               },
               "completionDate": {
                 "enabled": true,
-                "value": ""
+                "value": "1997.01.20"
               },
               "prevBusiness": {
                 "enabled": true,
@@ -739,7 +739,7 @@
               },
               "parkingSelfCount": {
                 "enabled": true,
-                "value": ""
+                "value": "6대"
               },
               "parkingMechCount": {
                 "enabled": true,
