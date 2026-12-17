@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797473760533,
+  "updatedAt": 1797473779346,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -109,11 +109,17 @@
       "generalNote": "",
       "attachedMemoIds": [],
       "customerPicks": [],
-      "viewCount": 1,
+      "viewCount": 2,
       "lastViewedAt": "12. 17. 11:16",
-      "lastViewedTs": 1797473760533,
+      "lastViewedTs": 1797473779346,
       "lastViewDevice": "카톡(모바일)",
       "viewHistory": [
+        {
+          "at": "12. 17. 11:16",
+          "ts": 1797473779346,
+          "device": "카톡(모바일)",
+          "staySec": 0
+        },
         {
           "at": "12. 17. 11:16",
           "ts": 1797473760533,
