@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797473555486,
+  "updatedAt": 1797473628263,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "한성빌딩",
       "createdAt": "2026. 12. 17",
-      "updatedAt": 1797473556556,
+      "updatedAt": 1797473628868,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -183,7 +183,8 @@
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1790834841641_wdue_KakaoTalk_20261001_112220435.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1790834843253_felw_KakaoTalk_20261001_112220435_01.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1790834844667_bugk_KakaoTalk_20261001_112220435_02.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1790834845930_uz28_KakaoTalk_20261001_112220435_07.jpg"
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1790834845930_uz28_KakaoTalk_20261001_112220435_07.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@fe848316339489c4919becd15a1358967db05b36/images/post_img_1797473620835_msg4_KakaoTalk_20261001_112214725_09.jpg"
           ],
           "officialDocs": [],
           "coordinates": [
@@ -193,7 +194,7 @@
           "districtReport": {
             "enabled": true,
             "zone": "수성구 두산동 · 황금역 도보 2분 · 지상 7층 · 전용 154.2㎡(46.62평)",
-            "axis1": "지하철 접근: 3호선 황금역(출구 기준 약 160m · 도보 약 2분, 초역세권), 3호선 수성못역(출구 기준 약 710m · 도보 약 9분). 인접 도로·노선: 동대구로·들안로·용학로, 대구도시철도 3호선 황금역·수성못역 인접. 건물 설비·입지: 주차 61대 · 승강기 2대 · 대로변/코너 입지.",
+            "axis1": "지하철 접근: 3호선 황금역(출구 기준 약 160m · 도보 약 2분, 초역세권), 3호선 수성못역(출구 기준 약 740m · 도보 약 9분). 인접 도로·노선: 동대구로·들안로·용학로, 대구도시철도 3호선 황금역·수성못역 인접. 건물 설비·입지: 주차 61대 · 승강기 2대 · 대로변/코너 입지.",
             "axis2": "소재 권역: 대구 수성구 두산동. 수성못 유원지, 들안길 먹거리타운, 두산오거리 상업·주상복합 단지가 인접해 있습니다.",
             "axis3": "보증금 3,000만원 / 월세 155만원(부가세 별도 · 전용 평당 약 3.3만원) · 권리금 무권리. 규모·층수: 전용 154.15㎡(약 46.62평) · 공급 186.16㎡(약 56.31평) · 전용률 82.8% · 지상 7층 (총 지하 1층~지상 7층). 건축물 현황: 사용승인 2018.03.21 · 방향 남향(건물 1층 주출입구 기준, 동쪽으로 들어가서 남쪽방면에 출입구가 있음). 공용관리비: 월 16만원(월세+관리비 월 171만원). 확인 스펙: 외부화장실 · 즉시입주 가능.",
             "axis4": "지상 7층 · 전용 154.15㎡(약 46.62평) 중대형 중층 호실 기준: 법인 사무실·지사, 전문 학원·어학원, 세무·법무·컨설팅 오피스, 스튜디오 등 승강기 이용 목적방문·업무 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
