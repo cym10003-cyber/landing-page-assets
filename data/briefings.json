@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797473658345,
+  "updatedAt": 1797473668571,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "두산동 한성스퀘어 7층 705호",
       "createdAt": "2026. 12. 17",
-      "updatedAt": 1797473659255,
+      "updatedAt": 1797473669637,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -146,7 +146,7 @@
             "evacuationNote": ""
           },
           "floorRows": [],
-          "title": "황금역  한성스퀘어 7층",
+          "title": "황금역  한성스퀘어 7층 705호",
           "address": "대구광역시 수성구 두산동 99번지",
           "currentFloor": "지상 7층",
           "totalFloor": "지하 1층~지상 7층",
