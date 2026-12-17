@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797455844295,
+  "updatedAt": 1797473036165,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -86,6 +86,150 @@
     }
   ],
   "briefings": [
+    {
+      "id": "br_mxqx0jvn",
+      "customerName": "아동발달센터",
+      "customerPhone": "",
+      "title": "한성빌딩",
+      "createdAt": "2026. 12. 17",
+      "updatedAt": 1797473036856,
+      "expiresAt": "",
+      "blindAddress": false,
+      "showComparisonTable": true,
+      "showMonthlyCost": true,
+      "includeVat": true,
+      "includeMaintVat": false,
+      "showYield": false,
+      "showMap": true,
+      "showDistrictReport": true,
+      "showSimulator": false,
+      "showRealTradeBrief": false,
+      "showCommercialBrief": false,
+      "showFireSafetyBrief": false,
+      "generalNote": "",
+      "attachedMemoIds": [
+        "memo_doc_rent",
+        "memo_special_terms_rent"
+      ],
+      "customerPicks": [],
+      "viewCount": 0,
+      "lastViewedAt": "",
+      "lastViewedTs": 0,
+      "lastViewDevice": "",
+      "viewHistory": [],
+      "totalStaySec": 0,
+      "maxStaySec": 0,
+      "pdfCount": 0,
+      "callCount": 0,
+      "mapClickCount": 0,
+      "favCount": 0,
+      "items": [
+        {
+          "itemId": "item_1797473036834_ebff",
+          "postId": "1790834873110",
+          "propNo": "1735",
+          "tradeType": "rent",
+          "isBuilding": false,
+          "buildingSpec": {
+            "exclusiveArea": "약 46.62평 (154.1475㎡)",
+            "supplyArea": "약 56.31평 (186.1579㎡)",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "2018.03.21",
+            "parkingInfo": "61대",
+            "elevatorInfo": "2대",
+            "officialLandPrice": "",
+            "direction": "남향(건물 1층 주출입구 기준, 동쪽으로 들어가서 남쪽방면에 출입구가 있음)",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "title": "황금역 수성구 두산동 무권리 주차편리 한성스퀘어",
+          "address": "대구광역시 수성구 두산동",
+          "currentFloor": "지상 7층",
+          "totalFloor": "지하 1층~지상 7층",
+          "floor": "지상 7층 / 총 지하 1층~지상 7층",
+          "area": "전용 약 46.62평",
+          "deposit": 3000,
+          "rent": 155,
+          "rentVat": true,
+          "managementFee": 16,
+          "maintVat": false,
+          "premium": 0,
+          "premiumText": "무권리",
+          "salePrice": 0,
+          "badges": [
+            "주차 편함",
+            "엘리베이터 유",
+            "외부화장실",
+            "무권리",
+            "즉시입주 가능",
+            "대로변/코너",
+            "역세권"
+          ],
+          "agentComment": "• 두산동 황금역 초역세권 유동인구 많은 위치 한성스퀘어\n• 7층에 위치해 조망 좋음, 모양이 반듯해 활용도가 높음\n• 주차 61대로 주차가 매우 편리하고, 고객주차 무료, 임차인 주차 무료",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1790834827149_7545_KakaoTalk_20261001_112214725_11.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1790834828872_jdly_KakaoTalk_20261001_112214725_12.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1790834830433_me9o_KakaoTalk_20261001_112214725_13.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1790834831895_7yg9_KakaoTalk_20261001_112214725_14.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1790834833586_cevk_KakaoTalk_20261001_112214725_15.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1790834835520_pmb4_KakaoTalk_20261001_112214725_16.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1790834837055_dmvu_KakaoTalk_20261001_112214725_18.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1790834838745_1l8n_KakaoTalk_20261001_112214725_21.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1790834839928_gd3s_KakaoTalk_20261001_112214725_23.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1790834841641_wdue_KakaoTalk_20261001_112220435.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1790834843253_felw_KakaoTalk_20261001_112220435_01.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1790834844667_bugk_KakaoTalk_20261001_112220435_02.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1790834845930_uz28_KakaoTalk_20261001_112220435_07.jpg"
+          ],
+          "officialDocs": [],
+          "coordinates": [
+            35.837950685239335,
+            128.6223050951958
+          ],
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 두산동 · 황금역 도보 2분 · 지상 7층 · 전용 154.2㎡(46.62평)",
+            "axis1": "지하철 접근: 3호선 황금역(출구 기준 약 160m · 도보 약 2분, 초역세권), 3호선 수성못역(출구 기준 약 710m · 도보 약 9분). 인접 도로·노선: 동대구로·들안로·용학로, 대구도시철도 3호선 황금역·수성못역 인접. 건물 설비·입지: 주차 61대 · 승강기 2대 · 대로변/코너 입지.",
+            "axis2": "소재 권역: 대구 수성구 두산동. 수성못 유원지, 들안길 먹거리타운, 두산오거리 상업·주상복합 단지가 인접해 있습니다.",
+            "axis3": "보증금 3,000만원 / 월세 155만원(부가세 별도 · 전용 평당 약 3.3만원) · 권리금 무권리. 규모·층수: 전용 154.15㎡(약 46.62평) · 공급 186.16㎡(약 56.31평) · 전용률 82.8% · 지상 7층 (총 지하 1층~지상 7층). 건축물 현황: 사용승인 2018.03.21 · 방향 남향(건물 1층 주출입구 기준, 동쪽으로 들어가서 남쪽방면에 출입구가 있음). 공용관리비: 월 16만원(월세+관리비 월 171만원). 확인 스펙: 외부화장실 · 즉시입주 가능.",
+            "axis4": "지상 7층 · 전용 154.15㎡(약 46.62평) 중대형 중층 호실 기준: 법인 사무실·지사, 전문 학원·어학원, 세무·법무·컨설팅 오피스, 스튜디오 등 승강기 이용 목적방문·업무 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          }
+        }
+      ]
+    },
     {
       "id": "br_mxiklek1",
       "customerName": "콴다일로학원",
