@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797492977080,
+  "updatedAt": 1797493007706,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -472,7 +472,7 @@
       "customerPhone": "",
       "title": "만촌동 1036-28번지 제일빌딩 4층",
       "createdAt": "2026. 12. 09",
-      "updatedAt": 1797492976726,
+      "updatedAt": 1797493007164,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -706,7 +706,7 @@
             "updatedAt": ""
           },
           "detailConditions": {
-            "enabled": true,
+            "enabled": false,
             "expanded": true,
             "fields": {
               "buildingOverview": {
