@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 11042,
-  "todayPageviews": 42,
+  "totalPageviews": 11043,
+  "todayPageviews": 43,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -4575,7 +4575,7 @@
     },
     "2026-12-17": {
       "date": "2026-12-17",
-      "count": 42,
+      "count": 43,
       "uniqueCount": 25,
       "referrers": {
         "구글 (Google)": 2,
