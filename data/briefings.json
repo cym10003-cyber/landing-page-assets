@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797474190766,
+  "updatedAt": 1797492929588,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -214,8 +214,8 @@
           ],
           "officialDocs": [],
           "coordinates": [
-            35.838168382569,
-            128.622199207834
+            35.837950685239335,
+            128.6223050951958
           ],
           "districtReport": {
             "enabled": true,
@@ -472,7 +472,7 @@
       "customerPhone": "",
       "title": "만촌동 1036-28번지 제일빌딩 4층",
       "createdAt": "2026. 12. 09",
-      "updatedAt": 1796803031370,
+      "updatedAt": 1797492928178,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -485,6 +485,8 @@
       "showSimulator": false,
       "showRealTradeBrief": false,
       "showCommercialBrief": false,
+      "showFireSafetyBrief": true,
+      "showDetailConditions": true,
       "generalNote": "원장님 검토해보시고 보시려면 편하게 연락주세요^^",
       "attachedMemoIds": [],
       "customerPicks": [],
@@ -668,11 +670,11 @@
           ],
           "districtReport": {
             "enabled": true,
-            "zone": "수성구 만촌동 · 만촌역 인근 · 지상 4층 · 전용 82.03평",
-            "axis1": "지하철 접근: 만촌역(직선 약 350m · 도보 약 5분), 담티역(직선 약 960m · 도보 약 15분). 인접 도로·노선: 달구벌대로·청호로·화랑로, 대구도시철도 2호선 만촌역·담티역 라인. 건물 설비: 주차 6대 · 승강기 1대.",
-            "axis2": "소재 권역: 대구 수성구 만촌동. 만촌네거리 상업·업무 밀집 구간, 만촌역 인근 주상복합 및 아파트 주거지, 수성구 학군(오성·경신·혜화·대륜 등) 및 생활·의료 시설이 형성되어 있습니다.",
-            "axis3": "보증금 5,000만원 / 월세 280만원(전용 평당 약 3.4만원) · 권리금 무권리. 규모·층수: 약 82.03평 · 지상 4층 (총 지하 1층~지상 5층). 건축물 현황: 사용승인 1997.01.20. 공용관리비: 월 65만원. 확인 스펙: 엘리베이터 유 · 내부화장실 · 냉난방기 있음 · 무권리 · 인테리어 완비 · 룸/칸막이 완비 · 즉시입주 가능.",
-            "axis4": "지상 4층 · 전용 약 82.03평 중대형 고층 호실 기준: 법인 사무실·지사, 전문 학원·어학원, 세무·법무·컨설팅 오피스, 스튜디오 등 엘리베이터 이용 목적방문 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "zone": "수성구 만촌동 · 만촌역 도보 3분 · 지상 4층 · 271.2㎡(82.03평)",
+            "axis1": "지하철 접근: 2호선 만촌역(출구 기준 약 220m · 도보 약 3분), 2호선 수성구청역(출구 기준 약 500m · 도보 약 6분). 인접 도로·노선: 달구벌대로·청호로, 대구도시철도 2호선 만촌역·수성구청역 라인. 건물 설비·입지: 주차 6대 · 승강기 1대 · 대로변/코너 입지.",
+            "axis2": "소재 권역: 대구 수성구 만촌동. 만촌네거리~수성구청역 달구벌대로변 학원·의료·업무 밀집 축, 만촌역 주상복합 및 수성구 핵심 학군(오성·경신·혜화·대륜 등) 주거 배후가 형성되어 있습니다.",
+            "axis3": "보증금 5,000만원 / 월세 280만원(부가세 별도 · 평당 약 3.4만원) · 권리금 500만원. 규모·층수: 약 271.2㎡(약 82.03평) · 지상 4층 (총 지하 1층~지상 5층). 건축물 현황: 사용승인 1997.01.20 · 방향 남향(건물 1층 주출입구 기준). 공용관리비: 월 65만원(월세+관리비 월 345만원). 확인 스펙: 내부화장실 · 냉난방기 있음 · 인테리어 완비 · 룸/칸막이 완비 · 즉시입주 가능.",
+            "axis4": "지상 4층 · 약 271.2㎡(약 82.03평) 대형 중층 호실 기준: 대형 학원·관리형 독서실·교육센터, 중대형 병의원·클리닉, 법인 본사·지사, 금융·보험·컨설팅 오피스 등 승강기 접근성과 층별 독립성을 활용하는 목적방문·업무 시설에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
           },
           "realTradeBrief": {
@@ -689,10 +691,89 @@
           },
           "_addressDirty": false,
           "_lastGeocodedAddr": "대구광역시 수성구 만촌동 1036-28번지",
-          "autoSyncPost": false
+          "autoSyncPost": false,
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          },
+          "detailConditions": {
+            "enabled": true,
+            "expanded": true,
+            "fields": {
+              "buildingOverview": {
+                "enabled": true,
+                "value": ""
+              },
+              "areaDetail": {
+                "enabled": true,
+                "value": ""
+              },
+              "floorRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "disabledRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "completionDate": {
+                "enabled": true,
+                "value": ""
+              },
+              "prevBusiness": {
+                "enabled": true,
+                "value": ""
+              },
+              "interiorState": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingSelfCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingMechCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingStaff": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingHours": {
+                "enabled": true,
+                "value": ""
+              },
+              "tenantFreeParking": {
+                "enabled": true,
+                "value": ""
+              },
+              "visitorParkingPolicy": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageAllowed": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageLocation": {
+                "enabled": true,
+                "value": ""
+              }
+            },
+            "customRows": []
+          }
         }
-      ],
-      "lastEngagedTs": 1797108840674
+      ]
     },
     {
       "id": "br_mxfnv4a5",
