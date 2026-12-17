@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797493007706,
+  "updatedAt": 1797494469040,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -707,7 +707,7 @@
           },
           "detailConditions": {
             "enabled": false,
-            "expanded": true,
+            "expanded": false,
             "fields": {
               "buildingOverview": {
                 "enabled": true,
@@ -5249,7 +5249,7 @@
       "customerPhone": "",
       "title": "수성구 역세권 & 알파시티 무권리 추천 오피스·학원 비교 브리핑",
       "createdAt": "2026. 11. 11",
-      "updatedAt": 1794463687854,
+      "updatedAt": 1797494467778,
       "expiresAt": "",
       "blindAddress": true,
       "showComparisonTable": true,
@@ -5258,6 +5258,12 @@
       "includeMaintVat": false,
       "showYield": true,
       "showMap": true,
+      "showDistrictReport": true,
+      "showSimulator": true,
+      "showRealTradeBrief": true,
+      "showCommercialBrief": true,
+      "showFireSafetyBrief": true,
+      "showDetailConditions": true,
       "generalNote": "오늘 함께 둘러보신 수성구 핵심 권역(신매역 달구벌대로변 / 수성알파시티) 무권리 추천 매물 3곳 비교 리포트입니다. 모든 매물이 100% 무권리이며 주차 여건과 인테리어 가성비가 검증된 알짜 호실입니다. 1순위 매물을 선택해 주시면 렌트프리 및 임대 조건을 최우선으로 조율해 드리겠습니다.",
       "attachedMemoIds": [],
       "customerPicks": [
@@ -5295,6 +5301,42 @@
           "timestamp": 1794466584024
         }
       ],
+      "viewCount": 4,
+      "lastViewedAt": "12. 17. 06:17",
+      "lastViewedTs": 1797455842935,
+      "lastViewDevice": "PC",
+      "viewHistory": [
+        {
+          "at": "12. 17. 06:17",
+          "ts": 1797455842935,
+          "device": "PC",
+          "staySec": 0
+        },
+        {
+          "at": "12. 17. 05:41",
+          "ts": 1797453680697,
+          "device": "PC",
+          "staySec": 0
+        },
+        {
+          "at": "12. 16. 22:16",
+          "ts": 1797426979355,
+          "device": "PC",
+          "staySec": 0
+        },
+        {
+          "at": "12. 16. 14:29",
+          "ts": 1797398998305,
+          "device": "PC",
+          "staySec": 0
+        }
+      ],
+      "totalStaySec": 0,
+      "maxStaySec": 0,
+      "pdfCount": 0,
+      "callCount": 0,
+      "mapClickCount": 0,
+      "favCount": 0,
       "items": [
         {
           "itemId": "item_1790",
@@ -5335,7 +5377,129 @@
             35.84113394732438,
             128.7025433778763
           ],
-          "maintVat": false
+          "maintVat": false,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false,
+          "rentVat": true,
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 노변동 · 신매역 도보 2분 · 지상 3층 · 430.6㎡(130.25평)",
+            "axis1": "지하철 접근: 2호선 신매역(출구 기준 약 170m · 도보 약 2분, 초역세권), 2호선 고산역(출구 기준 약 810m · 도보 약 10분). 인접 도로·노선: 달구벌대로·유니버시아드로, 2호선 신매역·고산역·수성알파시티역 인접. 확인된 접근·설비 여건: 주차 편함 · 엘리베이터 유 · 대로변/코너.",
+            "axis2": "소재 권역: 대구 수성구 노변동. 노변지구 아파트 주거 단지, 대구스타디움 및 수성알파시티 업무지구가 인접해 있습니다.",
+            "axis3": "보증금 1억원 / 월세 510만원(부가세 별도 · 평당 약 3.9만원) · 권리금 무권리. 규모·층수: 약 430.6㎡(약 130.25평) · 지상 3층 (총 지하 1층~지상 5층). 공용관리비: 월 90만원(월세+관리비 월 600만원). 확인 스펙: 내부화장실 · 인테리어 완비 · 즉시입주 가능 · 무상철거/원상복구 협의.",
+            "axis4": "지상 3층 · 약 430.6㎡(약 130.25평) 중대형 저층 호실 기준: 중대형 학원·관리형 독서실·교육센터, 병의원·클리닉, 필라테스·피트니스, 법인 사무실, 중대형 전문음식점 등 간판 노출과 계단·승강기 접근을 병행하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          },
+          "detailConditions": {
+            "enabled": true,
+            "expanded": true,
+            "fields": {
+              "buildingOverview": {
+                "enabled": true,
+                "value": ""
+              },
+              "areaDetail": {
+                "enabled": true,
+                "value": ""
+              },
+              "floorRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "disabledRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "completionDate": {
+                "enabled": true,
+                "value": ""
+              },
+              "prevBusiness": {
+                "enabled": true,
+                "value": ""
+              },
+              "interiorState": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingSelfCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingMechCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingStaff": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingHours": {
+                "enabled": true,
+                "value": ""
+              },
+              "tenantFreeParking": {
+                "enabled": true,
+                "value": ""
+              },
+              "visitorParkingPolicy": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageAllowed": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageLocation": {
+                "enabled": true,
+                "value": ""
+              }
+            },
+            "customRows": []
+          }
         },
         {
           "itemId": "item_1788",
@@ -5376,7 +5540,129 @@
             35.83699394216165,
             128.6819761991501
           ],
-          "maintVat": false
+          "maintVat": false,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false,
+          "rentVat": true,
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 대흥동 · 수성알파시티역 인근 · 지상 8층 · 전용 114.2㎡(34.55평)",
+            "axis1": "지하철 접근: 2호선 수성알파시티역(출구 기준 약 580m · 도보 약 7분), 2호선 고산역(출구 기준 약 1,140m · 도보 약 14분). 주요 거점: 수성알파시티 직선 약 60m. 인접 도로·노선: 달구벌대로·유니버시아드로, 2호선 수성알파시티역·고산역 및 수성IC 인접. 확인된 접근·설비 여건: 주차 편함 · 엘리베이터 유.",
+            "axis2": "소재 권역: 대구 수성구 대흥동. 수성알파시티(SW·IT 업무지구), 대구스타디움, 대구미술관 및 롯데몰(예정지) 권역이 인접해 있습니다.",
+            "axis3": "보증금 5,000만원 / 월세 220만원(부가세 별도 · 전용 평당 약 6.4만원) · 권리금 무권리. 규모·층수: 전용 약 114.2㎡(약 34.55평) / 공급 약 144.1㎡(약 43.6평) · 지상 8층 (총 지하 1층~지상 8층). 공용관리비: 월 17.5만원(월세+관리비 월 237.5만원). 확인 스펙: 외부화장실 · 냉난방기 있음 · 인테리어 완비 · 룸/칸막이 완비 · 탕비실/싱크대 · 즉시입주 가능.",
+            "axis4": "지상 8층 · 전용 약 114.2㎡(약 34.55평) 고층 호실 기준: 일반 사무실·스타트업·전문직(세무/법무/노무) 오피스, 소규모 학원·교습소, 예약제 뷰티·상담 샵 등 정숙한 고정 방문·업무 용도에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          },
+          "detailConditions": {
+            "enabled": false,
+            "expanded": false,
+            "fields": {
+              "buildingOverview": {
+                "enabled": true,
+                "value": ""
+              },
+              "areaDetail": {
+                "enabled": true,
+                "value": ""
+              },
+              "floorRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "disabledRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "completionDate": {
+                "enabled": true,
+                "value": ""
+              },
+              "prevBusiness": {
+                "enabled": true,
+                "value": ""
+              },
+              "interiorState": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingSelfCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingMechCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingStaff": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingHours": {
+                "enabled": true,
+                "value": ""
+              },
+              "tenantFreeParking": {
+                "enabled": true,
+                "value": ""
+              },
+              "visitorParkingPolicy": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageAllowed": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageLocation": {
+                "enabled": true,
+                "value": ""
+              }
+            },
+            "customRows": []
+          }
         },
         {
           "itemId": "item_1787",
@@ -5415,37 +5701,129 @@
             35.83694175584373,
             128.68185013532639
           ],
-          "maintVat": false
-        }
-      ],
-      "viewCount": 4,
-      "lastViewedAt": "12. 17. 06:17",
-      "lastViewedTs": 1797455842935,
-      "lastViewDevice": "PC",
-      "viewHistory": [
-        {
-          "at": "12. 17. 06:17",
-          "ts": 1797455842935,
-          "device": "PC",
-          "staySec": 0
-        },
-        {
-          "at": "12. 17. 05:41",
-          "ts": 1797453680697,
-          "device": "PC",
-          "staySec": 0
-        },
-        {
-          "at": "12. 16. 22:16",
-          "ts": 1797426979355,
-          "device": "PC",
-          "staySec": 0
-        },
-        {
-          "at": "12. 16. 14:29",
-          "ts": 1797398998305,
-          "device": "PC",
-          "staySec": 0
+          "maintVat": false,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false,
+          "rentVat": true,
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 대흥동 · 수성알파시티역 인근 · 지상 6층 · 전용 113.5㎡(34.34평)",
+            "axis1": "지하철 접근: 2호선 수성알파시티역(출구 기준 약 580m · 도보 약 7분), 2호선 고산역(출구 기준 약 1,150m · 도보 약 14분). 주요 거점: 수성알파시티 직선 약 60m. 인접 도로·노선: 달구벌대로·유니버시아드로, 2호선 수성알파시티역·고산역 및 수성IC 인접. 확인된 접근·설비 여건: 주차 편함 · 엘리베이터 유.",
+            "axis2": "소재 권역: 대구 수성구 대흥동. 수성알파시티(SW·IT 업무지구), 대구스타디움, 대구미술관 및 롯데몰(예정지) 권역이 인접해 있습니다.",
+            "axis3": "보증금 5,000만원 / 월세 180만원(부가세 별도 · 전용 평당 약 5.2만원) · 권리금 무권리. 규모·층수: 전용 약 113.5㎡(약 34.34평) / 공급 약 148.1㎡(약 44.8평) · 지상 6층 (총 지하 1층~지상 8층). 공용관리비: 월 17.5만원(월세+관리비 월 197.5만원). 확인 스펙: 외부화장실 · 인테리어 완비 · 높은 층고/노출천장 · 즉시입주 가능.",
+            "axis4": "지상 6층 · 전용 약 113.5㎡(약 34.34평) 중층 호실 기준: 일반 사무실·스타트업·전문직(세무/법무/노무) 오피스, 소규모 학원·교습소, 예약제 뷰티·상담 샵 등 고정 방문·업무 용도에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          },
+          "detailConditions": {
+            "enabled": false,
+            "expanded": false,
+            "fields": {
+              "buildingOverview": {
+                "enabled": true,
+                "value": ""
+              },
+              "areaDetail": {
+                "enabled": true,
+                "value": ""
+              },
+              "floorRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "disabledRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "completionDate": {
+                "enabled": true,
+                "value": ""
+              },
+              "prevBusiness": {
+                "enabled": true,
+                "value": ""
+              },
+              "interiorState": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingSelfCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingMechCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingStaff": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingHours": {
+                "enabled": true,
+                "value": ""
+              },
+              "tenantFreeParking": {
+                "enabled": true,
+                "value": ""
+              },
+              "visitorParkingPolicy": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageAllowed": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageLocation": {
+                "enabled": true,
+                "value": ""
+              }
+            },
+            "customRows": []
+          }
         }
       ]
     }
