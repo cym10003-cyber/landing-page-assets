@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797494501497,
+  "updatedAt": 1797494567135,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -5249,7 +5249,7 @@
       "customerPhone": "",
       "title": "수성구 역세권 & 알파시티 무권리 추천 오피스·학원 비교 브리핑",
       "createdAt": "2026. 11. 11",
-      "updatedAt": 1797494500510,
+      "updatedAt": 1797494566623,
       "expiresAt": "",
       "blindAddress": true,
       "showComparisonTable": true,
@@ -5498,7 +5498,14 @@
                 "value": ""
               }
             },
-            "customRows": []
+            "customRows": [
+              {
+                "id": "dc_c_1797494548172_1",
+                "label": "천장고",
+                "value": "2.5미터",
+                "enabled": true
+              }
+            ]
           }
         },
         {
