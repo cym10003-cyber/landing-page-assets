@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797494570752,
+  "updatedAt": 1797494646601,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -5249,7 +5249,7 @@
       "customerPhone": "",
       "title": "수성구 역세권 & 알파시티 무권리 추천 오피스·학원 비교 브리핑",
       "createdAt": "2026. 11. 11",
-      "updatedAt": 1797494570451,
+      "updatedAt": 1797494645147,
       "expiresAt": "",
       "blindAddress": true,
       "showComparisonTable": true,
@@ -5436,6 +5436,7 @@
           "detailConditions": {
             "enabled": true,
             "expanded": true,
+            "userUnchecked": false,
             "fields": {
               "buildingOverview": {
                 "enabled": true,
@@ -5496,6 +5497,30 @@
               "signageLocation": {
                 "enabled": true,
                 "value": ""
+              },
+              "ceilingHeight": {
+                "enabled": true,
+                "value": ""
+              },
+              "powerCapacity": {
+                "enabled": true,
+                "value": ""
+              },
+              "hvacSystem": {
+                "enabled": true,
+                "value": ""
+              },
+              "waterGasInfra": {
+                "enabled": true,
+                "value": ""
+              },
+              "moveInRentFree": {
+                "enabled": true,
+                "value": ""
+              },
+              "restorationScope": {
+                "enabled": true,
+                "value": ""
               }
             },
             "customRows": [
@@ -5503,6 +5528,36 @@
                 "id": "dc_c_1797494548172_1",
                 "label": "천장고",
                 "value": "2.5미터",
+                "enabled": true
+              },
+              {
+                "id": "dc_p_fitness_1797494636630_1",
+                "label": "바닥 하중 · 충격/진동 방음",
+                "value": "",
+                "enabled": true
+              },
+              {
+                "id": "dc_p_fitness_1797494636630_2",
+                "label": "샤워실 급·배수 · 온수/보일러",
+                "value": "",
+                "enabled": true
+              },
+              {
+                "id": "dc_p_fitness_1797494636630_3",
+                "label": "24시간 출입 · 보안 시스템",
+                "value": "",
+                "enabled": true
+              },
+              {
+                "id": "dc_p_fitness_1797494636630_4",
+                "label": "건축물대장 용도 · 체육시설",
+                "value": "",
+                "enabled": true
+              },
+              {
+                "id": "dc_p_fitness_1797494636630_5",
+                "label": "전용률 · 서비스 면적(테라스)",
+                "value": "",
                 "enabled": true
               }
             ]
@@ -5606,6 +5661,7 @@
           "detailConditions": {
             "enabled": false,
             "expanded": false,
+            "userUnchecked": false,
             "fields": {
               "buildingOverview": {
                 "enabled": true,
@@ -5664,6 +5720,30 @@
                 "value": ""
               },
               "signageLocation": {
+                "enabled": true,
+                "value": ""
+              },
+              "ceilingHeight": {
+                "enabled": true,
+                "value": ""
+              },
+              "powerCapacity": {
+                "enabled": true,
+                "value": ""
+              },
+              "hvacSystem": {
+                "enabled": true,
+                "value": ""
+              },
+              "waterGasInfra": {
+                "enabled": true,
+                "value": ""
+              },
+              "moveInRentFree": {
+                "enabled": true,
+                "value": ""
+              },
+              "restorationScope": {
                 "enabled": true,
                 "value": ""
               }
@@ -5767,6 +5847,7 @@
           "detailConditions": {
             "enabled": false,
             "expanded": false,
+            "userUnchecked": false,
             "fields": {
               "buildingOverview": {
                 "enabled": true,
@@ -5825,6 +5906,30 @@
                 "value": ""
               },
               "signageLocation": {
+                "enabled": true,
+                "value": ""
+              },
+              "ceilingHeight": {
+                "enabled": true,
+                "value": ""
+              },
+              "powerCapacity": {
+                "enabled": true,
+                "value": ""
+              },
+              "hvacSystem": {
+                "enabled": true,
+                "value": ""
+              },
+              "waterGasInfra": {
+                "enabled": true,
+                "value": ""
+              },
+              "moveInRentFree": {
+                "enabled": true,
+                "value": ""
+              },
+              "restorationScope": {
                 "enabled": true,
                 "value": ""
               }
