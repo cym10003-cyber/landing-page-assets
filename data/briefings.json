@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797473673508,
+  "updatedAt": 1797473760533,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -109,11 +109,18 @@
       "generalNote": "",
       "attachedMemoIds": [],
       "customerPicks": [],
-      "viewCount": 0,
-      "lastViewedAt": "",
-      "lastViewedTs": 0,
-      "lastViewDevice": "",
-      "viewHistory": [],
+      "viewCount": 1,
+      "lastViewedAt": "12. 17. 11:16",
+      "lastViewedTs": 1797473760533,
+      "lastViewDevice": "카톡(모바일)",
+      "viewHistory": [
+        {
+          "at": "12. 17. 11:16",
+          "ts": 1797473760533,
+          "device": "카톡(모바일)",
+          "staySec": 0
+        }
+      ],
       "totalStaySec": 0,
       "maxStaySec": 0,
       "pdfCount": 0,
