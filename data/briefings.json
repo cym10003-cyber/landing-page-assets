@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797557974709,
+  "updatedAt": 1797558138758,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -5312,7 +5312,7 @@
       "customerPhone": "",
       "title": "수성구 역세권 & 알파시티 무권리 추천 오피스·학원 비교 브리핑",
       "createdAt": "2026. 11. 11",
-      "updatedAt": 1797557722702,
+      "updatedAt": 1797558139396,
       "expiresAt": "",
       "blindAddress": true,
       "showComparisonTable": true,
@@ -5416,7 +5416,7 @@
           "propNo": "1790",
           "tradeType": "rent",
           "title": "신매역 초역세권 달구벌대로 고정주차 12대 대형 오피스/학원",
-          "address": "대구광역시 수성구 노변동",
+          "address": "대구광역시 수성구 노변동 17번지",
           "currentFloor": "지상 3층",
           "totalFloor": "지하 1층~지상 5층",
           "floor": "지상 3층 / 총 지하 1층~지상 5층",
@@ -5446,36 +5446,36 @@
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794292187487_rrgv_KakaoTalk_20261110_151249711_01.jpg"
           ],
           "coordinates": [
-            35.84113394732438,
-            128.7025433778763
+            35.841546289549,
+            128.702443274065
           ],
           "maintVat": false,
           "buildingSpec": {
             "exclusiveArea": "약 130.25평 (430.61㎡)",
             "supplyArea": "",
-            "landArea": "",
-            "buildingArea": "",
-            "grossFloorArea": "",
-            "zoning": "",
-            "landCategory": "",
-            "roadAccess": "",
-            "bcrFar": "",
-            "mainUseStructure": "",
-            "approvalDate": "",
+            "landArea": "916㎡ (약 277.1평)",
+            "buildingArea": "430.61㎡ (약 130.3평)",
+            "grossFloorArea": "2,206.49㎡ (약 667.5평)",
+            "zoning": "제2종일반주거지역, 상대보호구역, 가축사육제한구역",
+            "landCategory": "대",
+            "roadAccess": "광대로한면 (평지 · 사다리형)",
+            "bcrFar": "19.98% / 99.91%",
+            "mainUseStructure": "제2종근린생활시설 / 철근콘크리트구조",
+            "approvalDate": "1995.09.30",
             "parkingInfo": "",
             "elevatorInfo": "",
-            "officialLandPrice": "",
+            "officialLandPrice": "㎡당 425만원 (평당 약 1,404만원 · 2026년 기준)",
             "direction": "",
             "evacuationNote": ""
           },
           "floorRows": [],
-          "isBuilding": false,
+          "isBuilding": true,
           "rentVat": true,
           "districtReport": {
             "enabled": true,
             "zone": "수성구 노변동 · 신매역 도보 2분 · 지상 3층 · 전용 430.61㎡(130.25평)",
-            "axis1": "지하철 접근: 2호선 신매역(출구 기준 약 170m · 도보 약 2분, 초역세권), 2호선 고산역(출구 기준 약 810m · 도보 약 10분). 인접 도로·노선: 달구벌대로·유니버시아드로, 2호선 신매역·고산역·수성알파시티역 인접. 확인된 접근·설비 여건: 주차 편함 · 엘리베이터 유 · 대로변/코너.",
-            "axis2": "소재 권역: 대구 수성구 노변동. 노변지구 아파트 주거 단지, 대구스타디움 및 수성알파시티 업무지구가 인접해 있습니다.",
+            "axis1": "지하철 접근: 2호선 신매역(출구 기준 약 170m · 도보 약 2분, 초역세권), 2호선 고산역(출구 기준 약 810m · 도보 약 10분). 접도 현황: 세로한면(불) (폭 8m 미만(차량통행 불가 — 진입 주의) · 평지 · 부정형). 인접 도로·노선: 달구벌대로·유니버시아드로, 2호선 신매역·고산역·수성알파시티역 인접. 확인된 접근·설비 여건: 주차 편함 · 엘리베이터 유 · 대로변/코너.",
+            "axis2": "소재 권역: 대구 수성구 노변동. 용도지역: 제2종일반주거지역, 상대보호구역, 가축사육제한구역 (지목: 답) · 개별공시지가 ㎡당 135만원 (평당 약 446만원 · 2026년 기준). 노변지구 아파트 주거 단지, 대구스타디움 및 수성알파시티 업무지구가 인접해 있습니다.",
             "axis3": "보증금 1억원 / 월세 510만원(부가세 별도 · 전용 평당 약 3.9만원) · 권리금 무권리. 규모·층수: 전용 430.61㎡(약 130.25평) · 지상 3층 (총 지하 1층~지상 5층). 공용관리비: 월 90만원(월세+관리비 월 600만원). 확인 스펙: 내부화장실 · 인테리어 완비 · 즉시입주 가능 · 무상철거/원상복구 협의.",
             "axis4": "지상 3층 · 전용 430.61㎡(약 130.25평) 중대형 저층 호실 기준: 중대형 학원·관리형 독서실·교육센터, 병의원·클리닉, 필라테스·피트니스, 법인 사무실, 중대형 전문음식점 등 간판 노출과 계단·승강기 접근을 병행하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
@@ -5633,7 +5633,9 @@
                 "enabled": true
               }
             ]
-          }
+          },
+          "_addressDirty": false,
+          "_lastGeocodedAddr": "대구광역시 수성구 노변동 17번지"
         },
         {
           "itemId": "item_1788",
