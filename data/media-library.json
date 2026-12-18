@@ -1,12 +1,12 @@
 {
-  "updatedAt": 1797558562109,
+  "updatedAt": 1797561070294,
   "items": [
     {
       "id": "ml_reels_post_1797557156147",
       "kind": "reels",
       "category": "매물 9:16 릴스",
       "title": "[매물#1865] 대구상가임대 무권리 대형전시장 판매점 서구 중리동 대로변 주차 7대 약 518평",
-      "subtitle": "9:16 릴스 · 5컷 · 약 14.8초 · ✨ 매거진 에디토리얼",
+      "subtitle": "9:16 릴스 · 5컷 · 약 20.0초 · ✨ 매거진 에디토리얼",
       "tags": [
         "9:16릴스",
         "대구부동산",
@@ -42,7 +42,7 @@
           "shotRecipe": "auto",
           "aiStaged": false,
           "aiStageLabel": "",
-          "duration": 2.8,
+          "duration": 3.8,
           "badge": "서구 실매물 · NO.1865",
           "eyebrow": "",
           "bigStat": "",
@@ -58,7 +58,7 @@
           "shotRecipe": "auto",
           "aiStaged": false,
           "aiStageLabel": "",
-          "duration": 2.6,
+          "duration": 4.2,
           "badge": "층별 면적 · 내부 ①",
           "eyebrow": "",
           "bigStat": "",
@@ -74,7 +74,7 @@
           "shotRecipe": "auto",
           "aiStaged": false,
           "aiStageLabel": "",
-          "duration": 2.6,
+          "duration": 4.2,
           "badge": "고정비 · 주차 체크 ②",
           "eyebrow": "",
           "bigStat": "",
@@ -90,7 +90,7 @@
           "shotRecipe": "auto",
           "aiStaged": false,
           "aiStageLabel": "",
-          "duration": 2.6,
+          "duration": 3.6,
           "badge": "실사진 · 위치 지도 안내",
           "eyebrow": "",
           "bigStat": "",
@@ -122,7 +122,7 @@
       },
       "facts": [],
       "createdAt": "2026-12-18T01:49:22.109Z",
-      "updatedAt": 1797558562109
+      "updatedAt": 1797561070294
     },
     {
       "fromDailyFactory": true,
