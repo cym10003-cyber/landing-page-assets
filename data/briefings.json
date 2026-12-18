@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797557722197,
+  "updatedAt": 1797557920219,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -109,11 +109,17 @@
       "generalNote": "",
       "attachedMemoIds": [],
       "customerPicks": [],
-      "viewCount": 4,
-      "lastViewedAt": "12. 17. 11:19",
-      "lastViewedTs": 1797473991275,
-      "lastViewDevice": "모바일",
+      "viewCount": 5,
+      "lastViewedAt": "12. 18. 10:38",
+      "lastViewedTs": 1797557920219,
+      "lastViewDevice": "카톡(모바일)",
       "viewHistory": [
+        {
+          "at": "12. 18. 10:38",
+          "ts": 1797557920219,
+          "device": "카톡(모바일)",
+          "staySec": 0
+        },
         {
           "at": "12. 17. 11:19",
           "ts": 1797473991275,
@@ -254,7 +260,8 @@
           "_addressDirty": false,
           "_lastGeocodedAddr": "대구광역시 수성구 두산동 99번지"
         }
-      ]
+      ],
+      "lastNotifyTs": 1797557920219
     },
     {
       "id": "br_mxiklek1",
