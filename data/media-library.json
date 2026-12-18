@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797563239471,
+  "updatedAt": 1797565106372,
   "items": [
     {
       "id": "ml_reels_post_1797561228978",
@@ -22,14 +22,14 @@
       "theme": "editorial",
       "useCardPhotos": true,
       "photoUrls": [
-        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e5297104c64f35e1669a6c21ad1d1e9b7049ee45/images/post_img_1797560865662_rdza_KakaoTalk_20261218_094021238_05.jpg",
         "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@865083687d068cda6de3e8e4ddd6483162dc0538/images/post_img_1797560867491_b3v8_KakaoTalk_20261218_094021238_06.jpg",
-        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@1b3c9bf0c67046c741ca21aa1cab5ca633a8d137/images/post_img_1797560869492_shpo_KakaoTalk_20261218_094021238_07.jpg",
+        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@f02145a60c16439ce8431d6f373a78a6a7639fe3/images/post_img_1797560910110_8cnu_KakaoTalk_20261218_094045528_03.jpg",
+        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@026baa2b5b181771ae2853584d779931f79203c5/images/post_img_1797560919052_sir1_KakaoTalk_20261218_094045528_08.jpg",
+        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@537ffd5182362ca11e8039a21ad7c0a62727ed76/images/post_img_1797560937442_dz8z_KakaoTalk_20261218_094053400_02.jpg",
         "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@b7a5d2179d6c54bb9bec340d325a15eaa5e4c226/images/post_img_1797560877954_c6n9_KakaoTalk_20261218_094021238_09.jpg",
-        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ca07b82d114a1e7bc7aee34fb6dc238f92e87dd8/images/post_img_1797560879853_xnfh_KakaoTalk_20261218_094021238_10.jpg",
-        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@3bf9d3d2d3f3c6a5752730fda0cbb11b897c87d5/images/post_img_1797560882072_syiw_KakaoTalk_20261218_094021238_11.jpg",
-        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@5d4db1beff8d19a79ea8013508e4c2e915a45e09/images/post_img_1797560884045_fw7q_KakaoTalk_20261218_094021238_13.jpg",
-        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e8efb3e66fec22ce25c94ac2459ed9ebb1a2f5f2/images/post_img_1797560886197_67wr_KakaoTalk_20261218_094021238_15.jpg"
+        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e49e52b2c6f91af39462e8b7309684a02d9eec82/images/post_img_1797560900236_ox3a_KakaoTalk_20261218_094021238_21.jpg",
+        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@59fd29466285c4d188fd43dd07aff5fa24790282/images/post_img_1797560916674_hydr_KakaoTalk_20261218_094045528_07.jpg",
+        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@06d51842727beb36ca7fe500c55c858ebbbc70f4/images/post_img_1797560928427_g0sq_KakaoTalk_20261218_094045528_20.jpg"
       ],
       "videoUrls": [],
       "cards": [],
@@ -85,7 +85,7 @@
         {
           "id": "sc4",
           "type": "photo",
-          "photoIdx": 3,
+          "photoIdx": 5,
           "noPhoto": false,
           "shotRecipe": "auto",
           "aiStaged": false,
@@ -122,7 +122,7 @@
       },
       "facts": [],
       "createdAt": "2026-12-18T03:07:19.471Z",
-      "updatedAt": 1797563239471
+      "updatedAt": 1797565106372
     },
     {
       "id": "ml_reels_post_1797557156147",
