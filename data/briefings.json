@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797557959429,
+  "updatedAt": 1797557974709,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -145,7 +145,7 @@
           "staySec": 0
         }
       ],
-      "totalStaySec": 141,
+      "totalStaySec": 157,
       "maxStaySec": 89,
       "pdfCount": 1,
       "callCount": 0,
@@ -262,7 +262,7 @@
         }
       ],
       "lastNotifyTs": 1797557920219,
-      "lastEngagedTs": 1797557959429
+      "lastEngagedTs": 1797557974709
     },
     {
       "id": "br_mxiklek1",
