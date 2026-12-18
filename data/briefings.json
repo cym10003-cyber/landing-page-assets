@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797494654465,
+  "updatedAt": 1797557652859,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -176,7 +176,7 @@
           "currentFloor": "지상 7층",
           "totalFloor": "지하 1층~지상 7층",
           "floor": "지상 7층 / 총 지하 1층~지상 7층",
-          "area": "전용 약 46.62평",
+          "area": "전용 약 46.62평 (154.1475㎡)",
           "deposit": 3000,
           "rent": 155,
           "rentVat": true,
@@ -345,7 +345,7 @@
           "currentFloor": "지상 6층",
           "totalFloor": "지하 1층~지상 13층",
           "floor": "지상 6층 / 총 지하 1층~지상 13층",
-          "area": "전용 약 90평",
+          "area": "전용 약 90평 (297.52㎡)",
           "deposit": 10000,
           "rent": 900,
           "rentVat": true,
@@ -576,7 +576,7 @@
           "tradeType": "rent",
           "isBuilding": false,
           "buildingSpec": {
-            "exclusiveArea": "",
+            "exclusiveArea": "약 82.03평 (271.2㎡)",
             "supplyArea": "",
             "landArea": "",
             "buildingArea": "",
@@ -599,7 +599,7 @@
           "currentFloor": "지상 4층",
           "totalFloor": "지하 1층~지상 5층",
           "floor": "지상 4층 / 총 지하 1층~지상 5층",
-          "area": "약 82.03평",
+          "area": "약 82.03평 (271.2㎡)",
           "deposit": 5000,
           "rent": 280,
           "rentVat": true,
@@ -883,7 +883,7 @@
           "tradeType": "rent",
           "isBuilding": false,
           "buildingSpec": {
-            "exclusiveArea": "",
+            "exclusiveArea": "약 82.03평 (271.2㎡)",
             "supplyArea": "",
             "landArea": "",
             "buildingArea": "",
@@ -906,7 +906,7 @@
           "currentFloor": "지상 4층",
           "totalFloor": "지하 1층~지상 5층",
           "floor": "지상 4층 / 총 지하 1층~지상 5층",
-          "area": "약 82.03평",
+          "area": "약 82.03평 (271.2㎡)",
           "deposit": 5000,
           "rent": 280,
           "rentVat": true,
@@ -1009,7 +1009,7 @@
           "currentFloor": "지상 6층",
           "totalFloor": "지하 1층~지상 13층",
           "floor": "지상 6층 / 총 지하 1층~지상 13층",
-          "area": "전용 약 90평",
+          "area": "전용 약 90평 (297.52㎡)",
           "deposit": 10000,
           "rent": 900,
           "rentVat": true,
@@ -1056,8 +1056,8 @@
             128.63738983869555
           ],
           "buildingSpec": {
-            "exclusiveArea": "",
-            "supplyArea": "",
+            "exclusiveArea": "약 90평 (297.52㎡)",
+            "supplyArea": "약 99.4평 (328.62㎡)",
             "landArea": "",
             "buildingArea": "",
             "grossFloorArea": "",
@@ -1264,8 +1264,8 @@
           "tradeType": "rent",
           "isBuilding": false,
           "buildingSpec": {
-            "exclusiveArea": "",
-            "supplyArea": "",
+            "exclusiveArea": "약 50평 (165.2㎡)",
+            "supplyArea": "약 62평 (206.66㎡)",
             "landArea": "",
             "buildingArea": "",
             "grossFloorArea": "",
@@ -1287,7 +1287,7 @@
           "currentFloor": "지상 6층",
           "totalFloor": "지하 1층~지상 11층",
           "floor": "지상 6층 / 총 지하 1층~지상 11층",
-          "area": "전용 약 50평",
+          "area": "전용 약 50평 (165.2㎡)",
           "deposit": 3000,
           "rent": 200,
           "rentVat": true,
@@ -1369,7 +1369,7 @@
           "tradeType": "rent",
           "isBuilding": false,
           "buildingSpec": {
-            "exclusiveArea": "",
+            "exclusiveArea": "약 66.89평 (221.14㎡)",
             "supplyArea": "",
             "landArea": "",
             "buildingArea": "",
@@ -1392,7 +1392,7 @@
           "currentFloor": "지상 6층",
           "totalFloor": "지하 1층~지상 8층",
           "floor": "지상 6층 / 총 지하 1층~지상 8층",
-          "area": "약 66.89평",
+          "area": "약 66.89평 (221.14㎡)",
           "deposit": 5000,
           "rent": 250,
           "rentVat": true,
@@ -1482,7 +1482,7 @@
           "tradeType": "rent",
           "isBuilding": false,
           "buildingSpec": {
-            "exclusiveArea": "",
+            "exclusiveArea": "약 85.82평 (283.71㎡)",
             "supplyArea": "",
             "landArea": "",
             "buildingArea": "",
@@ -1505,7 +1505,7 @@
           "currentFloor": "지상 3층",
           "totalFloor": "지하 1층~지상 5층",
           "floor": "지상 3층 / 총 지하 1층~지상 5층",
-          "area": "약 85.82평",
+          "area": "약 85.82평 (283.71㎡)",
           "deposit": 5000,
           "rent": 250,
           "rentVat": true,
@@ -1581,7 +1581,7 @@
           "tradeType": "rent",
           "isBuilding": false,
           "buildingSpec": {
-            "exclusiveArea": "",
+            "exclusiveArea": "약 72평 (238㎡)",
             "supplyArea": "",
             "landArea": "",
             "buildingArea": "",
@@ -1604,7 +1604,7 @@
           "currentFloor": "지상 2층",
           "totalFloor": "지하 1층~지상 6층",
           "floor": "지상 2층 / 총 지하 1층~지상 6층",
-          "area": "약 72평",
+          "area": "약 72평 (238㎡)",
           "deposit": 5000,
           "rent": 180,
           "rentVat": true,
@@ -1684,7 +1684,7 @@
           "tradeType": "rent",
           "isBuilding": false,
           "buildingSpec": {
-            "exclusiveArea": "",
+            "exclusiveArea": "약 112평 (369.27㎡)",
             "supplyArea": "",
             "landArea": "",
             "buildingArea": "",
@@ -1707,7 +1707,7 @@
           "currentFloor": "지상 5층",
           "totalFloor": "지하 1층~지상 6층",
           "floor": "지상 5층 / 총 지하 1층~지상 6층",
-          "area": "약 112평",
+          "area": "약 112평 (369.27㎡)",
           "deposit": 5000,
           "rent": 250,
           "rentVat": true,
@@ -1982,7 +1982,7 @@
           "currentFloor": "지상 15층",
           "totalFloor": "지하 6층~지상 19층",
           "floor": "지상 15층 / 총 지하 6층~지상 19층",
-          "area": "전용 약 82.05평",
+          "area": "전용 약 82.05평 (271.2㎡)",
           "deposit": 0,
           "rent": 812.7,
           "rentVat": true,
@@ -2045,7 +2045,8 @@
             "elevatorInfo": "",
             "officialLandPrice": "",
             "direction": "",
-            "evacuationNote": ""
+            "evacuationNote": "",
+            "exclusiveArea": "약 82.05평 (271.2㎡)"
           },
           "floorRows": [],
           "isBuilding": false
@@ -2060,7 +2061,7 @@
           "currentFloor": "지상 16층",
           "totalFloor": "지하 6층~지상 19층",
           "floor": "지상 16층 / 총 지하 6층~지상 19층",
-          "area": "전용 약 100평",
+          "area": "전용 약 100평 (330.5㎡)",
           "deposit": 0,
           "rent": 988.4,
           "rentVat": true,
@@ -2123,7 +2124,8 @@
             "elevatorInfo": "",
             "officialLandPrice": "",
             "direction": "",
-            "evacuationNote": ""
+            "evacuationNote": "",
+            "exclusiveArea": "약 100평 (330.5㎡)"
           },
           "floorRows": [],
           "isBuilding": false
@@ -2138,7 +2140,7 @@
           "currentFloor": "지상 21층",
           "totalFloor": "지하 7층~지상 24층",
           "floor": "지상 21층 / 총 지하 7층~지상 24층",
-          "area": "전용 약 115.89평",
+          "area": "전용 약 115.89평 (383.1㎡)",
           "deposit": 8623.9,
           "rent": 862.3,
           "rentVat": true,
@@ -2203,7 +2205,8 @@
             "elevatorInfo": "",
             "officialLandPrice": "",
             "direction": "",
-            "evacuationNote": ""
+            "evacuationNote": "",
+            "exclusiveArea": "약 115.89평 (383.1㎡)"
           },
           "floorRows": [],
           "isBuilding": false
@@ -2218,7 +2221,7 @@
           "currentFloor": "지상 5층",
           "totalFloor": "지하 6층~지상 20층",
           "floor": "지상 5층 / 총 지하 6층~지상 20층",
-          "area": "전용 약 78.54평",
+          "area": "전용 약 78.54평 (259.6㎡)",
           "deposit": 0,
           "rent": 532.8,
           "rentVat": true,
@@ -2277,7 +2280,9 @@
             "elevatorInfo": "",
             "officialLandPrice": "",
             "direction": "",
-            "evacuationNote": ""
+            "evacuationNote": "",
+            "exclusiveArea": "약 78.54평 (259.6㎡)",
+            "supplyArea": "약 152.23평 (503.2㎡)"
           },
           "floorRows": [],
           "isBuilding": false
@@ -2453,7 +2458,7 @@
           },
           "buildingSpec": {
             "exclusiveArea": "",
-            "supplyArea": "",
+            "supplyArea": "약 110평 (363.6㎡)",
             "landArea": "",
             "buildingArea": "",
             "grossFloorArea": "",
@@ -2507,7 +2512,7 @@
           "currentFloor": "지상 12층",
           "totalFloor": "지하 1층~지상 23층",
           "floor": "지상 12층 / 총 지하 1층~지상 23층",
-          "area": "전용 약 101.69평",
+          "area": "전용 약 101.69평 (336.1721㎡)",
           "deposit": 0,
           "rent": 0,
           "rentVat": false,
@@ -2598,8 +2603,8 @@
             "manualEdited": false
           },
           "buildingSpec": {
-            "exclusiveArea": "",
-            "supplyArea": "",
+            "exclusiveArea": "약 101.69평 (336.1721㎡)",
+            "supplyArea": "약 232.52평 (768.6618㎡)",
             "landArea": "",
             "buildingArea": "",
             "grossFloorArea": "",
@@ -2653,7 +2658,7 @@
           "currentFloor": "지상 9층",
           "totalFloor": "지하 1층~지상 13층",
           "floor": "지상 9층 / 총 지하 1층~지상 13층",
-          "area": "전용 약 159.05평",
+          "area": "전용 약 159.05평 (525.8㎡)",
           "deposit": 0,
           "rent": 0,
           "rentVat": false,
@@ -2761,8 +2766,8 @@
             "manualEdited": false
           },
           "buildingSpec": {
-            "exclusiveArea": "",
-            "supplyArea": "",
+            "exclusiveArea": "약 159.05평 (525.8㎡)",
+            "supplyArea": "약 214.35평 (708.62㎡)",
             "landArea": "",
             "buildingArea": "",
             "grossFloorArea": "",
@@ -2969,7 +2974,7 @@
           "currentFloor": "지상 3층",
           "totalFloor": "지하 1층~지상 4층",
           "floor": "지상 3층 / 총 지하 1층~지상 4층",
-          "area": "전용 약 204.89평",
+          "area": "전용 약 204.89평 (677.3323㎡)",
           "deposit": 43050,
           "rent": 2870,
           "rentVat": true,
@@ -3209,7 +3214,11 @@
               "pageCount": 2,
               "uploadedAt": 1795570103644
             }
-          ]
+          ],
+          "buildingSpec": {
+            "exclusiveArea": "약 204.89평 (677.3323㎡)",
+            "supplyArea": "약 456.32평 (1508.5127㎡)"
+          }
         },
         {
           "itemId": "item_1795587484766_qkh1",
@@ -3221,7 +3230,7 @@
           "currentFloor": "지상4층",
           "totalFloor": "지하1층~지상8층",
           "floor": "지상4층 / 총 지하1층~지상8층",
-          "area": "전용 약 204.6평",
+          "area": "전용 약 204.6평 (676.36㎡)",
           "deposit": 10230,
           "rent": 1023,
           "rentVat": true,
@@ -3270,7 +3279,11 @@
           ],
           "autoSyncPost": false,
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 동구 신천동 300-12번지"
+          "_lastGeocodedAddr": "대구광역시 동구 신천동 300-12번지",
+          "buildingSpec": {
+            "exclusiveArea": "약 204.6평 (676.36㎡)",
+            "supplyArea": "약 250.88평 (829.36㎡)"
+          }
         },
         {
           "itemId": "item_1795587502586_et68",
@@ -3282,7 +3295,7 @@
           "currentFloor": "지상 10층",
           "totalFloor": "지하 3층 ~ 지상 11층",
           "floor": "지상 10층 / 총 지하 3층 ~ 지상 11층",
-          "area": "전용 약 173평",
+          "area": "전용 약 173평 (570.74㎡)",
           "deposit": 20000,
           "rent": 1400,
           "rentVat": true,
@@ -3358,7 +3371,11 @@
           ],
           "autoSyncPost": false,
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 수성구 범어동 189-6번지"
+          "_lastGeocodedAddr": "대구광역시 수성구 범어동 189-6번지",
+          "buildingSpec": {
+            "exclusiveArea": "약 173평 (570.74㎡)",
+            "supplyArea": "약 208평 (686.74㎡)"
+          }
         }
       ],
       "viewCount": 3,
@@ -3415,7 +3432,7 @@
           "currentFloor": "지상 4층",
           "totalFloor": "지하 1층~지상 8층",
           "floor": "지상 4층 / 총 지하 1층~지상 8층",
-          "area": "전용 약 34.55평",
+          "area": "전용 약 34.55평 (114.24㎡)",
           "deposit": 5000,
           "rent": 200,
           "rentVat": true,
@@ -3458,7 +3475,11 @@
           ],
           "autoSyncPost": false,
           "_lastGeocodedAddr": "대구광역시 수성구 대흥동 841-1번지",
-          "_addressDirty": false
+          "_addressDirty": false,
+          "buildingSpec": {
+            "exclusiveArea": "약 34.55평 (114.24㎡)",
+            "supplyArea": "약 45.06평 (148.97㎡)"
+          }
         },
         {
           "itemId": "item_1795151635098_9p6p",
@@ -3470,7 +3491,7 @@
           "currentFloor": "지상 2층",
           "totalFloor": "지상 1층~지상 4층",
           "floor": "지상 2층 / 총 지상 1층~지상 4층",
-          "area": "약 38.07평",
+          "area": "약 38.07평 (125.87㎡)",
           "deposit": 3000,
           "rent": 150,
           "rentVat": true,
@@ -3513,7 +3534,10 @@
           ],
           "autoSyncPost": false,
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 수성구 두산동 65-5번지"
+          "_lastGeocodedAddr": "대구광역시 수성구 두산동 65-5번지",
+          "buildingSpec": {
+            "exclusiveArea": "약 38.07평 (125.87㎡)"
+          }
         },
         {
           "itemId": "item_1795151779268_l4k4",
@@ -3525,7 +3549,7 @@
           "currentFloor": "지상 3층",
           "totalFloor": "지상 1층~지상 4층",
           "floor": "지상 3층 / 총 지상 1층~지상 4층",
-          "area": "약 35평",
+          "area": "약 35평 (116.53㎡)",
           "deposit": 2000,
           "rent": 150,
           "rentVat": true,
@@ -3562,7 +3586,10 @@
           ],
           "autoSyncPost": false,
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 수성구 두산동 194-12번지"
+          "_lastGeocodedAddr": "대구광역시 수성구 두산동 194-12번지",
+          "buildingSpec": {
+            "exclusiveArea": "약 35평 (116.53㎡)"
+          }
         },
         {
           "itemId": "item_1795153779598_rrvh",
@@ -3574,7 +3601,7 @@
           "currentFloor": "지상 3층",
           "totalFloor": "지하 1층~지상 5층",
           "floor": "지상 3층 / 총 지하 1층~지상 5층",
-          "area": "약 50.04평",
+          "area": "약 50.04평 (165.43㎡)",
           "deposit": 2000,
           "rent": 150,
           "rentVat": true,
@@ -3618,7 +3645,10 @@
           ],
           "autoSyncPost": false,
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 동구 신암동 332-8번지"
+          "_lastGeocodedAddr": "대구광역시 동구 신암동 332-8번지",
+          "buildingSpec": {
+            "exclusiveArea": "약 50.04평 (165.43㎡)"
+          }
         },
         {
           "itemId": "item_1795153799081_c049",
@@ -3630,7 +3660,7 @@
           "currentFloor": "지상 3층",
           "totalFloor": "지하 1층~지상4층",
           "floor": "지상 3층 / 총 지하 1층~지상4층",
-          "area": "약 45평",
+          "area": "약 45평 (149.83㎡)",
           "deposit": 3000,
           "rent": 120,
           "rentVat": true,
@@ -3669,7 +3699,10 @@
           ],
           "autoSyncPost": false,
           "_lastGeocodedAddr": "대구광역시 수성구 만촌동 960-8번지",
-          "_addressDirty": false
+          "_addressDirty": false,
+          "buildingSpec": {
+            "exclusiveArea": "약 45평 (149.83㎡)"
+          }
         },
         {
           "itemId": "item_1795153869988_kbs2",
@@ -3731,7 +3764,7 @@
           "currentFloor": "지상 3층",
           "totalFloor": "지상 1층~지상 5층",
           "floor": "지상 3층 / 총 지상 1층~지상 5층",
-          "area": "약 48.54평",
+          "area": "약 48.54평 (160.48㎡)",
           "deposit": 3000,
           "rent": 140,
           "rentVat": true,
@@ -3773,7 +3806,10 @@
           ],
           "autoSyncPost": false,
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 중구 남산동 688-5번지"
+          "_lastGeocodedAddr": "대구광역시 중구 남산동 688-5번지",
+          "buildingSpec": {
+            "exclusiveArea": "약 48.54평 (160.48㎡)"
+          }
         }
       ]
     },
@@ -3835,7 +3871,7 @@
           "currentFloor": "지상 4층",
           "totalFloor": "지하 1층~지상 6층",
           "floor": "지상 4층 / 총 지하 1층~지상 6층",
-          "area": "약 138평",
+          "area": "약 138평 (455.09㎡)",
           "deposit": 20000,
           "rent": 450,
           "managementFee": 480,
@@ -3872,7 +3908,7 @@
           "autoSyncPost": false,
           "rentVat": true,
           "buildingSpec": {
-            "exclusiveArea": "",
+            "exclusiveArea": "약 138평 (455.09㎡)",
             "supplyArea": "",
             "landArea": "",
             "buildingArea": "",
@@ -4035,7 +4071,7 @@
           "currentFloor": "지상 10층",
           "totalFloor": "지하 3층 ~ 지상 11층",
           "floor": "지상 10층 / 총 지하 3층 ~ 지상 11층",
-          "area": "전용 약 173평",
+          "area": "전용 약 173평 (570.74㎡)",
           "deposit": 20000,
           "rent": 1400,
           "managementFee": 311.6,
@@ -4074,8 +4110,8 @@
           "autoSyncPost": false,
           "rentVat": true,
           "buildingSpec": {
-            "exclusiveArea": "",
-            "supplyArea": "",
+            "exclusiveArea": "약 173평 (570.74㎡)",
+            "supplyArea": "약 208평 (686.74㎡)",
             "landArea": "",
             "buildingArea": "",
             "grossFloorArea": "",
@@ -4138,7 +4174,7 @@
           "currentFloor": "지상 5층",
           "totalFloor": "지하 1층~지상 12층",
           "floor": "지상 5층 / 총 지하 1층~지상 12층",
-          "area": "전용 약 92평",
+          "area": "전용 약 92평 (303.61㎡)",
           "deposit": 10000,
           "rent": 820,
           "managementFee": 145.8,
@@ -4173,8 +4209,8 @@
           "autoSyncPost": false,
           "rentVat": true,
           "buildingSpec": {
-            "exclusiveArea": "",
-            "supplyArea": "",
+            "exclusiveArea": "약 92평 (303.61㎡)",
+            "supplyArea": "약 121.53평 (401.76㎡)",
             "landArea": "",
             "buildingArea": "",
             "grossFloorArea": "",
@@ -4330,7 +4366,7 @@
           "currentFloor": "지상 3층",
           "totalFloor": "지하 1층~지상 11층",
           "floor": "지상 3층 / 총 지하 1층~지상 11층",
-          "area": "전용 약 129평",
+          "area": "전용 약 129평 (426.36㎡)",
           "deposit": 20000,
           "rent": 1400,
           "managementFee": 240.5,
@@ -4364,8 +4400,8 @@
           "autoSyncPost": false,
           "rentVat": true,
           "buildingSpec": {
-            "exclusiveArea": "",
-            "supplyArea": "",
+            "exclusiveArea": "약 129평 (426.36㎡)",
+            "supplyArea": "약 162.65평 (537.71㎡)",
             "landArea": "",
             "buildingArea": "",
             "grossFloorArea": "",
@@ -4531,7 +4567,7 @@
           "currentFloor": "지상 9층",
           "totalFloor": "지하 1층~지상 13층",
           "floor": "지상 9층 / 총 지하 1층~지상 13층",
-          "area": "전용 약 159.05평",
+          "area": "전용 약 159.05평 (525.8㎡)",
           "deposit": 15000,
           "rent": 750,
           "managementFee": 182.1,
@@ -4565,8 +4601,8 @@
           "autoSyncPost": false,
           "rentVat": true,
           "buildingSpec": {
-            "exclusiveArea": "",
-            "supplyArea": "",
+            "exclusiveArea": "약 159.05평 (525.8㎡)",
+            "supplyArea": "약 214.35평 (708.62㎡)",
             "landArea": "",
             "buildingArea": "",
             "grossFloorArea": "",
@@ -4629,7 +4665,7 @@
           "currentFloor": "지상 12층",
           "totalFloor": "지하 1층~지상 23층",
           "floor": "지상 12층 / 총 지하 1층~지상 23층",
-          "area": "전용 약 101.69평",
+          "area": "전용 약 101.69평 (336.1721㎡)",
           "deposit": 10000,
           "rent": 650,
           "managementFee": 233,
@@ -4671,8 +4707,8 @@
           "_lastGeocodedAddr": "대구광역시 수성구 만촌동 1041-1 만촌역태왕디아너스",
           "_addressDirty": false,
           "buildingSpec": {
-            "exclusiveArea": "",
-            "supplyArea": "",
+            "exclusiveArea": "약 101.69평 (336.1721㎡)",
+            "supplyArea": "약 232.52평 (768.6618㎡)",
             "landArea": "",
             "buildingArea": "",
             "grossFloorArea": "",
@@ -4852,7 +4888,7 @@
           "currentFloor": "지상 6층",
           "totalFloor": "지하 1층~지상 8층",
           "floor": "지상 6층 / 총 지하 1층~지상 8층",
-          "area": "약 83평",
+          "area": "약 83평 (274.14㎡)",
           "deposit": 3000,
           "rent": 170,
           "managementFee": 20,
@@ -4890,7 +4926,10 @@
             35.82250222273537,
             128.6379557847977
           ],
-          "autoSyncPost": false
+          "autoSyncPost": false,
+          "buildingSpec": {
+            "exclusiveArea": "약 83평 (274.14㎡)"
+          }
         },
         {
           "itemId": "item_1794792863389_jr3x",
@@ -5003,7 +5042,7 @@
           "currentFloor": "지상 3층",
           "totalFloor": "지하 1층~지상4층",
           "floor": "지상 3층 / 총 지하 1층~지상4층",
-          "area": "약 45평",
+          "area": "약 45평 (149.83㎡)",
           "deposit": 3000,
           "rent": 120,
           "managementFee": 0,
@@ -5039,7 +5078,10 @@
             35.86353927968325,
             128.64160627126697
           ],
-          "autoSyncPost": false
+          "autoSyncPost": false,
+          "buildingSpec": {
+            "exclusiveArea": "약 45평 (149.83㎡)"
+          }
         },
         {
           "itemId": "item_1794793485602_j6h2",
@@ -5051,7 +5093,7 @@
           "currentFloor": "지상 4층",
           "totalFloor": "지상 1층~지상 7층",
           "floor": "지상 4층 / 총 지상 1층~지상 7층",
-          "area": "약 61.61평",
+          "area": "약 61.61평 (203.7㎡)",
           "deposit": 2000,
           "rent": 210,
           "managementFee": 20,
@@ -5091,7 +5133,10 @@
             35.82686480444373,
             128.6101278662682
           ],
-          "autoSyncPost": false
+          "autoSyncPost": false,
+          "buildingSpec": {
+            "exclusiveArea": "약 61.61평 (203.7㎡)"
+          }
         },
         {
           "itemId": "item_1794793610517_s1u7",
@@ -5103,7 +5148,7 @@
           "currentFloor": "지상 3층",
           "totalFloor": "지하 1층~지상 5층",
           "floor": "지상 3층 / 총 지하 1층~지상 5층",
-          "area": "약 50.04평",
+          "area": "약 50.04평 (165.43㎡)",
           "deposit": 2000,
           "rent": 150,
           "managementFee": 15,
@@ -5144,7 +5189,10 @@
             35.883739085534,
             128.63152652978897
           ],
-          "autoSyncPost": false
+          "autoSyncPost": false,
+          "buildingSpec": {
+            "exclusiveArea": "약 50.04평 (165.43㎡)"
+          }
         },
         {
           "itemId": "item_1794793782824_l16b",
@@ -5156,7 +5204,7 @@
           "currentFloor": "지상 3층",
           "totalFloor": "지상 1층~지상 5층",
           "floor": "지상 3층 / 총 지상 1층~지상 5층",
-          "area": "약 48.54평",
+          "area": "약 48.54평 (160.48㎡)",
           "deposit": 3000,
           "rent": 140,
           "managementFee": 10,
@@ -5195,7 +5243,10 @@
             35.860630813847486,
             128.59488755464554
           ],
-          "autoSyncPost": false
+          "autoSyncPost": false,
+          "buildingSpec": {
+            "exclusiveArea": "약 48.54평 (160.48㎡)"
+          }
         },
         {
           "itemId": "item_1794795048257_zlbp",
@@ -5207,7 +5258,7 @@
           "currentFloor": "지상 2층",
           "totalFloor": "지상 1층~지상 2층",
           "floor": "지상 2층 / 총 지상 1층~지상 2층",
-          "area": "전용 약 37.51평",
+          "area": "전용 약 37.51평 (124.02㎡)",
           "deposit": 3000,
           "rent": 150,
           "managementFee": 14,
@@ -5239,7 +5290,11 @@
             35.85251784740962,
             128.54943215847018
           ],
-          "autoSyncPost": false
+          "autoSyncPost": false,
+          "buildingSpec": {
+            "exclusiveArea": "약 37.51평 (124.02㎡)",
+            "supplyArea": "약 46.93평 (155.1473㎡)"
+          }
         }
       ]
     },
@@ -5249,7 +5304,7 @@
       "customerPhone": "",
       "title": "수성구 역세권 & 알파시티 무권리 추천 오피스·학원 비교 브리핑",
       "createdAt": "2026. 11. 11",
-      "updatedAt": 1797494650415,
+      "updatedAt": 1797557653291,
       "expiresAt": "",
       "blindAddress": true,
       "showComparisonTable": true,
@@ -5337,6 +5392,9 @@
       "callCount": 0,
       "mapClickCount": 0,
       "favCount": 0,
+      "lastEngagedTs": 0,
+      "lastNotifyTs": 0,
+      "notifyOnView": true,
       "items": [
         {
           "itemId": "item_1790",
@@ -5348,7 +5406,7 @@
           "currentFloor": "지상 3층",
           "totalFloor": "지하 1층~지상 5층",
           "floor": "지상 3층 / 총 지하 1층~지상 5층",
-          "area": "약 130.25평",
+          "area": "약 130.25평 (430.61㎡)",
           "deposit": 10000,
           "rent": 510,
           "managementFee": 90,
@@ -5379,7 +5437,7 @@
           ],
           "maintVat": false,
           "buildingSpec": {
-            "exclusiveArea": "",
+            "exclusiveArea": "약 130.25평 (430.61㎡)",
             "supplyArea": "",
             "landArea": "",
             "buildingArea": "",
@@ -5401,11 +5459,11 @@
           "rentVat": true,
           "districtReport": {
             "enabled": true,
-            "zone": "수성구 노변동 · 신매역 도보 2분 · 지상 3층 · 430.6㎡(130.25평)",
+            "zone": "수성구 노변동 · 신매역 도보 2분 · 지상 3층 · 전용 430.61㎡(130.25평)",
             "axis1": "지하철 접근: 2호선 신매역(출구 기준 약 170m · 도보 약 2분, 초역세권), 2호선 고산역(출구 기준 약 810m · 도보 약 10분). 인접 도로·노선: 달구벌대로·유니버시아드로, 2호선 신매역·고산역·수성알파시티역 인접. 확인된 접근·설비 여건: 주차 편함 · 엘리베이터 유 · 대로변/코너.",
             "axis2": "소재 권역: 대구 수성구 노변동. 노변지구 아파트 주거 단지, 대구스타디움 및 수성알파시티 업무지구가 인접해 있습니다.",
-            "axis3": "보증금 1억원 / 월세 510만원(부가세 별도 · 평당 약 3.9만원) · 권리금 무권리. 규모·층수: 약 430.6㎡(약 130.25평) · 지상 3층 (총 지하 1층~지상 5층). 공용관리비: 월 90만원(월세+관리비 월 600만원). 확인 스펙: 내부화장실 · 인테리어 완비 · 즉시입주 가능 · 무상철거/원상복구 협의.",
-            "axis4": "지상 3층 · 약 430.6㎡(약 130.25평) 중대형 저층 호실 기준: 중대형 학원·관리형 독서실·교육센터, 병의원·클리닉, 필라테스·피트니스, 법인 사무실, 중대형 전문음식점 등 간판 노출과 계단·승강기 접근을 병행하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "axis3": "보증금 1억원 / 월세 510만원(부가세 별도 · 전용 평당 약 3.9만원) · 권리금 무권리. 규모·층수: 전용 430.61㎡(약 130.25평) · 지상 3층 (총 지하 1층~지상 5층). 공용관리비: 월 90만원(월세+관리비 월 600만원). 확인 스펙: 내부화장실 · 인테리어 완비 · 즉시입주 가능 · 무상철거/원상복구 협의.",
+            "axis4": "지상 3층 · 전용 430.61㎡(약 130.25평) 중대형 저층 호실 기준: 중대형 학원·관리형 독서실·교육센터, 병의원·클리닉, 필라테스·피트니스, 법인 사무실, 중대형 전문음식점 등 간판 노출과 계단·승강기 접근을 병행하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
           },
           "realTradeBrief": {
@@ -5448,7 +5506,7 @@
               },
               "floorRestroom": {
                 "enabled": true,
-                "value": ""
+                "value": "1개"
               },
               "disabledRestroom": {
                 "enabled": true,
@@ -5573,7 +5631,7 @@
           "currentFloor": "지상 8층",
           "totalFloor": "지하 1층~지상 8층",
           "floor": "지상 8층 / 총 지하 1층~지상 8층",
-          "area": "전용 약 34.55평 (공급 43.6평)",
+          "area": "전용 약 34.55평(114.24㎡) / 공급 43.6평(144.14㎡)",
           "deposit": 5000,
           "rent": 220,
           "managementFee": 17.5,
@@ -5604,8 +5662,8 @@
           ],
           "maintVat": false,
           "buildingSpec": {
-            "exclusiveArea": "",
-            "supplyArea": "",
+            "exclusiveArea": "약 34.55평 (114.24㎡)",
+            "supplyArea": "약 43.6평 (144.14㎡)",
             "landArea": "",
             "buildingArea": "",
             "grossFloorArea": "",
@@ -5626,11 +5684,11 @@
           "rentVat": true,
           "districtReport": {
             "enabled": true,
-            "zone": "수성구 대흥동 · 수성알파시티역 인근 · 지상 8층 · 전용 114.2㎡(34.55평)",
+            "zone": "수성구 대흥동 · 수성알파시티역 인근 · 지상 8층 · 전용 114.24㎡(34.55평)",
             "axis1": "지하철 접근: 2호선 수성알파시티역(출구 기준 약 580m · 도보 약 7분), 2호선 고산역(출구 기준 약 1,140m · 도보 약 14분). 주요 거점: 수성알파시티 직선 약 60m. 인접 도로·노선: 달구벌대로·유니버시아드로, 2호선 수성알파시티역·고산역 및 수성IC 인접. 확인된 접근·설비 여건: 주차 편함 · 엘리베이터 유.",
             "axis2": "소재 권역: 대구 수성구 대흥동. 수성알파시티(SW·IT 업무지구), 대구스타디움, 대구미술관 및 롯데몰(예정지) 권역이 인접해 있습니다.",
-            "axis3": "보증금 5,000만원 / 월세 220만원(부가세 별도 · 전용 평당 약 6.4만원) · 권리금 무권리. 규모·층수: 전용 약 114.2㎡(약 34.55평) / 공급 약 144.1㎡(약 43.6평) · 지상 8층 (총 지하 1층~지상 8층). 공용관리비: 월 17.5만원(월세+관리비 월 237.5만원). 확인 스펙: 외부화장실 · 냉난방기 있음 · 인테리어 완비 · 룸/칸막이 완비 · 탕비실/싱크대 · 즉시입주 가능.",
-            "axis4": "지상 8층 · 전용 약 114.2㎡(약 34.55평) 고층 호실 기준: 일반 사무실·스타트업·전문직(세무/법무/노무) 오피스, 소규모 학원·교습소, 예약제 뷰티·상담 샵 등 정숙한 고정 방문·업무 용도에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "axis3": "보증금 5,000만원 / 월세 220만원(부가세 별도 · 전용 평당 약 6.4만원) · 권리금 무권리. 규모·층수: 전용 114.24㎡(약 34.55평) · 공급 144.14㎡(약 43.6평) · 전용률 79.3% · 지상 8층 (총 지하 1층~지상 8층). 공용관리비: 월 17.5만원(월세+관리비 월 237.5만원). 확인 스펙: 외부화장실 · 냉난방기 있음 · 인테리어 완비 · 룸/칸막이 완비 · 탕비실/싱크대 · 즉시입주 가능.",
+            "axis4": "지상 8층 · 전용 114.24㎡(약 34.55평) 고층 호실 기준: 일반 사무실·스타트업·전문직(세무/법무/노무) 오피스, 소규모 학원·교습소, 예약제 뷰티·상담 샵 등 정숙한 고정 방문·업무 용도에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
           },
           "realTradeBrief": {
@@ -5761,7 +5819,7 @@
           "currentFloor": "지상 6층",
           "totalFloor": "지하 1층~지상 8층",
           "floor": "지상 6층 / 총 지하 1층~지상 8층",
-          "area": "전용 약 34.34평 (공급 44.8평)",
+          "area": "전용 약 34.34평(113.54㎡) / 공급 44.8평(148.12㎡)",
           "deposit": 5000,
           "rent": 180,
           "managementFee": 17.5,
@@ -5790,8 +5848,8 @@
           ],
           "maintVat": false,
           "buildingSpec": {
-            "exclusiveArea": "",
-            "supplyArea": "",
+            "exclusiveArea": "약 34.34평 (113.54㎡)",
+            "supplyArea": "약 44.8평 (148.12㎡)",
             "landArea": "",
             "buildingArea": "",
             "grossFloorArea": "",
@@ -5812,11 +5870,11 @@
           "rentVat": true,
           "districtReport": {
             "enabled": true,
-            "zone": "수성구 대흥동 · 수성알파시티역 인근 · 지상 6층 · 전용 113.5㎡(34.34평)",
+            "zone": "수성구 대흥동 · 수성알파시티역 인근 · 지상 6층 · 전용 113.54㎡(34.34평)",
             "axis1": "지하철 접근: 2호선 수성알파시티역(출구 기준 약 580m · 도보 약 7분), 2호선 고산역(출구 기준 약 1,150m · 도보 약 14분). 주요 거점: 수성알파시티 직선 약 60m. 인접 도로·노선: 달구벌대로·유니버시아드로, 2호선 수성알파시티역·고산역 및 수성IC 인접. 확인된 접근·설비 여건: 주차 편함 · 엘리베이터 유.",
             "axis2": "소재 권역: 대구 수성구 대흥동. 수성알파시티(SW·IT 업무지구), 대구스타디움, 대구미술관 및 롯데몰(예정지) 권역이 인접해 있습니다.",
-            "axis3": "보증금 5,000만원 / 월세 180만원(부가세 별도 · 전용 평당 약 5.2만원) · 권리금 무권리. 규모·층수: 전용 약 113.5㎡(약 34.34평) / 공급 약 148.1㎡(약 44.8평) · 지상 6층 (총 지하 1층~지상 8층). 공용관리비: 월 17.5만원(월세+관리비 월 197.5만원). 확인 스펙: 외부화장실 · 인테리어 완비 · 높은 층고/노출천장 · 즉시입주 가능.",
-            "axis4": "지상 6층 · 전용 약 113.5㎡(약 34.34평) 중층 호실 기준: 일반 사무실·스타트업·전문직(세무/법무/노무) 오피스, 소규모 학원·교습소, 예약제 뷰티·상담 샵 등 고정 방문·업무 용도에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "axis3": "보증금 5,000만원 / 월세 180만원(부가세 별도 · 전용 평당 약 5.2만원) · 권리금 무권리. 규모·층수: 전용 113.54㎡(약 34.34평) · 공급 148.12㎡(약 44.8평) · 전용률 76.7% · 지상 6층 (총 지하 1층~지상 8층). 공용관리비: 월 17.5만원(월세+관리비 월 197.5만원). 확인 스펙: 외부화장실 · 인테리어 완비 · 높은 층고/노출천장 · 즉시입주 가능.",
+            "axis4": "지상 6층 · 전용 113.54㎡(약 34.34평) 중층 호실 기준: 일반 사무실·스타트업·전문직(세무/법무/노무) 오피스, 소규모 학원·교습소, 예약제 뷰티·상담 샵 등 고정 방문·업무 용도에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
           },
           "realTradeBrief": {
