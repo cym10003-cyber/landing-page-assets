@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797557652859,
+  "updatedAt": 1797557671119,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -5356,11 +5356,17 @@
           "timestamp": 1794466584024
         }
       ],
-      "viewCount": 4,
-      "lastViewedAt": "12. 17. 06:17",
-      "lastViewedTs": 1797455842935,
+      "viewCount": 5,
+      "lastViewedAt": "12. 18. 10:34",
+      "lastViewedTs": 1797557671119,
       "lastViewDevice": "PC",
       "viewHistory": [
+        {
+          "at": "12. 18. 10:34",
+          "ts": 1797557671119,
+          "device": "PC",
+          "staySec": 0
+        },
         {
           "at": "12. 17. 06:17",
           "ts": 1797455842935,
@@ -5393,7 +5399,7 @@
       "mapClickCount": 0,
       "favCount": 0,
       "lastEngagedTs": 0,
-      "lastNotifyTs": 0,
+      "lastNotifyTs": 1797557671119,
       "notifyOnView": true,
       "items": [
         {
