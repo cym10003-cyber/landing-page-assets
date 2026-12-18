@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797563429978,
+  "updatedAt": 1797563431365,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -3393,11 +3393,17 @@
           }
         }
       ],
-      "viewCount": 3,
-      "lastViewedAt": "12. 08. 16:36",
-      "lastViewedTs": 1796715362348,
+      "viewCount": 4,
+      "lastViewedAt": "12. 18. 12:10",
+      "lastViewedTs": 1797563431365,
       "lastViewDevice": "PC",
       "viewHistory": [
+        {
+          "at": "12. 18. 12:10",
+          "ts": 1797563431365,
+          "device": "PC",
+          "staySec": 0
+        },
         {
           "at": "12. 08. 16:36",
           "ts": 1796715362348,
@@ -3416,7 +3422,8 @@
           "device": "PC",
           "staySec": 0
         }
-      ]
+      ],
+      "lastNotifyTs": 1797563431365
     },
     {
       "id": "br_mwois432",
