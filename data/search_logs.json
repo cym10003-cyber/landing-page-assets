@@ -1,5 +1,13 @@
 [
   {
+    "query": "1823",
+    "source": "홈페이지 검색",
+    "device": "mobile",
+    "timestamp": 1797654168149,
+    "date": "2026. 12. 19. 오후 1:22:48",
+    "dateKey": "2026-12-19"
+  },
+  {
     "query": "수성구 사무실",
     "source": "홈페이지 검색",
     "device": "desktop",
