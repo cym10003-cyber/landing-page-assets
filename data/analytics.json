@@ -4532,10 +4532,10 @@
         "네이버 검색||1790057864582": 1
       },
       "inquiries": {
-        "call": 0,
+        "call": 1,
         "kakao": 0,
         "callback": 1,
-        "total": 1
+        "total": 2
       }
     }
   },
@@ -8449,11 +8449,11 @@
   "todayDate": "2026-12-19",
   "todayUniqueVisitors": 8,
   "inquiries": {
-    "call": 4,
+    "call": 5,
     "kakao": 1,
     "sms": 0,
     "callback": 3,
-    "total": 8
+    "total": 9
   },
   "postInquiries": {
     "1793769183620": {
@@ -8485,9 +8485,28 @@
       "title": "대구 수성구 신매동 무권리 상가 임대 신매역 인근 매물번호:1509",
       "propNumber": "1509",
       "lastAt": 1796454739705
+    },
+    "1795508379777": {
+      "call": 1,
+      "kakao": 0,
+      "sms": 0,
+      "callback": 0,
+      "total": 1,
+      "title": "대구사무실임대 수성구 범어동 법원 건너편 인테리어완비 시설완비 전망 좋은 변호사사무실 매물번호:1823",
+      "propNumber": "1823",
+      "lastAt": 1797654233396
     }
   },
   "recentInquiries": [
+    {
+      "channel": "call",
+      "postId": "1795508379777",
+      "propNumber": "1823",
+      "title": "대구사무실임대 수성구 범어동 법원 건너편 인테리어완비 시설완비 전망 좋은 변호사사무실 매물번호:1823",
+      "device": "mobile",
+      "timestamp": 1797654233396,
+      "date": "2026. 12. 19. 오후 1:23:53"
+    },
     {
       "channel": "callback",
       "postId": "general",
