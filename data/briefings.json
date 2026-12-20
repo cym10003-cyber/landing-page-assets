@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797755558723,
+  "updatedAt": 1797755587845,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -2335,7 +2335,7 @@
           "at": "12. 20. 17:32",
           "ts": 1797755558723,
           "device": "카톡(모바일)",
-          "staySec": 0
+          "staySec": 29
         },
         {
           "at": "12. 20. 17:32",
@@ -2392,7 +2392,7 @@
           "staySec": 124
         }
       ],
-      "totalStaySec": 3874,
+      "totalStaySec": 3903,
       "maxStaySec": 3600,
       "pdfCount": 0,
       "callCount": 0,
@@ -2975,7 +2975,7 @@
           ]
         }
       ],
-      "lastEngagedTs": 1797755538061,
+      "lastEngagedTs": 1797755587845,
       "lastNotifyTs": 1797755527642
     },
     {
