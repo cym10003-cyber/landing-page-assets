@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797837796633,
+  "updatedAt": 1797838471899,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "동대구역센텀스퀘어 3층",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797837796860,
+      "updatedAt": 1797838471587,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
@@ -154,7 +154,24 @@
             "역세권"
           ],
           "agentComment": "🔎 e편한세상 동대구역 센텀스퀘어 301동 319호, 320호 총 2개호실입니다. \n🔎 공급면적 약 252.17평 (833.6473㎡), 전용면적 약 113.22평(374.3132㎡)\n🔎 보증금 2억3730만원, 월세 1582만원(부가세별도), 공용관리비 약 302.6만원(부가세포함) \n🔎 월세 전용면적평당 14만원(부가세별도), 보증금 월세x15개월, \n🔎 공용관리비 공급면적의 평당 약 1.2만원(부가세포함, 26년 11월 현재 관리비가 이 정도 나온다고 하며 관리규약에 따르기 때문에 약간 변동이 있을 수 있음) \n🔎 상가 주차장 196대, 고정주차 약 4대 제공, 고객주차 30분 500원(주차권 구매시)\n🔎 주차요금도 선결제 가능함(4시간x40명x25일=400만원)\n🔎 5년 계약, 2년마다 월세 5%인상\n🔎 인테리어 공사기간(핏아웃) 지원",
-          "photos": [],
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@f2ffaf30cc5ac551118abc2b497add2935158b1a/images/post_img_1797838128622_bstd_319_320_______.png",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@5246789a3ddcdb3e86f448ff67894afc08a91e7e/images/post_img_1797838297948_gunm_KakaoTalk_20261126_100928916_02.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@b71e68432567b1976cc0b1b80349806a5ff4774e/images/post_img_1797838301086_tfns_KakaoTalk_20261126_100928916_03.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@067b2a6af5576a36a8149163eacfd1f420d4db65/images/post_img_1797838304088_hkn7_KakaoTalk_20261126_100928916_04.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@58cde0ece052a013b3e77e393902b666ef2e5c95/images/post_img_1797838306226_enjq_KakaoTalk_20261126_100928916_05.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@b212b6a425b9a6a7f5991f95606f606943344bc6/images/post_img_1797838309399_2eq8_KakaoTalk_20261126_100928916_07.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e120c88ea950649ce039f98e527bffebade9943a/images/post_img_1797838312024_nh7v_KakaoTalk_20261126_100928916_08.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@34ad2a0d04eaffe29c8d2d6968bbb421c07e7568/images/post_img_1797838314454_khaz_KakaoTalk_20261126_100928916_09.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@be119a9b361ba148e923d6f9e1481e47002e62f7/images/post_img_1797838317513_6xh4_KakaoTalk_20261126_100928916_10.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@8dbbb9421edf0b3c2589e2f6c28cca688de859c5/images/post_img_1797838320236_0bog_KakaoTalk_20261126_100928916_11.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@598b7388fd8f32174bf549bb58f0f932baa06f17/images/post_img_1797838322292_jjn4_KakaoTalk_20261126_100928916_15.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@007fc75142f91e09e8081327e4a0887177974469/images/post_img_1797838328491_sh31_KakaoTalk_20261126_100928916_16.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@2bee11a1fd60a3715facd182b8cd4ef47e3337e5/images/post_img_1797838331554_ipgt_KakaoTalk_20261126_100928916_17.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@1501c632b8b9e29977e70095496e73f8591143b2/images/post_img_1797838333884_3pys_KakaoTalk_20261126_100928916_19.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@68a59c51d8550f49f0611c99c7052201c2787daf/images/post_img_1797838342407_u3v0_KakaoTalk_20261126_100928916_20.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@8a97e013e9ef8d7f1800a3d6be4fe362ea5ef9fe/images/post_img_1797838345382_xnr6_KakaoTalk_20261126_100928916_21.jpg"
+          ],
           "coordinates": [
             35.876476027014,
             128.627885993862
@@ -306,7 +323,79 @@
             "customRows": []
           },
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 동구 신천동 1542번지"
+          "_lastGeocodedAddr": "대구광역시 동구 신천동 1542번지",
+          "officialDocs": [
+            {
+              "id": "doc_1797838358766_css3",
+              "docType": "건축물대장",
+              "fileName": "신천동 1542 e편한세상 동대구역 센텀스퀘어 301동 319호.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@cf67ffba2743693e4251de332db47feaf0eaf83a/docs/official_pdf_1797838352959_3ddt.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@8d04f14273de2f414201c608c79a950c942ddc7b/images/post_img_1797838354823_rwk4_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@3d8dc67683be70368da40a7d25de1348baffd697/images/post_img_1797838357151_54yv_page_2.png"
+              ],
+              "pageCount": 2,
+              "uploadedAt": 1797838358766
+            },
+            {
+              "id": "doc_1797838363455_71fi",
+              "docType": "건축물대장",
+              "fileName": "신천동 1542 e편한세상 동대구역 센텀스퀘어 301동 320호.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@aea66015aa9023508b4739e3b8392a0506cab3bd/docs/official_pdf_1797838358777_zbgw.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@bac5bdef4bf2db2dfe4cccc4de1437e057006fef/images/post_img_1797838360281_bmsx_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@5b289416e1a91bd2813be066009cfd9050aac289/images/post_img_1797838361880_r5qk_page_2.png"
+              ],
+              "pageCount": 2,
+              "uploadedAt": 1797838363455
+            },
+            {
+              "id": "doc_1797838433600_wlq1",
+              "docType": "토지대장",
+              "fileName": "신천동 1542 e편한세상 동대구역 센텀스퀘어 301동 319호 토지대장.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@b2bdd0fa3702193d537f6e11e1619eb235f4dd85/docs/official_pdf_1797838425643_uvg2.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@5495f0b57903eb69f77cc0f8978a325fe4fdda0d/images/post_img_1797838429007_kbuf_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@776b130867655d61058a4b3f53ca251344ebd175/images/post_img_1797838431069_0dhk_page_2.png"
+              ],
+              "pageCount": 2,
+              "uploadedAt": 1797838433600
+            },
+            {
+              "id": "doc_1797838442424_b6lo",
+              "docType": "도면",
+              "fileName": "319~320호 도면 확대.png",
+              "pdfUrl": "",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@b7d88c24df644aeb8ee90f694f120a8bf8bfd1cf/images/post_img_1797838440804_aly1_319_320_______.png"
+              ],
+              "pageCount": 1,
+              "uploadedAt": 1797838442424
+            },
+            {
+              "id": "doc_1797838444108_3v86",
+              "docType": "도면",
+              "fileName": "지상 3층 도면.png",
+              "pdfUrl": "",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c4ed3fdc78dd6d6aad0795efeaa024af70b3aeaf/images/post_img_1797838442452_cm68____3____.png"
+              ],
+              "pageCount": 1,
+              "uploadedAt": 1797838444108
+            },
+            {
+              "id": "doc_1797838447869_qvw9",
+              "docType": "토지대장",
+              "fileName": "신천동 1542 e편한세상 동대구역 센텀스퀘어 301동 320호 토지대장.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@81527f6a81f53d08151dde37cb438a588c492c0c/docs/official_pdf_1797838433617_vo46.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@9c401ec85461d0f08d1222c507e68dcb6f61ec45/images/post_img_1797838440719_bikk_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@fbd069f4c6e46404b3d95b46d41c11dc3df401f2/images/post_img_1797838446066_0hrz_page_2.png"
+              ],
+              "pageCount": 2,
+              "uploadedAt": 1797838447869
+            }
+          ]
         },
         {
           "itemId": "stealth_1797837518793",
@@ -337,7 +426,24 @@
             "역세권"
           ],
           "agentComment": "🔎 e편한세상 동대구역 센텀스퀘어 301동 321호, 322호 총 2개호실입니다. \n🔎 공급면적 약 204.14평 (674.8654㎡), 전용면적 약 91.66평 (303.0191㎡)\n🔎 보증금 1억9320만원, 월세 1288만원(부가세별도), 공용관리비 약 244.9만원(부가세포함) \n🔎 월세 전용면적평당 14만원(부가세별도), 보증금 월세x15개월, \n🔎 공용관리비 공급면적의 평당 약 1.2만원(부가세포함, 26년 11월 현재 관리비가 이 정도 나온다고 하며 관리규약에 따르기 때문에 약간 변동이 있을 수 있음) \n🔎 상가 주차장 196대, 고정주차 약 4대 제공, 고객주차 30분 500원(주차권 구매시)\n🔎 주차요금도 선결제 가능함(4시간x40명x25일=400만원)\n🔎 5년 계약, 2년마다 월세 5%인상\n🔎 인테리어 공사기간(핏아웃) 지원",
-          "photos": [],
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@d1d98aed1e52ae2ede3c7dc6457e820815bf4c67/images/post_img_1797838269575_zua8_321_322_______.png",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a1df00af66d209151ea6e04005a6563a3c3b14aa/images/post_img_1797838314111_rafn_KakaoTalk_20261126_100928916_23.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@8c77ffc8fc9b3d265d18b8afc7fd3cda3a970cc7/images/post_img_1797838324364_swho_KakaoTalk_20261126_100928916_24.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@381f3f2999e97633323dc6b18221e14cd75fb6ff/images/post_img_1797838326514_2j2t_KakaoTalk_20261126_100928916_25.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@b9b40868cde95552027f48188cce0c8eaf8dee3b/images/post_img_1797838335480_tsev_KakaoTalk_20261126_100928916_26.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@96c3ab92281f98fe832037f7b78dea6c473b0ee2/images/post_img_1797838338665_qj49_KakaoTalk_20261126_100928916_27.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e01613d520d49a32b5d392328c0ced268179324f/images/post_img_1797838348755_p7sl_KakaoTalk_20261126_100928916_29.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@af0f82b7431bf0367f67143e44ac84c3281d10c0/images/post_img_1797838350787_d1xv_KakaoTalk_20261126_101009338.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@8a7a5214c0c0a2f92bc9739a63f4e136c3423816/images/post_img_1797838352906_l5hs_KakaoTalk_20261126_101009338_03.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a45247ac076acb7cec88a9b1667bc583ad24104d/images/post_img_1797838356258_q5ia_KakaoTalk_20261126_101009338_04.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@39bc36137bfb7de6bb28b41dc8bc1f110f5fea70/images/post_img_1797838369392_b3dr_KakaoTalk_20261126_101009338_05.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@4350d2c824cc04eb76bdd0c3c97e0739b62fb930/images/post_img_1797838372220_xri3_KakaoTalk_20261126_101009338_06.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@1540df3cf70704cdd3078bf57b4f88b83d98fec9/images/post_img_1797838374860_zooi_KakaoTalk_20261126_101009338_07.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e14abd15b9c1850fda29a1aa6532b077a1cd1ed2/images/post_img_1797838383851_l2la_KakaoTalk_20261126_101009338_08.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@011e77be198f854354e5fe0c1930fe738f27a4f5/images/post_img_1797838389280_bxrj_KakaoTalk_20261126_101009338_09.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@0fe9dc8081d1943eaa9a8857c9f674d2d08bfbfc/images/post_img_1797838392464_k6a7_KakaoTalk_20261126_101009338_10.jpg"
+          ],
           "coordinates": [
             35.876476027014,
             128.627885993862
@@ -364,10 +470,10 @@
           "isBuilding": false,
           "districtReport": {
             "enabled": true,
-            "zone": "수성구 · 동대구역 도보 1분 · 지상 3층 · 전용 303.0191㎡(91.66평)",
-            "axis1": "지하철 접근: 1호선·KTX·대경선 동대구역(출구 기준 약 20m · 도보 약 1분, 초역세권), 1호선 동구청역(출구 기준 약 650m · 도보 약 8분). 인접 도로·노선: 달구벌대로·동대구로·신천동로 및 도시철도 2·3호선 권역. 확인된 접근·설비 여건: 주차 편함 · 대로변/코너.",
-            "axis2": "소재 권역: 대구 수성구. 수성구 주거·업무·교육·의료 시설이 분포한 구역입니다.",
-            "axis3": "보증금 3,000만원 / 월세 200만원(부가세 별도 · 전용 평당 약 2.2만원) · 권리금 무권리. 규모·층수: 전용 303.0191㎡(약 91.66평) · 지상 3층 (총 지상 5층). 공용관리비: 월 10만원(월세+관리비 월 210만원). 확인 스펙: 즉시입주 가능 · 외부화장실 · 렌트프리 협의.",
+            "zone": "동구 신천동 · 동대구역 도보 3분 · 지상 3층 · 전용 303.0191㎡(91.66평)",
+            "axis1": "지하철 접근: 1호선·KTX·대경선 동대구역(출구 기준 약 220m · 도보 약 3분), 1호선 신천역(출구 기준 약 880m · 도보 약 11분). 인접 도로·노선: 동대구로·국채보상로·신천대로, KTX 동대구역 및 1호선 동대구역·신천역 라인. 확인된 접근·설비 여건: 주차 편함 · 대로변/코너.",
+            "axis2": "소재 권역: 대구 동구 신천동. 동대구역 복합환승센터, 신세계백화점 대구점, 동대구 벤처밸리 업무지구 및 아파트 주거지가 인접해 있습니다.",
+            "axis3": "보증금 1억 9,320만원 / 월세 1,288만원(부가세 별도 · 전용 평당 약 14.1만원) · 권리금 무권리. 규모·층수: 전용 303.0191㎡(약 91.66평) · 지상 3층 (총 지하 1층~지상 4층). 공용관리비: 월 244.9만원(월세+관리비 월 1,532.9만원). 확인 스펙: 즉시입주 가능 · 외부화장실 · 렌트프리 협의.",
             "axis4": "지상 3층 · 전용 303.0191㎡(약 91.66평) 중대형 저층 호실 기준: 학원·교육시설, 병의원·클리닉, 필라테스·피트니스, 법인 사무실, 중대형 전문음식점 등 간판 노출과 계단·승강기 접근을 병행하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
           },
@@ -489,7 +595,79 @@
             "customRows": []
           },
           "_lastGeocodedAddr": "대구광역시 동구 신천동 1542번지",
-          "_addressDirty": false
+          "_addressDirty": false,
+          "officialDocs": [
+            {
+              "id": "doc_1797838379651_zpxg",
+              "docType": "건축물대장",
+              "fileName": "신천동 1542 e편한세상 동대구역 센텀스퀘어 301동 321호.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@0cbbfee283ce3dae0fac1727e10c475592c1786d/docs/official_pdf_1797838369583_w32q.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@0359c386232f979ab61a467e384113831f921d94/images/post_img_1797838371255_q1mj_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e498ee1bb95c0da3d118cd17b7329d8062d9929c/images/post_img_1797838377552_9fcd_page_2.png"
+              ],
+              "pageCount": 2,
+              "uploadedAt": 1797838379651
+            },
+            {
+              "id": "doc_1797838384902_1ktd",
+              "docType": "건축물대장",
+              "fileName": "신천동 1542 e편한세상 동대구역 센텀스퀘어 301동 322호.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@2b6b00612abd1ab913b0fc419b25f6e7ba1c4621/docs/official_pdf_1797838379663_ah6x.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@83191f00bc79373f4346d9186f1d0c001e3ba5d5/images/post_img_1797838381185_wkmq_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@40cd70099dd484e28f8c284827ee8a8392c7f880/images/post_img_1797838382765_yc1a_page_2.png"
+              ],
+              "pageCount": 2,
+              "uploadedAt": 1797838384902
+            },
+            {
+              "id": "doc_1797838417258_ppo3",
+              "docType": "토지대장",
+              "fileName": "신천동 1542 e편한세상 동대구역 센텀스퀘어 301동 321호 토지대장.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@4e681a9e73348b588180a61e4719a5c98691cb9f/docs/official_pdf_1797838409398_1yat.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@757e8cb56eeb9284e959a05f8317cbbce3e9f14b/images/post_img_1797838413163_xgr9_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@0fe150fb769e3227640b74d1dfb38a6294783f40/images/post_img_1797838414960_un1k_page_2.png"
+              ],
+              "pageCount": 2,
+              "uploadedAt": 1797838417258
+            },
+            {
+              "id": "doc_1797838425819_66zg",
+              "docType": "토지대장",
+              "fileName": "신천동 1542 e편한세상 동대구역 센텀스퀘어 301동 322호 토지대장.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@938b304239f6e8fbae07745ec6a1428de1a04184/docs/official_pdf_1797838417293_fsgm.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@518ac5f87d001af1324521d08448a6df202b9711/images/post_img_1797838420536_kyc5_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@49762e68d4daed9f9c42a3e1aae8817fec182870/images/post_img_1797838423430_x9z4_page_2.png"
+              ],
+              "pageCount": 2,
+              "uploadedAt": 1797838425819
+            },
+            {
+              "id": "doc_1797838457046_id2i",
+              "docType": "도면",
+              "fileName": "321~322호 도면 확대.png",
+              "pdfUrl": "",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@2366cb0d674ba4106e75ce84b1378271ccf91c51/images/post_img_1797838455676_uptz_321_322_______.png"
+              ],
+              "pageCount": 1,
+              "uploadedAt": 1797838457047
+            },
+            {
+              "id": "doc_1797838458640_oi6q",
+              "docType": "도면",
+              "fileName": "지상 3층 도면.png",
+              "pdfUrl": "",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ce1e051caa92dd549be82d4abcab2c2487c6c481/images/post_img_1797838457058_fkfd____3____.png"
+              ],
+              "pageCount": 1,
+              "uploadedAt": 1797838458640
+            }
+          ]
         }
       ]
     },
