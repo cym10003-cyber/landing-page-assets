@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797839948391,
+  "updatedAt": 1797840048481,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -110,11 +110,17 @@
       "generalNote": "e편한세상 동대구역센텀스퀘어 3층 매물 안내해드립니다.",
       "attachedMemoIds": [],
       "customerPicks": [],
-      "viewCount": 2,
-      "lastViewedAt": "12. 21. 16:49",
-      "lastViewedTs": 1797839362724,
+      "viewCount": 3,
+      "lastViewedAt": "12. 21. 17:00",
+      "lastViewedTs": 1797840048481,
       "lastViewDevice": "PC",
       "viewHistory": [
+        {
+          "at": "12. 21. 17:00",
+          "ts": 1797840048481,
+          "device": "PC",
+          "staySec": 0
+        },
         {
           "at": "12. 21. 16:49",
           "ts": 1797839362724,
