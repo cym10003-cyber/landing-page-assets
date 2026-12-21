@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797841057417,
+  "updatedAt": 1797841143056,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "동대구역센텀스퀘어 3층 321호, 322호",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797841057263,
+      "updatedAt": 1797841143644,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
@@ -347,7 +347,44 @@
                 "value": ""
               }
             },
-            "customRows": []
+            "customRows": [
+              {
+                "id": "dc_p_office_1797841068907_1",
+                "label": "관리비 포함 항목 · 실비 정산",
+                "value": "",
+                "enabled": true
+              },
+              {
+                "id": "dc_p_office_1797841068907_2",
+                "label": "24시간 출입 · 보안 시스템",
+                "value": "",
+                "enabled": true
+              },
+              {
+                "id": "dc_p_office_1797841068907_3",
+                "label": "승강기 상세 (대수·인승·화물)",
+                "value": "4대",
+                "enabled": true
+              },
+              {
+                "id": "dc_p_office_1797841068907_4",
+                "label": "통신 · 기업 전용선 인입",
+                "value": "",
+                "enabled": true
+              },
+              {
+                "id": "dc_p_office_1797841068907_5",
+                "label": "건물 내 층별 입주 업종(MD)",
+                "value": "",
+                "enabled": true
+              },
+              {
+                "id": "dc_p_office_1797841068907_6",
+                "label": "흡연구역 · 쓰레기 처리장",
+                "value": "",
+                "enabled": true
+              }
+            ]
           },
           "_lastGeocodedAddr": "대구광역시 동구 신천동 1542번지",
           "_addressDirty": false,
