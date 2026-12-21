@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797842275555,
+  "updatedAt": 1797842364762,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "사무실 매물 리스트",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797842275395,
+      "updatedAt": 1797842364595,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
@@ -551,9 +551,10 @@
             "엘리베이터 유",
             "무권리",
             "즉시입주 가능",
-            "대로변/코너"
+            "대로변/코너",
+            "내부화장실"
           ],
-          "agentComment": "• 동대구역 최고위치, 무권리 사무실\n• 주차 74대, 고정주차 1대, 고객주차 1시간 무료제공\n• 철거가 필요할 시 철거해드림",
+          "agentComment": "• 동대구역 바로 앞\n• 주차 74대, 고정주차 1대, 고객주차 1시간 무료제공\n• 철거가 필요할 시 철거해드림",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ffa982c87e9b352b0f7df215a6c5551f8e71a134/images/post_img_1797841966883_sf82_1794922217_12.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@bcc48bbd5e6d2861b18ec686aedd8c64d8b01a81/images/post_img_1797841968762_fg57_1794922217_13.jpg",
@@ -577,7 +578,7 @@
             "zone": "동구 신천동 · 동대구역 도보 3분 · 지상 6층 · 공급 337.28㎡(102.02평)",
             "axis1": "지하철 접근: 1호선·KTX·대경선 동대구역(출구 기준 약 250m · 도보 약 3분), 1호선 동구청역(출구 기준 약 920m · 도보 약 12분). 인접 도로·노선: 동대구로·국채보상로·신천대로, KTX 동대구역 및 1호선 동대구역·신천역 라인. 건물 설비·입지: 주차 74대 · 승강기 2대 · 대로변/코너 입지.",
             "axis2": "소재 권역: 대구 동구 신천동. 동대구역 복합환승센터, 신세계백화점 대구점, 동대구 벤처밸리 업무지구 및 아파트 주거지가 인접해 있습니다.",
-            "axis3": "보증금 5,000만원 / 월세 450만원(부가세 별도 · 공급 평당 약 4.4만원) · 권리금 무권리. 규모·층수: 공급 337.28㎡(약 102.02평) · 지상 6층 (총 지하 3층~지상 12층). 건축물 현황: 사용승인 1992.03.20 · 방향 남향(건물 1층 주출입구 기준). 공용관리비: 월 140만원(월세+관리비 월 590만원). 확인 스펙: 즉시입주 가능.",
+            "axis3": "보증금 5,000만원 / 월세 450만원(부가세 별도 · 공급 평당 약 4.4만원) · 권리금 무권리. 규모·층수: 공급 337.28㎡(약 102.02평) · 지상 6층 (총 지하 3층~지상 12층). 건축물 현황: 사용승인 1992.03.20 · 방향 남향(건물 1층 주출입구 기준). 공용관리비: 월 140만원(월세+관리비 월 590만원). 확인 스펙: 즉시입주 가능 · 내부화장실.",
             "axis4": "지상 6층 · 공급 337.28㎡(약 102.02평) 대형 중층 호실 기준: 대형 학원·관리형 독서실·교육센터, 중대형 병의원·클리닉, 법인 본사·지사, 금융·보험·컨설팅 오피스 등 승강기 접근성과 층별 독립성을 활용하는 목적방문·업무 시설에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
           },
@@ -700,6 +701,202 @@
           },
           "_addressDirty": false,
           "_lastGeocodedAddr": "대구광역시 동구 신천동 330-6번지"
+        },
+        {
+          "itemId": "item_1797842364545_ir36",
+          "postId": "1794447675151",
+          "propNo": "1515",
+          "tradeType": "rent",
+          "isBuilding": false,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "약 122.95평 (406.47㎡)",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "1996.12.27",
+            "parkingInfo": "44대",
+            "elevatorInfo": "1대",
+            "officialLandPrice": "",
+            "direction": "서향(건물 1층 주출입구 기준)",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "title": "무권리 동구 신천동 병의원 사무실 인테리어완비 주차 편리 동대구역 초역세권",
+          "address": "대구광역시 동구 신천동",
+          "currentFloor": "지상 4층",
+          "totalFloor": "지하 1층~지상 8층",
+          "floor": "지상 4층 / 총 지하 1층~지상 8층",
+          "area": "공급 약 122.95평 (406.47㎡)",
+          "deposit": 10000,
+          "rent": 550,
+          "rentVat": true,
+          "managementFee": 172,
+          "maintVat": false,
+          "premium": 0,
+          "premiumText": "무권리",
+          "salePrice": 0,
+          "badges": [
+            "주차 편함",
+            "엘리베이터 유",
+            "내부화장실",
+            "무권리",
+            "인테리어 완비",
+            "즉시입주 가능",
+            "대로변/코너",
+            "역세권"
+          ],
+          "agentComment": "• 동대구역 초역세권, 시설완비, 인테리어 완비된 무권리 사무실\n• 무료주차 1대 제공, 유료주차 12만원 추가가능, 고객주차 1시간 무료, 주차관리인 있어 주차편리\n• 추천업종 : 사무실 등",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794447532144_uul8_KakaoTalk_20260305_133620414_10.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794447534000_z5ne_KakaoTalk_20260305_133620414_11.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794447535586_pr19_KakaoTalk_20260305_133620414_12.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794447537327_nfd0_KakaoTalk_20260305_133620414_13.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794447539016_jrdd_KakaoTalk_20260305_133620414_15.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794447540714_zyd9_KakaoTalk_20260305_133620414_16.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794447542398_97oz_KakaoTalk_20260305_133620414_18.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794447545258_sr4x_KakaoTalk_20260305_133620414_19.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794447548088_jeys_KakaoTalk_20260305_133620414_22.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794447550802_du5g_KakaoTalk_20260305_133620414_23.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794447553270_lcnv_KakaoTalk_20260305_133631876_02.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794447554506_dtsy_KakaoTalk_20260305_133631876_07.jpg"
+          ],
+          "officialDocs": [],
+          "coordinates": [
+            35.8764152406524,
+            128.62925738096237
+          ],
+          "districtReport": {
+            "enabled": true,
+            "zone": "동구 신천동 · 동대구역 도보 3분 · 지상 4층 · 공급 406.47㎡(122.95평)",
+            "axis1": "지하철 접근: 1호선·KTX·대경선 동대구역(출구 기준 약 230m · 도보 약 3분), 1호선 동구청역(출구 기준 약 880m · 도보 약 11분). 인접 도로·노선: 동대구로·국채보상로·신천대로, KTX 동대구역 및 1호선 동대구역·신천역 라인. 건물 설비·입지: 주차 44대 · 승강기 1대 · 대로변/코너 입지.",
+            "axis2": "소재 권역: 대구 동구 신천동. 동대구역 복합환승센터, 신세계백화점 대구점, 동대구 벤처밸리 업무지구 및 아파트 주거지가 인접해 있습니다.",
+            "axis3": "보증금 1억원 / 월세 550만원(부가세 별도 · 공급 평당 약 4.5만원) · 권리금 무권리. 규모·층수: 공급 406.47㎡(약 122.95평) · 지상 4층 (총 지하 1층~지상 8층). 건축물 현황: 사용승인 1996.12.27 · 방향 서향(건물 1층 주출입구 기준). 공용관리비: 월 172만원(월세+관리비 월 722만원). 확인 스펙: 내부화장실 · 인테리어 완비 · 즉시입주 가능.",
+            "axis4": "지상 4층 · 공급 406.47㎡(약 122.95평) 대형 중층 호실 기준: 중대형 병의원·전문 클리닉·검진센터, 대형 학원·관리형 독서실·교육센터, 법인 본사·지사, 금융·보험·컨설팅 오피스 등 승강기 접근성과 층별 독립성을 활용하는 목적방문·업무 시설에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          },
+          "detailConditions": {
+            "enabled": false,
+            "expanded": false,
+            "userUnchecked": false,
+            "fields": {
+              "buildingOverview": {
+                "enabled": true,
+                "value": ""
+              },
+              "areaDetail": {
+                "enabled": true,
+                "value": ""
+              },
+              "floorRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "disabledRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "completionDate": {
+                "enabled": true,
+                "value": ""
+              },
+              "prevBusiness": {
+                "enabled": true,
+                "value": ""
+              },
+              "interiorState": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingSelfCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingMechCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingStaff": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingHours": {
+                "enabled": true,
+                "value": ""
+              },
+              "tenantFreeParking": {
+                "enabled": true,
+                "value": ""
+              },
+              "visitorParkingPolicy": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageAllowed": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageLocation": {
+                "enabled": true,
+                "value": ""
+              },
+              "ceilingHeight": {
+                "enabled": true,
+                "value": ""
+              },
+              "powerCapacity": {
+                "enabled": true,
+                "value": ""
+              },
+              "hvacSystem": {
+                "enabled": true,
+                "value": ""
+              },
+              "waterGasInfra": {
+                "enabled": true,
+                "value": ""
+              },
+              "moveInRentFree": {
+                "enabled": true,
+                "value": ""
+              },
+              "restorationScope": {
+                "enabled": true,
+                "value": ""
+              }
+            },
+            "customRows": []
+          }
         }
       ]
     },
