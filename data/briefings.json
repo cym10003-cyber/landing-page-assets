@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797838600615,
+  "updatedAt": 1797838736118,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -119,16 +119,16 @@
           "at": "12. 21. 16:36",
           "ts": 1797838573804,
           "device": "PC",
-          "staySec": 0
+          "staySec": 162
         }
       ],
-      "totalStaySec": 0,
-      "maxStaySec": 0,
+      "totalStaySec": 162,
+      "maxStaySec": 162,
       "pdfCount": 2,
       "callCount": 0,
       "mapClickCount": 0,
       "favCount": 0,
-      "lastEngagedTs": 1797838600615,
+      "lastEngagedTs": 1797838736118,
       "lastNotifyTs": 1797838573804,
       "notifyOnView": true,
       "items": [
