@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797821073877,
+  "updatedAt": 1797821096181,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -113,11 +113,18 @@
         "memo_special_terms_rent"
       ],
       "customerPicks": [],
-      "viewCount": 0,
-      "lastViewedAt": "",
-      "lastViewedTs": 0,
-      "lastViewDevice": "",
-      "viewHistory": [],
+      "viewCount": 1,
+      "lastViewedAt": "12. 21. 11:44",
+      "lastViewedTs": 1797821096181,
+      "lastViewDevice": "카톡(모바일)",
+      "viewHistory": [
+        {
+          "at": "12. 21. 11:44",
+          "ts": 1797821096181,
+          "device": "카톡(모바일)",
+          "staySec": 0
+        }
+      ],
       "totalStaySec": 0,
       "maxStaySec": 0,
       "pdfCount": 0,
@@ -125,7 +132,7 @@
       "mapClickCount": 0,
       "favCount": 0,
       "lastEngagedTs": 0,
-      "lastNotifyTs": 0,
+      "lastNotifyTs": 1797821096181,
       "notifyOnView": true,
       "items": [
         {
