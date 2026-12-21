@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797821019071,
+  "updatedAt": 1797821058488,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "사무실 매물",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797821019638,
+      "updatedAt": 1797821058920,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
@@ -350,7 +350,7 @@
             "evacuationNote": ""
           },
           "floorRows": [],
-          "title": "수성구 수성동1가 무권리 신천동로 인테리어 완비 고정주차 3대 상가임대",
+          "title": "수성동1가 정훈빌딩",
           "address": "대구광역시 수성구 수성동1가",
           "currentFloor": "지상 2층",
           "totalFloor": "지하 1층~지상 4층",
@@ -373,7 +373,7 @@
             "즉시입주 가능",
             "대로변/코너"
           ],
-          "agentComment": "• 수성동 대구 전지역 이동이 편리한 무권리 사무실\n• 주차완비, 고정주차 3대, 엘베, 외부화장실 2개\n• 기본인테리어 완비",
+          "agentComment": "• 수성동 대구 전지역 이동이 편리한 무권리 사무실\n• 주차완비, 고정주차 2-3대, 엘베, 외부화장실 2개\n• 기본인테리어 완비",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@bf0e7853f42e0017b3d32dbf284e1c33a30af7b0/images/post_img_1795994377386_nz95_KakaoTalk_20261130_081247548.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@7f6786dd3340fcc10a92b79ba75228b9c361e4ec/images/post_img_1795994378967_cefm_KakaoTalk_20261130_081247548_01.jpg",
