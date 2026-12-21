@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797837782222,
+  "updatedAt": 1797837796633,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "동대구역센텀스퀘어 3층",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797837782484,
+      "updatedAt": 1797837796860,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
@@ -319,10 +319,10 @@
           "totalFloor": "지하 1층~지상 4층",
           "floor": "지상 3층 / 총 지하 1층~지상 4층",
           "area": "전용 약 91.66평 (303.0191㎡)",
-          "deposit": 3000,
-          "rent": 200,
+          "deposit": 19320,
+          "rent": 1288,
           "rentVat": true,
-          "managementFee": 10,
+          "managementFee": 244.9,
           "maintVat": false,
           "premium": 0,
           "premiumText": "무권리",
