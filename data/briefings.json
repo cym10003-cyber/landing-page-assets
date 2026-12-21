@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797821550154,
+  "updatedAt": 1797821624262,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "사무실 매물",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797821074438,
+      "updatedAt": 1797821623101,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
@@ -370,7 +370,7 @@
           },
           "floorRows": [],
           "title": "수성동1가 정훈빌딩",
-          "address": "대구광역시 수성구 수성동1가",
+          "address": "대구광역시 수성구 수성동1가 649-43번지",
           "currentFloor": "지상 2층",
           "totalFloor": "지하 1층~지상 4층",
           "floor": "지상 2층 / 총 지하 1층~지상 4층",
@@ -404,8 +404,8 @@
           ],
           "officialDocs": [],
           "coordinates": [
-            35.848952401292024,
-            128.60832542181015
+            35.849179227766,
+            128.608421873585
           ],
           "districtReport": {
             "enabled": true,
@@ -532,7 +532,9 @@
               }
             },
             "customRows": []
-          }
+          },
+          "_addressDirty": false,
+          "_lastGeocodedAddr": "대구광역시 수성구 수성동1가 649-43번지"
         }
       ]
     },
