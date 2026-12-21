@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797842364762,
+  "updatedAt": 1797842451953,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "사무실 매물 리스트",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797842364595,
+      "updatedAt": 1797842452608,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
@@ -727,8 +727,8 @@
             "evacuationNote": ""
           },
           "floorRows": [],
-          "title": "무권리 동구 신천동 병의원 사무실 인테리어완비 주차 편리 동대구역 초역세권",
-          "address": "대구광역시 동구 신천동",
+          "title": "신천동 MD빌딩",
+          "address": "대구광역시 동구 신천동 383-4번지",
           "currentFloor": "지상 4층",
           "totalFloor": "지하 1층~지상 8층",
           "floor": "지상 4층 / 총 지하 1층~지상 8층",
@@ -751,7 +751,7 @@
             "대로변/코너",
             "역세권"
           ],
-          "agentComment": "• 동대구역 초역세권, 시설완비, 인테리어 완비된 무권리 사무실\n• 무료주차 1대 제공, 유료주차 12만원 추가가능, 고객주차 1시간 무료, 주차관리인 있어 주차편리\n• 추천업종 : 사무실 등",
+          "agentComment": "• 동대구역 초역세권, 시설완비, 인테리어 완비된 무권리 사무실\n• 주차 44대, 무료주차 1대 제공, 유료주차 12만원 추가가능, 고객주차 1시간 무료, 주차관리인 있어 주차편리",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794447532144_uul8_KakaoTalk_20260305_133620414_10.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794447534000_z5ne_KakaoTalk_20260305_133620414_11.jpg",
@@ -768,8 +768,8 @@
           ],
           "officialDocs": [],
           "coordinates": [
-            35.8764152406524,
-            128.62925738096237
+            35.876389400045,
+            128.629226008723
           ],
           "districtReport": {
             "enabled": true,
@@ -896,7 +896,9 @@
               }
             },
             "customRows": []
-          }
+          },
+          "_addressDirty": false,
+          "_lastGeocodedAddr": "대구광역시 동구 신천동 383-4번지"
         }
       ]
     },
