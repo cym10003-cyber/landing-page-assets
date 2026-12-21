@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797841415344,
+  "updatedAt": 1797842241646,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -90,9 +90,9 @@
       "id": "br_mxwxr5u6",
       "customerName": "메트라이프",
       "customerPhone": "",
-      "title": "동대구역센텀스퀘어 3층 321호, 322호",
+      "title": "사무실 매물 리스트",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797841181813,
+      "updatedAt": 1797842242166,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
@@ -107,7 +107,7 @@
       "showCommercialBrief": false,
       "showFireSafetyBrief": false,
       "showDetailConditions": true,
-      "generalNote": "e편한세상 동대구역센텀스퀘어 3층 매물 안내해드립니다.",
+      "generalNote": "e편한세상 동대구역센텀스퀘어 3층 매물 및 다른 매물 안내해드립니다.",
       "attachedMemoIds": [],
       "customerPicks": [],
       "viewCount": 4,
@@ -506,6 +506,198 @@
               "uploadedAt": 1797839477860
             }
           ]
+        },
+        {
+          "itemId": "item_1797842242113_jpc4",
+          "postId": "1797842016792",
+          "propNo": "1797",
+          "tradeType": "rent",
+          "isBuilding": false,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "약 102.02평 (337.28㎡)",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "1992.03.20",
+            "parkingInfo": "74대",
+            "elevatorInfo": "2대",
+            "officialLandPrice": "",
+            "direction": "남향(건물 1층 주출입구 기준)",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "title": "신천동 동대구역 바로 앞 더에스빌딩 무권리 상가임대",
+          "address": "대구광역시 동구 신천동",
+          "currentFloor": "지상 6층",
+          "totalFloor": "지하 3층~지상 12층",
+          "floor": "지상 6층 / 총 지하 3층~지상 12층",
+          "area": "공급 약 102.02평 (337.28㎡)",
+          "deposit": 5000,
+          "rent": 450,
+          "rentVat": true,
+          "managementFee": 140,
+          "maintVat": false,
+          "premium": 0,
+          "premiumText": "무권리",
+          "salePrice": 0,
+          "badges": [
+            "주차 편함",
+            "엘리베이터 유",
+            "무권리",
+            "즉시입주 가능",
+            "대로변/코너"
+          ],
+          "agentComment": "• 동대구역 최고위치, 무권리 사무실\n• 주차 74대, 고정주차 1대, 고객주차 1시간 무료제공\n• 철거가 필요할 시 철거해드림",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ffa982c87e9b352b0f7df215a6c5551f8e71a134/images/post_img_1797841966883_sf82_1794922217_12.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@bcc48bbd5e6d2861b18ec686aedd8c64d8b01a81/images/post_img_1797841968762_fg57_1794922217_13.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@4961d239a49cb5bb369ff1d7e780f38437cded2c/images/post_img_1797841970645_e44x_1794922217_14.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@3d6c12cf76da02ec3a03cbf5744cf5d3e5cd9b6e/images/post_img_1797841973186_93j2_1794922218.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ec33a13f321a0691f0ac4cc71c4eea9fe173d37b/images/post_img_1797841974574_piz1_1794922218_1.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@5b45ef28df6ebda4e0c1419b65eb8b87fcd793a5/images/post_img_1797841976298_b2ya_1794922218_2.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@82672d71eeb86d2bfb3218544b417b844f623439/images/post_img_1797841977749_zows_1794922218_3.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@102388ee34a4a0c2ef4e92f5dd3057a9a0e242db/images/post_img_1797841979373_mgqh_1794922218_4.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@bd2c39ec5e97f953056c8b44887684ae4467bd99/images/post_img_1797841980900_mqb8_1794922218_5.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@8a30197ce4b20152ea538594d8c4e711522c91df/images/post_img_1797841982217_e1ay_1794922218_6.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@0c3661062fae363222f43e9e394ff4f1153731a2/images/post_img_1797841983939_tjmy_1794922218_7.jpg"
+          ],
+          "officialDocs": [],
+          "coordinates": [
+            35.876195324675194,
+            128.62862169742587
+          ],
+          "districtReport": {
+            "enabled": true,
+            "zone": "동구 신천동 · 동대구역 도보 3분 · 지상 6층 · 공급 337.28㎡(102.02평)",
+            "axis1": "지하철 접근: 1호선·KTX·대경선 동대구역(출구 기준 약 250m · 도보 약 3분), 1호선 동구청역(출구 기준 약 920m · 도보 약 12분). 인접 도로·노선: 동대구로·국채보상로·신천대로, KTX 동대구역 및 1호선 동대구역·신천역 라인. 건물 설비·입지: 주차 74대 · 승강기 2대 · 대로변/코너 입지.",
+            "axis2": "소재 권역: 대구 동구 신천동. 동대구역 복합환승센터, 신세계백화점 대구점, 동대구 벤처밸리 업무지구 및 아파트 주거지가 인접해 있습니다.",
+            "axis3": "보증금 5,000만원 / 월세 450만원(부가세 별도 · 공급 평당 약 4.4만원) · 권리금 무권리. 규모·층수: 공급 337.28㎡(약 102.02평) · 지상 6층 (총 지하 3층~지상 12층). 건축물 현황: 사용승인 1992.03.20 · 방향 남향(건물 1층 주출입구 기준). 공용관리비: 월 140만원(월세+관리비 월 590만원). 확인 스펙: 즉시입주 가능.",
+            "axis4": "지상 6층 · 공급 337.28㎡(약 102.02평) 대형 중층 호실 기준: 대형 학원·관리형 독서실·교육센터, 중대형 병의원·클리닉, 법인 본사·지사, 금융·보험·컨설팅 오피스 등 승강기 접근성과 층별 독립성을 활용하는 목적방문·업무 시설에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          },
+          "detailConditions": {
+            "enabled": false,
+            "expanded": false,
+            "userUnchecked": false,
+            "fields": {
+              "buildingOverview": {
+                "enabled": true,
+                "value": ""
+              },
+              "areaDetail": {
+                "enabled": true,
+                "value": ""
+              },
+              "floorRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "disabledRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "completionDate": {
+                "enabled": true,
+                "value": ""
+              },
+              "prevBusiness": {
+                "enabled": true,
+                "value": ""
+              },
+              "interiorState": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingSelfCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingMechCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingStaff": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingHours": {
+                "enabled": true,
+                "value": ""
+              },
+              "tenantFreeParking": {
+                "enabled": true,
+                "value": ""
+              },
+              "visitorParkingPolicy": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageAllowed": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageLocation": {
+                "enabled": true,
+                "value": ""
+              },
+              "ceilingHeight": {
+                "enabled": true,
+                "value": ""
+              },
+              "powerCapacity": {
+                "enabled": true,
+                "value": ""
+              },
+              "hvacSystem": {
+                "enabled": true,
+                "value": ""
+              },
+              "waterGasInfra": {
+                "enabled": true,
+                "value": ""
+              },
+              "moveInRentFree": {
+                "enabled": true,
+                "value": ""
+              },
+              "restorationScope": {
+                "enabled": true,
+                "value": ""
+              }
+            },
+            "customRows": []
+          }
         }
       ]
     },
