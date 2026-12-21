@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797837472938,
+  "updatedAt": 1797837489179,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "동대구역센텀스퀘어 3층",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797837472464,
+      "updatedAt": 1797837489239,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
@@ -128,7 +128,7 @@
         {
           "itemId": "stealth_1797837162166",
           "postId": "",
-          "propNo": "비공개-1",
+          "propNo": "",
           "tradeType": "rent",
           "title": "e편한세상 동대구역 센텀스퀘어 3층(319호, 302호)",
           "address": "대구광역시 동구 신천동 1542번지",
@@ -181,11 +181,11 @@
           "isBuilding": false,
           "districtReport": {
             "enabled": true,
-            "zone": "동구 신천동 · 동대구역 도보 3분 · 지상 3층 · 전용 약 30평",
+            "zone": "동구 신천동 · 동대구역 도보 3분 · 지상 3층 · 전용 374.3132㎡(113.22평)",
             "axis1": "지하철 접근: 1호선·KTX·대경선 동대구역(출구 기준 약 220m · 도보 약 3분), 1호선 신천역(출구 기준 약 880m · 도보 약 11분). 인접 도로·노선: 동대구로·국채보상로·신천대로, KTX 동대구역 및 1호선 동대구역·신천역 라인. 확인된 접근·설비 여건: 주차 편함 · 대로변/코너.",
             "axis2": "소재 권역: 대구 동구 신천동. 동대구역 복합환승센터, 신세계백화점 대구점, 동대구 벤처밸리 업무지구 및 아파트 주거지가 인접해 있습니다.",
-            "axis3": "보증금 3,000만원 / 월세 200만원(부가세 별도 · 전용 평당 약 6.7만원) · 권리금 무권리. 규모·층수: 전용 약 30평 · 지상 3층 (총 지하 1층~지상 4층). 공용관리비: 월 10만원(월세+관리비 월 210만원). 확인 스펙: 즉시입주 가능 · 외부화장실 · 렌트프리 협의.",
-            "axis4": "지상 3층 · 전용 약 30평 저층 호실 기준: 의원·미용실·에스테틱, 일반 사무실, 예약제 전문매장 등 2~3층 간판 가시성과 목적 방문을 활용하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "axis3": "보증금 2억 3,730만원 / 월세 1,582만원(부가세 별도 · 전용 평당 약 14만원) · 권리금 무권리. 규모·층수: 전용 374.3132㎡(약 113.22평) · 지상 3층 (총 지하 1층~지상 4층). 공용관리비: 월 302.6만원(월세+관리비 월 1,884.6만원). 확인 스펙: 즉시입주 가능 · 외부화장실 · 렌트프리 협의.",
+            "axis4": "지상 3층 · 전용 374.3132㎡(약 113.22평) 중대형 저층 호실 기준: 학원·교육시설, 병의원·클리닉, 필라테스·피트니스, 법인 사무실, 중대형 전문음식점 등 간판 노출과 계단·승강기 접근을 병행하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
           },
           "realTradeBrief": {
@@ -307,6 +307,187 @@
           },
           "_addressDirty": false,
           "_lastGeocodedAddr": "대구광역시 동구 신천동 1542번지"
+        },
+        {
+          "itemId": "stealth_1797837482722",
+          "postId": "",
+          "propNo": "비공개-2",
+          "tradeType": "rent",
+          "title": "수성구 추천 비공개 현장 매물",
+          "address": "대구광역시 수성구",
+          "currentFloor": "지상 1층",
+          "totalFloor": "지상 5층",
+          "floor": "지상 1층 / 총 지상 5층",
+          "area": "전용 약 30평",
+          "deposit": 3000,
+          "rent": 200,
+          "rentVat": true,
+          "managementFee": 10,
+          "maintVat": false,
+          "premium": 0,
+          "premiumText": "무권리",
+          "salePrice": 0,
+          "badges": [
+            "주차 편함",
+            "내부화장실",
+            "냉난방기 있음",
+            "무권리",
+            "즉시입주 가능"
+          ],
+          "agentComment": "홈페이지 미공개로 확보한 현장 매물입니다. 임대료와 렌트프리 조건은 임대인과 협의해 드리겠습니다.",
+          "photos": [],
+          "coordinates": [
+            35.8789,
+            128.6285
+          ],
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "",
+            "parkingInfo": "",
+            "elevatorInfo": "",
+            "officialLandPrice": "",
+            "direction": "",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "isBuilding": false,
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 · 지상 1층 · 전용 약 30평",
+            "axis1": "인접 도로·노선: 달구벌대로·동대구로·신천동로 및 도시철도 2·3호선 권역. 확인된 접근·설비 여건: 주차 편함.",
+            "axis2": "소재 권역: 대구 수성구. 수성구 주거·업무·교육·의료 시설이 분포한 구역입니다.",
+            "axis3": "보증금 3,000만원 / 월세 200만원(부가세 별도 · 전용 평당 약 6.7만원) · 권리금 무권리. 규모·층수: 전용 약 30평 · 지상 1층 (총 지상 5층). 공용관리비: 월 10만원(월세+관리비 월 210만원). 확인 스펙: 내부화장실 · 냉난방기 있음 · 즉시입주 가능.",
+            "axis4": "지상 1층 · 전용 약 30평 1층 매장 기준: 카페·음식점·테이크아웃, 소매판매점, 뷰티·생활서비스 매장 등 도로변 직접 유입이 중요한 1층 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          },
+          "detailConditions": {
+            "enabled": false,
+            "expanded": false,
+            "userUnchecked": false,
+            "fields": {
+              "buildingOverview": {
+                "enabled": true,
+                "value": ""
+              },
+              "areaDetail": {
+                "enabled": true,
+                "value": ""
+              },
+              "floorRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "disabledRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "completionDate": {
+                "enabled": true,
+                "value": ""
+              },
+              "prevBusiness": {
+                "enabled": true,
+                "value": ""
+              },
+              "interiorState": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingSelfCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingMechCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingStaff": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingHours": {
+                "enabled": true,
+                "value": ""
+              },
+              "tenantFreeParking": {
+                "enabled": true,
+                "value": ""
+              },
+              "visitorParkingPolicy": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageAllowed": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageLocation": {
+                "enabled": true,
+                "value": ""
+              },
+              "ceilingHeight": {
+                "enabled": true,
+                "value": ""
+              },
+              "powerCapacity": {
+                "enabled": true,
+                "value": ""
+              },
+              "hvacSystem": {
+                "enabled": true,
+                "value": ""
+              },
+              "waterGasInfra": {
+                "enabled": true,
+                "value": ""
+              },
+              "moveInRentFree": {
+                "enabled": true,
+                "value": ""
+              },
+              "restorationScope": {
+                "enabled": true,
+                "value": ""
+              }
+            },
+            "customRows": []
+          },
+          "_lastGeocodedAddr": "대구광역시 수성구",
+          "_addressDirty": false
         }
       ]
     },
