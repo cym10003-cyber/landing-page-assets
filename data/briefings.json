@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797841378861,
+  "updatedAt": 1797841415344,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -4310,7 +4310,7 @@
           "at": "12. 21. 17:22",
           "ts": 1797841378861,
           "device": "PC",
-          "staySec": 0
+          "staySec": 36
         },
         {
           "at": "12. 18. 12:10",
@@ -4337,7 +4337,10 @@
           "staySec": 0
         }
       ],
-      "lastNotifyTs": 1797841378861
+      "lastNotifyTs": 1797841378861,
+      "totalStaySec": 36,
+      "maxStaySec": 36,
+      "lastEngagedTs": 1797841415344
     },
     {
       "id": "br_mwois432",
