@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797843645830,
+  "updatedAt": 1797843669106,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -90,9 +90,9 @@
       "id": "br_mxwxr5u6",
       "customerName": "메트라이프",
       "customerPhone": "",
-      "title": "사무실 매물 리스트",
+      "title": "메트라이프 사무실 매물 리스트",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797843646366,
+      "updatedAt": 1797843669313,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
