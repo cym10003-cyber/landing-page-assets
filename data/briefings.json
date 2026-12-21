@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797769241281,
+  "updatedAt": 1797820868270,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -86,6 +86,243 @@
     }
   ],
   "briefings": [
+    {
+      "id": "br_mxwo1oa9",
+      "customerName": "디자인사무실",
+      "customerPhone": "",
+      "title": "사무실 매물",
+      "createdAt": "2026. 12. 21",
+      "updatedAt": 1797820868801,
+      "expiresAt": "",
+      "blindAddress": false,
+      "showComparisonTable": false,
+      "showMonthlyCost": false,
+      "includeVat": true,
+      "includeMaintVat": false,
+      "showYield": false,
+      "showMap": true,
+      "showDistrictReport": false,
+      "showSimulator": false,
+      "showRealTradeBrief": false,
+      "showCommercialBrief": false,
+      "showFireSafetyBrief": false,
+      "showDetailConditions": true,
+      "generalNote": "검토해보시길 바랍니다^^",
+      "attachedMemoIds": [
+        "memo_doc_rent",
+        "memo_special_terms_rent"
+      ],
+      "customerPicks": [],
+      "viewCount": 0,
+      "lastViewedAt": "",
+      "lastViewedTs": 0,
+      "lastViewDevice": "",
+      "viewHistory": [],
+      "totalStaySec": 0,
+      "maxStaySec": 0,
+      "pdfCount": 0,
+      "callCount": 0,
+      "mapClickCount": 0,
+      "favCount": 0,
+      "lastEngagedTs": 0,
+      "lastNotifyTs": 0,
+      "notifyOnView": true,
+      "items": [
+        {
+          "itemId": "item_1797820868771_5lwz",
+          "postId": "1796360056647",
+          "propNo": "1847",
+          "tradeType": "rent",
+          "isBuilding": false,
+          "buildingSpec": {
+            "exclusiveArea": "약 30.85평 (102㎡)",
+            "supplyArea": "약 37.26평 (123.1814㎡)",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "2018.03.21",
+            "parkingInfo": "61대",
+            "elevatorInfo": "2대",
+            "officialLandPrice": "",
+            "direction": "남향(건물 1층 주출입구 기준, 동쪽으로 들어가서 남쪽방면에 출입구가 있음)",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "title": "황금역 두산동 시설완비 인테리어완비 주차편리한 상가임대",
+          "address": "대구광역시 수성구 두산동",
+          "currentFloor": "지상 6층",
+          "totalFloor": "지하 1층~지상 7층",
+          "floor": "지상 6층 / 총 지하 1층~지상 7층",
+          "area": "전용 약 30.85평 (102㎡)",
+          "deposit": 2000,
+          "rent": 120,
+          "rentVat": true,
+          "managementFee": 30,
+          "maintVat": false,
+          "premium": 2,
+          "premiumText": "",
+          "salePrice": 0,
+          "badges": [
+            "주차 편함",
+            "엘리베이터 유",
+            "냉난방기 있음",
+            "인테리어 완비",
+            "즉시입주 가능",
+            "대로변/코너",
+            "역세권"
+          ],
+          "agentComment": "• 두산동 황금역 초역세권 한성스퀘어\n• 인테리어 완비, 시설 완비\n• 시설비 초소액(냉난방기비용) 있음",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@bc2ec9fa18febe4b5edda732f5996185503058be/images/post_img_1796359922303_99hc_KakaoTalk_20261204_081713667.png",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@555fe45b56dac8be05108f0b64f75daffc9e4c3c/images/post_img_1796359924262_w2i2_KakaoTalk_20261204_081713667_01.png",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@084f1dda30345f3827c80ddde5033956fe17fcf3/images/post_img_1796359926144_j74b_KakaoTalk_20261204_081713667_02.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@9c475e0ede3b1a145744e2e0ca25bc425479fd13/images/post_img_1796359927992_eya7_KakaoTalk_20261204_081713667_03.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a35cf6f2a9b1ca40dddcfcb9103c72180c5f1d6c/images/post_img_1796359929804_xcid_KakaoTalk_20261204_081713667_04.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@758604f0166c135bc1c1f0be22d5fa0d652c864b/images/post_img_1796359932009_alm6_KakaoTalk_20261204_081713667_05.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@79aa792b21b4d1e6bd412a44df43067dbfd10a9b/images/post_img_1796359933566_zqiv_KakaoTalk_20261204_081713667_06.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@8ba77be17cf3cd9e3807593172273131ac034639/images/post_img_1796359936609_u564_KakaoTalk_20261204_081713667_07.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@6885dca280e9335eaa82835e19fc5b4d53920a65/images/post_img_1796359939343_sti5_KakaoTalk_20261204_081713667_08.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@747fa5f2119a764a650fa4d0fffaf60ae772dae9/images/post_img_1796359942365_x72v_KakaoTalk_20261204_081713667_09.jpg"
+          ],
+          "officialDocs": [],
+          "coordinates": [
+            35.837981126875114,
+            128.622160255909
+          ],
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 두산동 · 황금역 도보 2분 · 지상 6층 · 전용 102㎡(30.85평)",
+            "axis1": "지하철 접근: 3호선 황금역(출구 기준 약 170m · 도보 약 2분, 초역세권), 3호선 수성못역(출구 기준 약 720m · 도보 약 9분). 인접 도로·노선: 동대구로·들안로·용학로, 대구도시철도 3호선 황금역·수성못역 인접. 건물 설비·입지: 주차 61대 · 승강기 2대 · 대로변/코너 입지.",
+            "axis2": "소재 권역: 대구 수성구 두산동. 수성못 유원지, 들안길 먹거리타운, 두산오거리 상업·주상복합 단지가 인접해 있습니다.",
+            "axis3": "보증금 2,000만원 / 월세 120만원(부가세 별도 · 전용 평당 약 3.9만원) · 권리금 2만원. 규모·층수: 전용 102㎡(약 30.85평) · 공급 123.1814㎡(약 37.26평) · 전용률 82.8% · 지상 6층 (총 지하 1층~지상 7층). 건축물 현황: 사용승인 2018.03.21 · 방향 남향(건물 1층 주출입구 기준, 동쪽으로 들어가서 남쪽방면에 출입구가 있음). 공용관리비: 월 30만원(월세+관리비 월 150만원). 확인 스펙: 냉난방기 있음 · 인테리어 완비 · 즉시입주 가능.",
+            "axis4": "지상 6층 · 전용 102㎡(약 30.85평) 중층 호실 기준: 일반 사무실·스타트업·전문직(세무/법무/노무) 오피스, 소규모 학원·교습소, 예약제 뷰티·상담 샵 등 고정 방문·업무 용도에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          },
+          "detailConditions": {
+            "enabled": false,
+            "expanded": false,
+            "userUnchecked": false,
+            "fields": {
+              "buildingOverview": {
+                "enabled": true,
+                "value": ""
+              },
+              "areaDetail": {
+                "enabled": true,
+                "value": ""
+              },
+              "floorRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "disabledRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "completionDate": {
+                "enabled": true,
+                "value": ""
+              },
+              "prevBusiness": {
+                "enabled": true,
+                "value": ""
+              },
+              "interiorState": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingSelfCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingMechCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingStaff": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingHours": {
+                "enabled": true,
+                "value": ""
+              },
+              "tenantFreeParking": {
+                "enabled": true,
+                "value": ""
+              },
+              "visitorParkingPolicy": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageAllowed": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageLocation": {
+                "enabled": true,
+                "value": ""
+              },
+              "ceilingHeight": {
+                "enabled": true,
+                "value": ""
+              },
+              "powerCapacity": {
+                "enabled": true,
+                "value": ""
+              },
+              "hvacSystem": {
+                "enabled": true,
+                "value": ""
+              },
+              "waterGasInfra": {
+                "enabled": true,
+                "value": ""
+              },
+              "moveInRentFree": {
+                "enabled": true,
+                "value": ""
+              },
+              "restorationScope": {
+                "enabled": true,
+                "value": ""
+              }
+            },
+            "customRows": []
+          }
+        }
+      ]
+    },
     {
       "id": "br_mxqx0jvn",
       "customerName": "아동발달센터",
