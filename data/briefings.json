@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797840855087,
+  "updatedAt": 1797841057417,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "동대구역센텀스퀘어 3층 321호, 322호",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797840855078,
+      "updatedAt": 1797841057263,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
@@ -268,7 +268,7 @@
               },
               "areaDetail": {
                 "enabled": true,
-                "value": ""
+                "value": "전용 약 91.66평 (303.0191㎡)"
               },
               "floorRestroom": {
                 "enabled": true,
@@ -312,7 +312,7 @@
               },
               "visitorParkingPolicy": {
                 "enabled": true,
-                "value": ""
+                "value": "고객주차 30분 500원"
               },
               "signageAllowed": {
                 "enabled": true,
