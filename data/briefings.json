@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797843546070,
+  "updatedAt": 1797843585679,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "사무실 매물 리스트",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797843546264,
+      "updatedAt": 1797843586184,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
@@ -767,7 +767,7 @@
             "대로변/코너",
             "외부화장실"
           ],
-          "agentComment": "• 수성세무서가 입점된 건물로 유동인구 최상급\n• 건축물대장주차 100대, 현황주차 150대로 주차 매우 좋음, 주차관리인 있음\n• 고정주차 3대 제공, 고객주차 1시간 20분 무료\n• 같은 5층 후면부 약 48평은 정신과의원이 입점되어 있습니다. \n• 같은 건물 9층에 영진에셋이 입점되어 있습니다.\n• 본 매물은 달구벌대로쪽 전면부 약 140평입니다.",
+          "agentComment": "• 수성세무서가 입점된 건물로 유동인구 최상급\n• 건축물대장주차 100대, 현황주차 150대로 주차 매우 좋음, 주차관리인 있음\n• 고정주차 3대 제공, 고객주차 1시간 20분 무료\n• 같은 5층 후면부 약 48평은 정신과의원이 입점, 9층에 영진에셋이 입점되어 있습니다. \n• 본 매물은 달구벌대로쪽 전면부 약 140평입니다.",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1783916547937_3t7n_KakaoTalk_20250214_155340208.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1783916549145_bnqo_KakaoTalk_20250214_155340208_01.jpg",
