@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797842241646,
+  "updatedAt": 1797842275555,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "사무실 매물 리스트",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797842242166,
+      "updatedAt": 1797842275395,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
@@ -532,8 +532,8 @@
             "evacuationNote": ""
           },
           "floorRows": [],
-          "title": "신천동 동대구역 바로 앞 더에스빌딩 무권리 상가임대",
-          "address": "대구광역시 동구 신천동",
+          "title": "더에스빌딩 6층",
+          "address": "대구광역시 동구 신천동 330-6번지",
           "currentFloor": "지상 6층",
           "totalFloor": "지하 3층~지상 12층",
           "floor": "지상 6층 / 총 지하 3층~지상 12층",
@@ -569,8 +569,8 @@
           ],
           "officialDocs": [],
           "coordinates": [
-            35.876195324675194,
-            128.62862169742587
+            35.876201477775,
+            128.62859778508
           ],
           "districtReport": {
             "enabled": true,
@@ -697,7 +697,9 @@
               }
             },
             "customRows": []
-          }
+          },
+          "_addressDirty": false,
+          "_lastGeocodedAddr": "대구광역시 동구 신천동 330-6번지"
         }
       ]
     },
