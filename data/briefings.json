@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797839728481,
+  "updatedAt": 1797839879288,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "동대구역센텀스퀘어 3층 321호, 322호",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797839729058,
+      "updatedAt": 1797839879709,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
@@ -260,7 +260,7 @@
               },
               "floorRestroom": {
                 "enabled": true,
-                "value": ""
+                "value": "남자 2개, 여자 2개"
               },
               "disabledRestroom": {
                 "enabled": true,
@@ -268,7 +268,7 @@
               },
               "completionDate": {
                 "enabled": true,
-                "value": ""
+                "value": "2025.10.28"
               },
               "prevBusiness": {
                 "enabled": true,
@@ -276,7 +276,7 @@
               },
               "interiorState": {
                 "enabled": true,
-                "value": ""
+                "value": "준공상태"
               },
               "parkingSelfCount": {
                 "enabled": true,
