@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797821755033,
+  "updatedAt": 1797821760987,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -113,11 +113,17 @@
         "memo_special_terms_rent"
       ],
       "customerPicks": [],
-      "viewCount": 3,
-      "lastViewedAt": "12. 21. 11:52",
-      "lastViewedTs": 1797821536572,
+      "viewCount": 4,
+      "lastViewedAt": "12. 21. 11:56",
+      "lastViewedTs": 1797821760987,
       "lastViewDevice": "카톡(모바일)",
       "viewHistory": [
+        {
+          "at": "12. 21. 11:56",
+          "ts": 1797821760987,
+          "device": "카톡(모바일)",
+          "staySec": 0
+        },
         {
           "at": "12. 21. 11:52",
           "ts": 1797821536572,
