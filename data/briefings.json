@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797821769040,
+  "updatedAt": 1797832618559,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "사무실 매물",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797821623101,
+      "updatedAt": 1797832619345,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
@@ -109,8 +109,7 @@
       "showDetailConditions": true,
       "generalNote": "검토해보시길 바랍니다^^",
       "attachedMemoIds": [
-        "memo_doc_rent",
-        "memo_special_terms_rent"
+        "memo_doc_rent"
       ],
       "customerPicks": [],
       "viewCount": 4,
@@ -410,8 +409,8 @@
           ],
           "officialDocs": [],
           "coordinates": [
-            35.849179227766,
-            128.608421873585
+            35.848952401292024,
+            128.60832542181015
           ],
           "districtReport": {
             "enabled": true,
