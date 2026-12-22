@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797921063548,
+  "updatedAt": 1797925031282,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -3781,13 +3781,17 @@
             "landCategory": "",
             "roadAccess": "",
             "bcrFar": "",
-            "mainUseStructure": "",
+            "mainUseStructure": "제2종근린생활시설(학원)",
             "approvalDate": "2007.08.27",
             "parkingInfo": "20대 (지하 10대, 1층 10대)",
             "elevatorInfo": "1대",
             "officialLandPrice": "",
             "direction": "북향(건물 1층 주출입구 기준)",
-            "evacuationNote": ""
+            "evacuationNote": "",
+            "directionBase": "건물 1층 주출입구 기준",
+            "rooms": "해당사항없음",
+            "bathrooms": "2개 (외부화장실)",
+            "moveInDate": "즉시 입주 (협의 가능)"
           },
           "floorRows": [],
           "title": "하이게인빌딩 6층",
@@ -3851,8 +3855,8 @@
             }
           ],
           "coordinates": [
-            35.85967869197922,
-            128.61311048269272
+            35.8595204,
+            128.6128436
           ],
           "districtReport": {
             "enabled": true,
@@ -3876,7 +3880,8 @@
             "updatedAt": ""
           },
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 수성구 수성동1가 72-2번지"
+          "_lastGeocodedAddr": "대구광역시 수성구 수성동1가 72-2번지",
+          "individualManagementFee": "실비정산"
         },
         {
           "itemId": "item_1796882705121_s08j",
