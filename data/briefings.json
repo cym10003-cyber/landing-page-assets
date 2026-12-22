@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797900935892,
+  "updatedAt": 1797901209613,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -953,7 +953,7 @@
       "customerPhone": "",
       "title": "사무실 매물리스트",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797900935397,
+      "updatedAt": 1797901208516,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
@@ -1675,7 +1675,7 @@
           "districtReport": {
             "enabled": true,
             "zone": "수성구 황금동 · 어린이세상역 인근 · 지상 3층 · 공급 118.92㎡(35.97평)",
-            "axis1": "지하철 접근: 3호선 어린이세상역(출구 기준 약 620m · 도보 약 8분), 3호선 수성시장역(출구 기준 약 930m · 도보 약 12분). 인접 도로·노선: 동대구로·청수로, 대구도시철도 3호선 어린이세상역·수성구민운동장역 라인. 건물 설비·입지: 주차 3대 · 승강기 1대 · 대로변/코너 입지.",
+            "axis1": "지하철 접근: 3호선 어린이세상역(출구 기준 약 600m · 도보 약 8분), 3호선 수성시장역(출구 기준 약 930m · 도보 약 12분). 인접 도로·노선: 동대구로·청수로, 대구도시철도 3호선 어린이세상역·수성구민운동장역 라인. 건물 설비·입지: 주차 3대 · 승강기 1대 · 대로변/코너 입지.",
             "axis2": "소재 권역: 대구 수성구 황금동. 어린이세상역~황금네거리 북측 동대구로변 의료·업무·학원 축과 캐슬골드파크 등 대단지 아파트 주거 배후가 인접해 있습니다.",
             "axis3": "보증금 2,000만원 / 월세 130만원(부가세 별도 · 공급 평당 약 3.6만원) · 권리금 무권리. 규모·층수: 공급 118.92㎡(약 35.97평) · 지상 3층 (총 지상 1층~지상 4층). 건축물 현황: 사용승인 2018.08.14 · 방향 서향(건물 1층 주출입구 기준). 공용관리비: 월 20만원(월세+관리비 월 150만원). 확인 스펙: 내부화장실 · 즉시입주 가능.",
             "axis4": "지상 3층 · 공급 118.92㎡(약 35.97평) 저층 호실 기준: 의원·미용실·에스테틱, 일반 사무실, 예약제 전문매장 등 2~3층 간판 가시성과 목적 방문을 활용하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
@@ -1878,7 +1878,7 @@
           "districtReport": {
             "enabled": true,
             "zone": "수성구 황금동 · 어린이세상역 인근 · 지상 2층 · 공급 99.17㎡(30평)",
-            "axis1": "지하철 접근: 3호선 어린이세상역(출구 기준 약 620m · 도보 약 8분), 3호선 황금역(출구 기준 약 830m · 도보 약 10분). 인접 도로·노선: 동대구로·청수로, 대구도시철도 3호선 어린이세상역·수성구민운동장역 라인. 건물 설비·입지: 주차 5대 · 승강기 1대 · 대로변/코너 입지.",
+            "axis1": "지하철 접근: 3호선 어린이세상역(출구 기준 약 590m · 도보 약 7분), 3호선 황금역(출구 기준 약 810m · 도보 약 10분). 인접 도로·노선: 동대구로·청수로, 대구도시철도 3호선 어린이세상역·수성구민운동장역 라인. 건물 설비·입지: 주차 5대 · 승강기 1대 · 대로변/코너 입지.",
             "axis2": "소재 권역: 대구 수성구 황금동. 어린이세상역~황금네거리 북측 동대구로변 의료·업무·학원 축과 캐슬골드파크 등 대단지 아파트 주거 배후가 인접해 있습니다.",
             "axis3": "보증금 2,000만원 / 월세 100만원(부가세 별도 · 공급 평당 약 3.3만원) · 권리금 무권리. 규모·층수: 공급 99.17㎡(약 30평) · 지상 2층 (총 지상 1층~지상 4층). 건축물 현황: 사용승인 2017.10.19 · 방향 서향(건물 1층 주출입구 기준). 공용관리비: 월 15만원(월세+관리비 월 115만원). 확인 스펙: 외부화장실 · 인테리어 완비 · 룸/칸막이 완비 · 탕비실/싱크대 · 즉시입주 가능 · 테라스/베란다.",
             "axis4": "지상 2층 · 공급 99.17㎡(약 30평) 저층 호실 기준: 의원·미용실·에스테틱, 일반 사무실, 예약제 전문매장 등 2~3층 간판 가시성과 목적 방문을 활용하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
@@ -2199,6 +2199,204 @@
           },
           "_addressDirty": false,
           "_lastGeocodedAddr": "대구광역시 수성구 만촌동 960-8번지"
+        },
+        {
+          "itemId": "item_1797901208436_7s56",
+          "postId": "1784703491898",
+          "propNo": "1670",
+          "tradeType": "rent",
+          "isBuilding": false,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "약 38.07평 (125.87㎡)",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "2020.02.26",
+            "parkingInfo": "4대",
+            "elevatorInfo": "x (현황상 엘베가 있음)",
+            "officialLandPrice": "",
+            "direction": "동향(건물 1층 주출입구 기준)",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "title": "대구 수성구 두산동 무권리 인테리어 완비 스튜디오 뷰티샵 사무실 상가 임대",
+          "address": "대구광역시 수성구 두산동",
+          "currentFloor": "지상 2층",
+          "totalFloor": "지상 1층~지상 4층",
+          "floor": "지상 2층 / 총 지상 1층~지상 4층",
+          "area": "공급 약 38.07평 (125.87㎡)",
+          "deposit": 2000,
+          "rent": 150,
+          "rentVat": true,
+          "managementFee": 0,
+          "maintVat": false,
+          "premium": 0,
+          "premiumText": "무권리",
+          "salePrice": 0,
+          "badges": [
+            "주차 편함",
+            "내부화장실",
+            "무권리",
+            "인테리어 완비",
+            "탕비실/싱크대",
+            "즉시입주 가능",
+            "대로변/코너"
+          ],
+          "agentComment": "• 두산동 들안길 인근 화이트톤 인테리어가 완비된 무권리 사무실\n• 내부화장실 2개, 엘베, 자동문, 싱크대\n• 고정주차 1대 제공",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784703270865_4tax_KakaoTalk_20260722_153259154_12.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784703272659_72r2_KakaoTalk_20260722_153259154_13.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784703274456_o8ap_KakaoTalk_20260722_153259154_14.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784703275976_shny_KakaoTalk_20260722_153259154_15.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784703277673_agn7_KakaoTalk_20260722_153259154_17.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784703279593_j9za_KakaoTalk_20260722_153259154_18.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784703281325_3z9k_KakaoTalk_20260722_153259154_21.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784703283008_vami_KakaoTalk_20260722_153259154_24.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784703285019_e5ot_KakaoTalk_20260722_153259154_26.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784703286723_h1zg_KakaoTalk_20260722_153259154_27.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784703288203_2isk_KakaoTalk_20260722_153319962_01.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784703289974_tq66_KakaoTalk_20260722_153319962_03.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784703291753_0xeu_KakaoTalk_20260722_153319962_06.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784703293422_17jr_KakaoTalk_20260722_153319962_08.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784703295265_iohi_KakaoTalk_20260722_153319962_11.jpg"
+          ],
+          "officialDocs": [],
+          "coordinates": [
+            35.83585888200106,
+            128.61804038286212
+          ],
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 두산동 · 황금역 인근 · 지상 2층 · 공급 125.87㎡(38.07평)",
+            "axis1": "지하철 접근: 3호선 황금역(출구 기준 약 610m · 도보 약 8분), 3호선 수성못역(출구 기준 약 650m · 도보 약 8분). 인접 도로·노선: 동대구로·들안로·용학로, 대구도시철도 3호선 황금역·수성못역 인접. 건물 설비·입지: 주차 4대 · 승강기 대장상 미기재(현황상 엘베가 있음) · 대로변/코너 입지.",
+            "axis2": "소재 권역: 대구 수성구 두산동. 수성못 유원지, 들안길 먹거리타운, 두산오거리 상업·주상복합 단지가 인접해 있습니다.",
+            "axis3": "보증금 2,000만원 / 월세 150만원(부가세 별도 · 공급 평당 약 3.9만원) · 권리금 무권리. 규모·층수: 공급 125.87㎡(약 38.07평) · 지상 2층 (총 지상 1층~지상 4층). 건축물 현황: 사용승인 2020.02.26 · 방향 동향(건물 1층 주출입구 기준). 공용관리비: 없음(0원). 확인 스펙: 내부화장실 · 인테리어 완비 · 탕비실/싱크대 · 즉시입주 가능.",
+            "axis4": "지상 2층 · 공급 125.87㎡(약 38.07평) 저층 호실 기준: 의원·미용실·에스테틱, 일반 사무실, 예약제 전문매장 등 2~3층 간판 가시성과 목적 방문을 활용하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          },
+          "detailConditions": {
+            "enabled": false,
+            "expanded": false,
+            "userUnchecked": false,
+            "fields": {
+              "buildingOverview": {
+                "enabled": true,
+                "value": ""
+              },
+              "areaDetail": {
+                "enabled": true,
+                "value": ""
+              },
+              "floorRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "disabledRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "completionDate": {
+                "enabled": true,
+                "value": ""
+              },
+              "prevBusiness": {
+                "enabled": true,
+                "value": ""
+              },
+              "interiorState": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingSelfCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingMechCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingStaff": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingHours": {
+                "enabled": true,
+                "value": ""
+              },
+              "tenantFreeParking": {
+                "enabled": true,
+                "value": ""
+              },
+              "visitorParkingPolicy": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageAllowed": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageLocation": {
+                "enabled": true,
+                "value": ""
+              },
+              "ceilingHeight": {
+                "enabled": true,
+                "value": ""
+              },
+              "powerCapacity": {
+                "enabled": true,
+                "value": ""
+              },
+              "hvacSystem": {
+                "enabled": true,
+                "value": ""
+              },
+              "waterGasInfra": {
+                "enabled": true,
+                "value": ""
+              },
+              "moveInRentFree": {
+                "enabled": true,
+                "value": ""
+              },
+              "restorationScope": {
+                "enabled": true,
+                "value": ""
+              }
+            },
+            "customRows": []
+          }
         }
       ]
     },
