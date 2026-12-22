@@ -4262,8 +4262,8 @@
       "inquiries": {
         "call": 0,
         "kakao": 0,
-        "callback": 0,
-        "total": 0
+        "callback": 1,
+        "total": 1
       }
     }
   },
@@ -8180,8 +8180,8 @@
     "call": 5,
     "kakao": 1,
     "sms": 0,
-    "callback": 4,
-    "total": 10
+    "callback": 5,
+    "total": 11
   },
   "postInquiries": {
     "1793769183620": {
@@ -8226,6 +8226,15 @@
     }
   },
   "recentInquiries": [
+    {
+      "channel": "callback",
+      "postId": "general",
+      "propNumber": "",
+      "title": "홈페이지 공통 문의",
+      "device": "desktop",
+      "timestamp": 1797955572625,
+      "date": "2026. 12. 23. 오전 1:06:12"
+    },
     {
       "channel": "callback",
       "postId": "general",
