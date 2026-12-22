@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797905798360,
+  "updatedAt": 1797906708433,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -971,11 +971,17 @@
       "generalNote": "사무실 매물리스트입니다.",
       "attachedMemoIds": [],
       "customerPicks": [],
-      "viewCount": 10,
-      "lastViewedAt": "12. 22. 11:16",
-      "lastViewedTs": 1797905790220,
+      "viewCount": 11,
+      "lastViewedAt": "12. 22. 11:31",
+      "lastViewedTs": 1797906708433,
       "lastViewDevice": "카톡(모바일)",
       "viewHistory": [
+        {
+          "at": "12. 22. 11:31",
+          "ts": 1797906708433,
+          "device": "카톡(모바일)",
+          "staySec": 0
+        },
         {
           "at": "12. 22. 11:16",
           "ts": 1797905790220,
@@ -1044,7 +1050,7 @@
       "mapClickCount": 0,
       "favCount": 0,
       "lastEngagedTs": 1797905798360,
-      "lastNotifyTs": 1797902271026,
+      "lastNotifyTs": 1797906708433,
       "notifyOnView": true,
       "items": [
         {
