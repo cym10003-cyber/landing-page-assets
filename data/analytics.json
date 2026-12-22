@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 11361,
-  "todayPageviews": 43,
+  "totalPageviews": 11362,
+  "todayPageviews": 44,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -4295,13 +4295,13 @@
     },
     "2026-12-22": {
       "date": "2026-12-22",
-      "count": 43,
+      "count": 44,
       "uniqueCount": 15,
       "referrers": {
         "직접 접속 / 카카오톡 링크": 19,
         "네이버 검색 (Search)": 5,
         "SNS (인스타/페북)": 1,
-        "다음 / 카카오": 1
+        "다음 / 카카오": 2
       },
       "postViews": {
         "1795137081431": 1,
