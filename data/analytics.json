@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 11414,
-  "todayPageviews": 11,
+  "totalPageviews": 11415,
+  "todayPageviews": 12,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -4244,7 +4244,7 @@
     },
     "2026-12-23": {
       "date": "2026-12-23",
-      "count": 11,
+      "count": 12,
       "uniqueCount": 3,
       "referrers": {
         "네이버 검색 (Search)": 3,
