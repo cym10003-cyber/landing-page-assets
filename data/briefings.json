@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797900818420,
+  "updatedAt": 1797900822595,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -953,7 +953,7 @@
       "customerPhone": "",
       "title": "사무실 매물리스트",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797900816961,
+      "updatedAt": 1797900822252,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
@@ -1875,6 +1875,207 @@
             "axis2": "소재 권역: 대구 수성구 황금동. 어린이세상역~황금네거리 북측 동대구로변 의료·업무·학원 축과 캐슬골드파크 등 대단지 아파트 주거 배후가 인접해 있습니다.",
             "axis3": "보증금 2,000만원 / 월세 130만원(부가세 별도 · 공급 평당 약 3.6만원) · 권리금 무권리. 규모·층수: 공급 118.92㎡(약 35.97평) · 지상 3층 (총 지상 1층~지상 4층). 건축물 현황: 사용승인 2018.08.14 · 방향 서향(건물 1층 주출입구 기준). 공용관리비: 월 20만원(월세+관리비 월 150만원). 확인 스펙: 내부화장실 · 즉시입주 가능.",
             "axis4": "지상 3층 · 공급 118.92㎡(약 35.97평) 저층 호실 기준: 의원·미용실·에스테틱, 일반 사무실, 예약제 전문매장 등 2~3층 간판 가시성과 목적 방문을 활용하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          },
+          "detailConditions": {
+            "enabled": false,
+            "expanded": false,
+            "userUnchecked": false,
+            "fields": {
+              "buildingOverview": {
+                "enabled": true,
+                "value": ""
+              },
+              "areaDetail": {
+                "enabled": true,
+                "value": ""
+              },
+              "floorRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "disabledRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "completionDate": {
+                "enabled": true,
+                "value": ""
+              },
+              "prevBusiness": {
+                "enabled": true,
+                "value": ""
+              },
+              "interiorState": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingSelfCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingMechCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingStaff": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingHours": {
+                "enabled": true,
+                "value": ""
+              },
+              "tenantFreeParking": {
+                "enabled": true,
+                "value": ""
+              },
+              "visitorParkingPolicy": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageAllowed": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageLocation": {
+                "enabled": true,
+                "value": ""
+              },
+              "ceilingHeight": {
+                "enabled": true,
+                "value": ""
+              },
+              "powerCapacity": {
+                "enabled": true,
+                "value": ""
+              },
+              "hvacSystem": {
+                "enabled": true,
+                "value": ""
+              },
+              "waterGasInfra": {
+                "enabled": true,
+                "value": ""
+              },
+              "moveInRentFree": {
+                "enabled": true,
+                "value": ""
+              },
+              "restorationScope": {
+                "enabled": true,
+                "value": ""
+              }
+            },
+            "customRows": []
+          }
+        },
+        {
+          "itemId": "item_1797900822199_6dxa",
+          "postId": "1797893539810",
+          "propNo": "1869",
+          "tradeType": "rent",
+          "isBuilding": false,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "약 30평 (99.17㎡)",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "2017.10.19",
+            "parkingInfo": "5대",
+            "elevatorInfo": "1대",
+            "officialLandPrice": "",
+            "direction": "서향(건물 1층 주출입구 기준)",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "title": "무권리 수성구 황금동 희망로네거리 인근 JS빌딩 고정주차1대 인테리어완비",
+          "address": "대구광역시 수성구 황금동",
+          "currentFloor": "지상 2층",
+          "totalFloor": "지상 1층~지상 4층",
+          "floor": "지상 2층 / 총 지상 1층~지상 4층",
+          "area": "공급 약 30평 (99.17㎡)",
+          "deposit": 2000,
+          "rent": 100,
+          "rentVat": true,
+          "managementFee": 15,
+          "maintVat": false,
+          "premium": 0,
+          "premiumText": "무권리",
+          "salePrice": 0,
+          "badges": [
+            "주차 편함",
+            "엘리베이터 유",
+            "외부화장실",
+            "무권리",
+            "인테리어 완비",
+            "룸/칸막이 완비",
+            "탕비실/싱크대",
+            "즉시입주 가능",
+            "대로변/코너",
+            "테라스/베란다"
+          ],
+          "agentComment": "• 희망로네거리 인근 깔끔하게 인테리어 완비된 무권리 사무실\n• 유리칸막이 설치, 싱크대, 자동문, 테라스, 외부화장실 2개, 엘리베이터 완비\n• 주차 5대, 고정주차 1대 제공",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@b6926cfb9f8364c3bbc4172363a008a84f9ce8cc/images/post_img_1797893228015_cp3g_KakaoTalk_20261221_180856082_12.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@55f6ee31fbf1bdf652213d7f39c46c458eeed630/images/post_img_1797893248050_kve5_KakaoTalk_20261221_180856082_10.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@65d8abac9b7ab590206eacec728be488ac89ef5e/images/post_img_1797893249818_8lib_KakaoTalk_20261221_180856082_11.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@fce628e437e4374c49d844974e1d77e0135e2d23/images/post_img_1797893251688_cj2q_KakaoTalk_20261221_180856082_13.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@841e0ee1ca77d13a8d37799e16a1e668282fb562/images/post_img_1797893253262_1d6y_KakaoTalk_20261221_180856082_14.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@83431a5725769e9d368b7a469aa936175c1b1e5d/images/post_img_1797893254817_5f54_KakaoTalk_20261221_180856082_15.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@643c4f0c859bc818e793b0609263d2af24671036/images/post_img_1797893256339_88yn_KakaoTalk_20261221_180856082_16.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@8842e91124cc6db8e8f619c764c7c0001c7ac390/images/post_img_1797893257791_y7ve_KakaoTalk_20261221_180856082_17.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@4bc318dca329649f19c0f26be59a3d2834711af7/images/post_img_1797893259516_d71i_KakaoTalk_20261221_180856082_18.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@8e4da7ed77541770e721d9f160f6036338ce41f7/images/post_img_1797893260994_lpsw_KakaoTalk_20261221_180856082_19.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c403a9e85047580d16074eea50a53267dc537e98/images/post_img_1797893262527_jbiy_KakaoTalk_20261221_180856082_20.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c2f1186cee063e9a3c584f6b29c434c50e3b18f2/images/post_img_1797893264056_or3j_KakaoTalk_20261221_180856082_21.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@353bc4852d7f86801cbeb896f511bd8984afeed9/images/post_img_1797893265547_qx5c_KakaoTalk_20261221_180856082_22.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@7ce6feace6ef86a1a309a288d850eec813fb1635/images/post_img_1797893267157_ym70_KakaoTalk_20261221_180856082_23.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@00fc09c5c7fac5069738cbb41853503bfa3085f9/images/post_img_1797893269147_aecb_KakaoTalk_20261221_180856082_24.jpg"
+          ],
+          "officialDocs": [],
+          "coordinates": [
+            35.84417402410069,
+            128.61686959862712
+          ],
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 황금동 · 어린이세상역 인근 · 지상 2층 · 공급 99.17㎡(30평)",
+            "axis1": "지하철 접근: 3호선 어린이세상역(출구 기준 약 620m · 도보 약 8분), 3호선 황금역(출구 기준 약 830m · 도보 약 10분). 인접 도로·노선: 동대구로·청수로, 대구도시철도 3호선 어린이세상역·수성구민운동장역 라인. 건물 설비·입지: 주차 5대 · 승강기 1대 · 대로변/코너 입지.",
+            "axis2": "소재 권역: 대구 수성구 황금동. 어린이세상역~황금네거리 북측 동대구로변 의료·업무·학원 축과 캐슬골드파크 등 대단지 아파트 주거 배후가 인접해 있습니다.",
+            "axis3": "보증금 2,000만원 / 월세 100만원(부가세 별도 · 공급 평당 약 3.3만원) · 권리금 무권리. 규모·층수: 공급 99.17㎡(약 30평) · 지상 2층 (총 지상 1층~지상 4층). 건축물 현황: 사용승인 2017.10.19 · 방향 서향(건물 1층 주출입구 기준). 공용관리비: 월 15만원(월세+관리비 월 115만원). 확인 스펙: 외부화장실 · 인테리어 완비 · 룸/칸막이 완비 · 탕비실/싱크대 · 즉시입주 가능 · 테라스/베란다.",
+            "axis4": "지상 2층 · 공급 99.17㎡(약 30평) 저층 호실 기준: 의원·미용실·에스테틱, 일반 사무실, 예약제 전문매장 등 2~3층 간판 가시성과 목적 방문을 활용하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
           },
           "realTradeBrief": {
