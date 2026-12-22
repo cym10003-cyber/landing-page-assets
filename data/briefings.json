@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797901707996,
+  "updatedAt": 1797901710721,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -953,7 +953,7 @@
       "customerPhone": "",
       "title": "사무실 매물리스트",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797901707752,
+      "updatedAt": 1797901710423,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
