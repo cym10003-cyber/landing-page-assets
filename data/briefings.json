@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797851186122,
+  "updatedAt": 1797900561237,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -612,8 +612,8 @@
             }
           ],
           "coordinates": [
-            35.876389400045,
-            128.629226008723
+            35.8764152406524,
+            128.62925738096237
           ],
           "districtReport": {
             "enabled": true,
@@ -813,8 +813,8 @@
             }
           ],
           "coordinates": [
-            35.85902683244,
-            128.620858773878
+            35.85922219113697,
+            128.62092643976212
           ],
           "districtReport": {
             "enabled": true,
@@ -951,9 +951,9 @@
       "id": "br_mxwo1oa9",
       "customerName": "디자인사무실",
       "customerPhone": "",
-      "title": "사무실 매물",
+      "title": "사무실 매물리스트",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797832620545,
+      "updatedAt": 1797900560440,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
@@ -968,7 +968,7 @@
       "showCommercialBrief": false,
       "showFireSafetyBrief": false,
       "showDetailConditions": true,
-      "generalNote": "검토해보시길 바랍니다^^",
+      "generalNote": "사무실 매물리스트입니다.",
       "attachedMemoIds": [],
       "customerPicks": [],
       "viewCount": 4,
@@ -1399,6 +1399,206 @@
           },
           "_addressDirty": false,
           "_lastGeocodedAddr": "대구광역시 수성구 수성동1가 649-43번지"
+        },
+        {
+          "itemId": "item_1797900560397_i2zu",
+          "postId": "1789539664626",
+          "propNo": "1719",
+          "tradeType": "rent",
+          "isBuilding": false,
+          "buildingSpec": {
+            "exclusiveArea": "약 38.62평 (127.6878㎡)",
+            "supplyArea": "약 51.7평 (170.9126㎡)",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "2015.08.28",
+            "parkingInfo": "1424대",
+            "elevatorInfo": "1대",
+            "officialLandPrice": "",
+            "direction": "남향(건물 1층 주출입구 기준)",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "title": "수성구 수성동1가 무권리 인테리어완비 대봉교역 초역세권 대로변 상가임대",
+          "address": "대구광역시 수성구 수성동1가",
+          "currentFloor": "지상 3층",
+          "totalFloor": "지상 1층~지상 3층",
+          "floor": "지상 3층 / 총 지상 1층~지상 3층",
+          "area": "전용 약 38.62평 (127.6878㎡)",
+          "deposit": 3000,
+          "rent": 220,
+          "rentVat": true,
+          "managementFee": 28,
+          "maintVat": false,
+          "premium": 0,
+          "premiumText": "무권리",
+          "salePrice": 0,
+          "badges": [
+            "주차 편함",
+            "엘리베이터 유",
+            "외부화장실",
+            "냉난방기 있음",
+            "무권리",
+            "인테리어 완비",
+            "즉시입주 가능",
+            "대로변/코너",
+            "역세권"
+          ],
+          "agentComment": "• 대봉교 앞 대로변 전망 좋은 무권리 사무실, 3면이 모두 창문\n• 천장형냉난방기 4대 기본옵션, 건물 뒷편 상가전용 주차장 있음\n• 인테리어 완비",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1789539613434_9tpb_KakaoTalk_20260916_143113183_11.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1789539615265_z4l5_KakaoTalk_20260916_143113183_12.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1789539616937_8s0q_KakaoTalk_20260916_143113183_14.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1789539618629_dl1t_KakaoTalk_20260916_143113183_15.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1789539620672_kdtp_KakaoTalk_20260916_143113183_16.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1789539622147_tx5s_KakaoTalk_20260916_143113183_18.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1789539623948_7ot0_KakaoTalk_20260916_143113183_19.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1789539625785_y4tk_KakaoTalk_20260916_143113183_21.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1789539627588_qrp6_KakaoTalk_20260916_143113183_23.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1789539629307_pjw5_KakaoTalk_20260916_143113183_24.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1789539631029_1orr_KakaoTalk_20260916_143113183_26.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1789539632560_96e3_KakaoTalk_20260916_143113183_27.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1789539633686_up6q_KakaoTalk_20260916_143113183_28.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1789539634929_hrnc_KakaoTalk_20260916_143133191.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1789539636253_pm5x_KakaoTalk_20260916_143133191_02.jpg"
+          ],
+          "officialDocs": [],
+          "coordinates": [
+            35.8550744344629,
+            128.60916763544083
+          ],
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 수성동1가 · 대봉교역 도보 3분 · 지상 3층 · 전용 127.6878㎡(38.62평)",
+            "axis1": "지하철 접근: 3호선 대봉교역(출구 기준 약 260m · 도보 약 3분), 3호선 수성시장역(출구 기준 약 590m · 도보 약 7분). 인접 도로·노선: 달구벌대로·신천동로·신천대로, 2호선 대구은행역·3호선 수성시장역 인접. 건물 설비·입지: 주차 1424대 · 승강기 1대 · 대로변/코너 입지.",
+            "axis2": "소재 권역: 대구 수성구 수성동1가. 신천 수변 축, 수성동1가 대단지 아파트(신세계·롯데캐슬 등) 주거지 및 달구벌대로 업무·근린 상업시설이 인접해 있습니다.",
+            "axis3": "보증금 3,000만원 / 월세 220만원(부가세 별도 · 전용 평당 약 5.7만원) · 권리금 무권리. 규모·층수: 전용 127.6878㎡(약 38.62평) · 공급 170.9126㎡(약 51.7평) · 전용률 74.7% · 지상 3층 (총 지상 1층~지상 3층). 건축물 현황: 사용승인 2015.08.28 · 방향 남향(건물 1층 주출입구 기준). 공용관리비: 월 28만원(월세+관리비 월 248만원). 확인 스펙: 외부화장실 · 냉난방기 있음 · 인테리어 완비 · 즉시입주 가능.",
+            "axis4": "지상 3층 · 전용 127.6878㎡(약 38.62평) 저층 호실 기준: 의원·미용실·에스테틱, 일반 사무실, 예약제 전문매장 등 2~3층 간판 가시성과 목적 방문을 활용하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          },
+          "detailConditions": {
+            "enabled": false,
+            "expanded": false,
+            "userUnchecked": false,
+            "fields": {
+              "buildingOverview": {
+                "enabled": true,
+                "value": ""
+              },
+              "areaDetail": {
+                "enabled": true,
+                "value": ""
+              },
+              "floorRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "disabledRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "completionDate": {
+                "enabled": true,
+                "value": ""
+              },
+              "prevBusiness": {
+                "enabled": true,
+                "value": ""
+              },
+              "interiorState": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingSelfCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingMechCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingStaff": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingHours": {
+                "enabled": true,
+                "value": ""
+              },
+              "tenantFreeParking": {
+                "enabled": true,
+                "value": ""
+              },
+              "visitorParkingPolicy": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageAllowed": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageLocation": {
+                "enabled": true,
+                "value": ""
+              },
+              "ceilingHeight": {
+                "enabled": true,
+                "value": ""
+              },
+              "powerCapacity": {
+                "enabled": true,
+                "value": ""
+              },
+              "hvacSystem": {
+                "enabled": true,
+                "value": ""
+              },
+              "waterGasInfra": {
+                "enabled": true,
+                "value": ""
+              },
+              "moveInRentFree": {
+                "enabled": true,
+                "value": ""
+              },
+              "restorationScope": {
+                "enabled": true,
+                "value": ""
+              }
+            },
+            "customRows": []
+          }
         }
       ]
     },
