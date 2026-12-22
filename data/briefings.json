@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797901209613,
+  "updatedAt": 1797901384482,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -953,7 +953,7 @@
       "customerPhone": "",
       "title": "사무실 매물리스트",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797901208516,
+      "updatedAt": 1797901384294,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
@@ -2225,8 +2225,8 @@
             "evacuationNote": ""
           },
           "floorRows": [],
-          "title": "대구 수성구 두산동 무권리 인테리어 완비 스튜디오 뷰티샵 사무실 상가 임대",
-          "address": "대구광역시 수성구 두산동",
+          "title": "두산동 무권리 인테리어 완비 2층 사무실",
+          "address": "대구광역시 수성구 두산동 65-5번지",
           "currentFloor": "지상 2층",
           "totalFloor": "지상 1층~지상 4층",
           "floor": "지상 2층 / 총 지상 1층~지상 4층",
@@ -2248,7 +2248,7 @@
             "즉시입주 가능",
             "대로변/코너"
           ],
-          "agentComment": "• 두산동 들안길 인근 화이트톤 인테리어가 완비된 무권리 사무실\n• 내부화장실 2개, 엘베, 자동문, 싱크대\n• 고정주차 1대 제공",
+          "agentComment": "• 두산동 들안길 인근 화이트톤 인테리어가 완비된 무권리 사무실\n• 내부화장실 2개, 엘베, 자동문, 싱크대\n• 주차 4대, 고정주차 1대 제공",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784703270865_4tax_KakaoTalk_20260722_153259154_12.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1784703272659_72r2_KakaoTalk_20260722_153259154_13.jpg",
@@ -2268,8 +2268,8 @@
           ],
           "officialDocs": [],
           "coordinates": [
-            35.83585888200106,
-            128.61804038286212
+            35.835993613971,
+            128.618158879046
           ],
           "districtReport": {
             "enabled": true,
@@ -2396,7 +2396,9 @@
               }
             },
             "customRows": []
-          }
+          },
+          "_addressDirty": false,
+          "_lastGeocodedAddr": "대구광역시 수성구 두산동 65-5번지"
         }
       ]
     },
