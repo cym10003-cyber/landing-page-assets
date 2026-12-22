@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797900619744,
+  "updatedAt": 1797900653377,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -953,7 +953,7 @@
       "customerPhone": "",
       "title": "사무실 매물리스트",
       "createdAt": "2026. 12. 21",
-      "updatedAt": 1797900619490,
+      "updatedAt": 1797900653150,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": false,
@@ -1475,8 +1475,8 @@
           ],
           "districtReport": {
             "enabled": true,
-            "zone": "수성구 수성동1가 · 대봉교역 도보 3분 · 지상 3층 · 전용 127.6878㎡(38.62평)",
-            "axis1": "지하철 접근: 3호선 대봉교역(출구 기준 약 260m · 도보 약 3분), 3호선 수성시장역(출구 기준 약 590m · 도보 약 7분). 인접 도로·노선: 달구벌대로·신천동로·신천대로, 2호선 대구은행역·3호선 수성시장역 인접. 건물 설비·입지: 주차 1424대 · 승강기 1대 · 대로변/코너 입지.",
+            "zone": "수성구 수성동1가 · 대봉교역 도보 4분 · 지상 3층 · 전용 127.6878㎡(38.62평)",
+            "axis1": "지하철 접근: 3호선 대봉교역(출구 기준 약 330m · 도보 약 4분), 2호선 대구은행역(출구 기준 약 530m · 도보 약 7분). 인접 도로·노선: 달구벌대로·신천동로·신천대로, 2호선 대구은행역·3호선 수성시장역 인접. 건물 설비·입지: 주차 1424대 · 승강기 1대 · 대로변/코너 입지.",
             "axis2": "소재 권역: 대구 수성구 수성동1가. 신천 수변 축, 수성동1가 대단지 아파트(신세계·롯데캐슬 등) 주거지 및 달구벌대로 업무·근린 상업시설이 인접해 있습니다.",
             "axis3": "보증금 3,000만원 / 월세 220만원(부가세 별도 · 전용 평당 약 5.7만원) · 권리금 무권리. 규모·층수: 전용 127.6878㎡(약 38.62평) · 공급 170.9126㎡(약 51.7평) · 전용률 74.7% · 지상 3층 (총 지상 1층~지상 3층). 건축물 현황: 사용승인 2015.08.28 · 방향 남향(건물 1층 주출입구 기준). 공용관리비: 월 28만원(월세+관리비 월 248만원). 확인 스펙: 외부화장실 · 냉난방기 있음 · 인테리어 완비 · 즉시입주 가능.",
             "axis4": "지상 3층 · 전용 127.6878㎡(약 38.62평) 저층 호실 기준: 의원·미용실·에스테틱, 일반 사무실, 예약제 전문매장 등 2~3층 간판 가시성과 목적 방문을 활용하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
@@ -1601,6 +1601,200 @@
           },
           "_lastGeocodedAddr": "대구광역시 수성구 수성동1가 819번지",
           "_addressDirty": false
+        },
+        {
+          "itemId": "item_1797900653105_4bxi",
+          "postId": "1783985170239",
+          "propNo": "1511",
+          "tradeType": "rent",
+          "isBuilding": false,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "약 45평 (149.83㎡)",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "",
+            "approvalDate": "2020.03.30",
+            "parkingInfo": "5대",
+            "elevatorInfo": "1대",
+            "officialLandPrice": "",
+            "direction": "남향(건물 1층 주출입구 기준)",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "title": "대구 수성구 만촌동 시설완비 무권리 사무실 임대",
+          "address": "대구광역시 수성구 만촌동",
+          "currentFloor": "지상 3층",
+          "totalFloor": "지하 1층~지상4층",
+          "floor": "지상 3층 / 총 지하 1층~지상4층",
+          "area": "공급 약 45평 (149.83㎡)",
+          "deposit": 3000,
+          "rent": 120,
+          "rentVat": true,
+          "managementFee": 0,
+          "maintVat": false,
+          "premium": 0,
+          "premiumText": "무권리",
+          "salePrice": 0,
+          "badges": [
+            "엘리베이터 유",
+            "외부화장실",
+            "냉난방기 있음",
+            "무권리",
+            "인테리어 완비",
+            "즉시입주 가능",
+            "대로변/코너"
+          ],
+          "agentComment": "• 만촌동 인테리어 및 시설완비된 무권리 사무실\n• 무권리 매물로 내부 집기 및 냉난방기는 제외됩니다\n• 건물내 주차 5대 및 선착순 주차, 주변에 주차할 곳 많습니다",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a483558c7b1264ecebf207537ebb0dc19dc225c5/images/post_img_1797899073965_rfdj_1794826812.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@2b5ccf67f0bbdb9430112a4aa1949ee85a9e7f20/images/post_img_1797899075864_llnh_1794826812_1.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@21dba383ea21d0f2a382b1129df72c039e9b6c76/images/post_img_1797899077357_mmp3_1794826812_2.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@2c5743673a85edfea1f6f43d31d2d9055d0a22bf/images/post_img_1797899078883_qmfx_1794826812_3.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c6d50aa5bec0669e84ae9e7200e01d16acdba19e/images/post_img_1797899080648_unc4_1794826812_4.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ce9131de7f66db87ce1a86d6f0d1d02211bd8787/images/post_img_1797899082291_tgpb_1794826812_5.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@dc8da4be1a1b966bbd0a75ebe4e483aa1b48464d/images/post_img_1797899083792_xznb_1794826812_6.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@03c871d894b36e179f9b0f544935983629c13c6f/images/post_img_1797899085826_gr3x_1794826812_7.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ff64d7c2ef2fd7ec576d4917482822381dbf8fac/images/post_img_1797899087292_4fa9_1794826812_8.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@dd56aeefed912bb968de1b0816664fa3c044be8e/images/post_img_1797899088865_yp2h_1794826813.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@0ecf39bd6b25a6ba04df82d7e1d7afc4c4eb599c/images/post_img_1797899090364_ffcc_1794826813_1.jpg"
+          ],
+          "officialDocs": [],
+          "coordinates": [
+            35.86353927968325,
+            128.64160627126697
+          ],
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 만촌동 · 만촌역 인근 · 지상 3층 · 공급 149.83㎡(45평)",
+            "axis1": "지하철 접근: 2호선 만촌역(출구 기준 약 530m · 도보 약 7분), 2호선 수성구청역(출구 기준 약 700m · 도보 약 9분). 인접 도로·노선: 달구벌대로·청호로, 대구도시철도 2호선 만촌역·수성구청역 라인. 건물 설비·입지: 주차 5대 · 승강기 1대 · 대로변/코너 입지.",
+            "axis2": "소재 권역: 대구 수성구 만촌동. 만촌네거리~수성구청역 달구벌대로변 학원·의료·업무 밀집 축, 만촌역 주상복합 및 수성구 핵심 학군(오성·경신·혜화·대륜 등) 주거 배후가 형성되어 있습니다.",
+            "axis3": "보증금 3,000만원 / 월세 120만원(부가세 별도 · 공급 평당 약 2.7만원) · 권리금 무권리. 규모·층수: 공급 149.83㎡(약 45평) · 지상 3층 (총 지하 1층~지상4층). 건축물 현황: 사용승인 2020.03.30 · 방향 남향(건물 1층 주출입구 기준). 공용관리비: 없음(0원). 확인 스펙: 외부화장실 · 냉난방기 있음 · 인테리어 완비 · 즉시입주 가능.",
+            "axis4": "지상 3층 · 공급 149.83㎡(약 45평) 저층 호실 기준: 의원·미용실·에스테틱, 일반 사무실, 예약제 전문매장 등 2~3층 간판 가시성과 목적 방문을 활용하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          },
+          "detailConditions": {
+            "enabled": false,
+            "expanded": false,
+            "userUnchecked": false,
+            "fields": {
+              "buildingOverview": {
+                "enabled": true,
+                "value": ""
+              },
+              "areaDetail": {
+                "enabled": true,
+                "value": ""
+              },
+              "floorRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "disabledRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "completionDate": {
+                "enabled": true,
+                "value": ""
+              },
+              "prevBusiness": {
+                "enabled": true,
+                "value": ""
+              },
+              "interiorState": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingSelfCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingMechCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingStaff": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingHours": {
+                "enabled": true,
+                "value": ""
+              },
+              "tenantFreeParking": {
+                "enabled": true,
+                "value": ""
+              },
+              "visitorParkingPolicy": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageAllowed": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageLocation": {
+                "enabled": true,
+                "value": ""
+              },
+              "ceilingHeight": {
+                "enabled": true,
+                "value": ""
+              },
+              "powerCapacity": {
+                "enabled": true,
+                "value": ""
+              },
+              "hvacSystem": {
+                "enabled": true,
+                "value": ""
+              },
+              "waterGasInfra": {
+                "enabled": true,
+                "value": ""
+              },
+              "moveInRentFree": {
+                "enabled": true,
+                "value": ""
+              },
+              "restorationScope": {
+                "enabled": true,
+                "value": ""
+              }
+            },
+            "customRows": []
+          }
         }
       ]
     },
