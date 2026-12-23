@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798016642294,
+  "updatedAt": 1798016693818,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "블리비의원 추천 매물리스트",
       "createdAt": "2026. 12. 23",
-      "updatedAt": 1798016641919,
+      "updatedAt": 1798016693490,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -518,7 +518,7 @@
               },
               "areaDetail": {
                 "enabled": true,
-                "value": ""
+                "value": "공급 약 171.91평 (568.3㎡)"
               },
               "floorRestroom": {
                 "enabled": true,
