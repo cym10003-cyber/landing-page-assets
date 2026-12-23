@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798015638279,
+  "updatedAt": 1798015760322,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "블리비의원 추천 매물리스트",
       "createdAt": "2026. 12. 23",
-      "updatedAt": 1798015630393,
+      "updatedAt": 1798015759933,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -108,9 +108,7 @@
       "showFireSafetyBrief": false,
       "showDetailConditions": true,
       "generalNote": "검토해보시고 궁금하신 점 있으시면 편하게 연락주세요.",
-      "attachedMemoIds": [
-        "memo_doc_rent"
-      ],
+      "attachedMemoIds": [],
       "customerPicks": [],
       "viewCount": 0,
       "lastViewedAt": "",
@@ -254,8 +252,8 @@
             "updatedAt": ""
           },
           "detailConditions": {
-            "enabled": false,
-            "expanded": false,
+            "enabled": true,
+            "expanded": true,
             "userUnchecked": false,
             "fields": {
               "buildingOverview": {
@@ -268,7 +266,7 @@
               },
               "floorRestroom": {
                 "enabled": true,
-                "value": ""
+                "value": "외부화장실 2개 (남자1개, 여자1개)"
               },
               "disabledRestroom": {
                 "enabled": true,
@@ -284,11 +282,11 @@
               },
               "interiorState": {
                 "enabled": true,
-                "value": ""
+                "value": "철거완료"
               },
               "parkingSelfCount": {
                 "enabled": true,
-                "value": ""
+                "value": "자주식 22대"
               },
               "parkingMechCount": {
                 "enabled": true,
@@ -312,11 +310,11 @@
               },
               "signageAllowed": {
                 "enabled": true,
-                "value": ""
+                "value": "가능"
               },
               "signageLocation": {
                 "enabled": true,
-                "value": ""
+                "value": "외부 유리장에 랩핑(시트지) 가능"
               },
               "ceilingHeight": {
                 "enabled": true,
@@ -343,7 +341,50 @@
                 "value": ""
               }
             },
-            "customRows": []
+            "customRows": [
+              {
+                "id": "dc_p_medical_1798015716747_1",
+                "label": "베드용 승강기 · 무단차 접근",
+                "value": "",
+                "enabled": true
+              },
+              {
+                "id": "dc_p_medical_1798015716747_2",
+                "label": "건축물대장 용도 · 용도변경",
+                "value": "제1종근린생활시설(의원)",
+                "enabled": true
+              },
+              {
+                "id": "dc_p_medical_1798015716747_3",
+                "label": "정화조 용량 · 원인자부담금",
+                "value": "",
+                "enabled": true
+              },
+              {
+                "id": "dc_p_medical_1798015716747_4",
+                "label": "건물 내 타과 입주 현황(MD)",
+                "value": "",
+                "enabled": true
+              },
+              {
+                "id": "dc_p_medical_1798015716747_5",
+                "label": "바닥 하중 (CT·X-ray 장비)",
+                "value": "",
+                "enabled": true
+              },
+              {
+                "id": "dc_p_medical_1798015716747_6",
+                "label": "관리비 포함 항목 · 개별 계량기",
+                "value": "",
+                "enabled": true
+              },
+              {
+                "id": "dc_p_medical_1798015716747_7",
+                "label": "만차 시 인근 대체 주차장",
+                "value": "",
+                "enabled": true
+              }
+            ]
           },
           "_addressDirty": false,
           "_lastGeocodedAddr": "경상북도 경산시 정평동 255-120번지"
