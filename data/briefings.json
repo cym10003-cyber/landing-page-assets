@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798067442999,
+  "updatedAt": 1798067735531,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "블리비의원 추천 매물리스트",
       "createdAt": "2026. 12. 23",
-      "updatedAt": 1798067442526,
+      "updatedAt": 1798067735674,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -644,8 +644,8 @@
             "evacuationNote": ""
           },
           "floorRows": [],
-          "title": "무권리 신매역 초역세권 달구벌대로 주차 매우편리한 고정주차 12대 제공 수성구 노변동",
-          "address": "대구광역시 수성구 노변동",
+          "title": "수성구 노변동 고산빌딩 3층",
+          "address": "대구광역시 수성구 노변동 17번지",
           "currentFloor": "지상 3층",
           "totalFloor": "지하 1층~지상 5층",
           "floor": "지상 3층 / 총 지하 1층~지상 5층",
@@ -669,7 +669,7 @@
             "대로변/코너",
             "역세권"
           ],
-          "agentComment": "• 신매역 초역세권 달구벌대로 무권리 사무실 학원\n• 건축물대장상 주차는 15대이나 현황상 주차가 60대 정도로 주차 매우 편리합니다.\n• 건물 뒤에 대형 자주식 주차장이 있습니다.",
+          "agentComment": "• 신매역 초역세권 달구벌대로 무권리 사무실 학원\n• 건축물대장상 주차는 15대이나 현황상 주차가 60대 정도로 주차 매우 편리합니다.\n• 건물 뒤에 대형 자주식 주차장이 있습니다.\n• 학원인테리어가 되어 있으며 철거해드립니다. \n• 제2종근린생활시설(학원)이며 용도변경이 필요합니다. 1층 출입구 턱이 있고 장애인화장실은 없습니다.",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794292170884_6yxj_KakaoTalk_20261110_141556662_22.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794292172261_qtf6_KakaoTalk_20261110_141556662_23.jpg",
@@ -679,15 +679,30 @@
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794292179129_z13b_KakaoTalk_20261110_151249711_04.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794292187487_rrgv_KakaoTalk_20261110_151249711_01.jpg"
           ],
-          "officialDocs": [],
+          "officialDocs": [
+            {
+              "id": "doc_1798067699444_t76r",
+              "docType": "건축물대장",
+              "fileName": "노변동 17.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@32911443b7209e466a78c228405a71a8722a03b2/docs/official_pdf_1798067689549_08f3.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@1a55a65ddc188b7665152511ec98a6d7e21895f2/images/post_img_1798067691994_suaq_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@2f43caa19d5fde51806f315f73cdb6c12169a27c/images/post_img_1798067693655_pwn2_page_2.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c30e125bd1ed47b6c6842905a5f4678118c9229e/images/post_img_1798067695349_gwr4_page_3.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@27ea72ab5c6bef00ae052f9f2d09de677b2a0055/images/post_img_1798067697194_4wag_page_4.png"
+              ],
+              "pageCount": 4,
+              "uploadedAt": 1798067699444
+            }
+          ],
           "coordinates": [
-            35.84113394732438,
-            128.7025433778763
+            35.841546289549,
+            128.702443274065
           ],
           "districtReport": {
-            "enabled": true,
+            "enabled": false,
             "zone": "수성구 노변동 · 신매역 도보 3분 · 지상 3층 · 공급 430.61㎡(130.25평)",
-            "axis1": "지하철 접근: 2호선 신매역(직선 약 220m · 도보 약 3분, 초역세권). 인접 도로: 달구벌대로·유니버시아드로. 건물 설비·입지: 주차 15대 (현황상 주차 60대 정도 가능) · 승강기 1대 · 대로변/코너 입지.",
+            "axis1": "지하철 접근: 2호선 신매역(직선 약 240m · 도보 약 3분, 초역세권). 인접 도로: 달구벌대로·유니버시아드로. 건물 설비·입지: 주차 15대 (현황상 주차 60대 정도 가능) · 승강기 1대 · 대로변/코너 입지.",
             "axis2": "소재 권역: 대구 수성구 노변동. 노변지구 아파트 주거 단지, 대구스타디움 및 수성알파시티 업무지구가 인접해 있습니다.",
             "axis3": "보증금 1억원 / 월세 510만원(부가세 별도 · 공급 평당 약 3.9만원) · 권리금 무권리. 규모·층수: 공급 430.61㎡(약 130.25평) · 지상 3층 (총 지하 1층~지상 5층). 건축물 현황: 주용도/구조 제2종근린생활시설(학원) · 사용승인 1995.09.30 · 방향 북향(주출입구 기준). 공용관리비: 월 90만원(부가세 별도 · 월세+관리비 월 600만원). 확인 스펙: 내부화장실 · 인테리어 완비 · 즉시입주 가능.",
             "axis4": "건축물대장 주용도(제2종근린생활시설(학원)) 확인 기준 · 지상 3층 · 공급 430.61㎡(약 130.25평) 중대형 저층 호실 기준: 중대형 학원·관리형 독서실·교육센터, 병의원·클리닉, 필라테스·피트니스, 법인 사무실, 중대형 전문음식점 등 간판 노출과 계단·승강기 접근을 병행하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
@@ -719,8 +734,8 @@
             "updatedAt": ""
           },
           "detailConditions": {
-            "enabled": false,
-            "expanded": false,
+            "enabled": true,
+            "expanded": true,
             "userUnchecked": false,
             "fields": {
               "buildingOverview": {
@@ -809,7 +824,9 @@
               }
             },
             "customRows": []
-          }
+          },
+          "_addressDirty": false,
+          "_lastGeocodedAddr": "대구광역시 수성구 노변동 17번지"
         }
       ]
     },
