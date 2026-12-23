@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798015634993,
+  "updatedAt": 1798015638279,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "블리비의원 추천 매물리스트",
       "createdAt": "2026. 12. 23",
-      "updatedAt": 1798015632852,
+      "updatedAt": 1798015630393,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -108,7 +108,9 @@
       "showFireSafetyBrief": false,
       "showDetailConditions": true,
       "generalNote": "검토해보시고 궁금하신 점 있으시면 편하게 연락주세요.",
-      "attachedMemoIds": [],
+      "attachedMemoIds": [
+        "memo_doc_rent"
+      ],
       "customerPicks": [],
       "viewCount": 0,
       "lastViewedAt": "",
@@ -252,8 +254,8 @@
             "updatedAt": ""
           },
           "detailConditions": {
-            "enabled": true,
-            "expanded": true,
+            "enabled": false,
+            "expanded": false,
             "userUnchecked": false,
             "fields": {
               "buildingOverview": {
