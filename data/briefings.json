@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798032269335,
+  "updatedAt": 1798067442999,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "블리비의원 추천 매물리스트",
       "createdAt": "2026. 12. 23",
-      "updatedAt": 1798016763136,
+      "updatedAt": 1798067442526,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -226,13 +226,13 @@
             }
           ],
           "coordinates": [
-            35.834429676567,
-            128.730537318033
+            35.8343150001619,
+            128.73058855533603
           ],
           "districtReport": {
             "enabled": false,
-            "zone": "경산시 정평동 · 임당역 인근 · 지상 4층 · 공급 391.88㎡(118.54평)",
-            "axis1": "지하철 접근: 2호선 임당역(출구 기준 약 480m · 도보 약 6분), 2호선 정평역(출구 기준 약 550m · 도보 약 7분). 인접 도로·노선: 대학로·달구벌대로, 2호선 정평역 라인. 건물 설비·입지: 주차 22대 · 승강기 1대 · 대로변/코너 입지.",
+            "zone": "경산시 정평동 · 정평역 도보 2분 · 지상 4층 · 공급 391.88㎡(118.54평)",
+            "axis1": "지하철 접근: 2호선 정평역(직선 약 110m · 도보 약 2분, 초역세권). 인접 도로: 대학로(달구벌대로 연장축). 건물 설비·입지: 주차 22대 · 승강기 1대 · 대로변/코너 입지.",
             "axis2": "소재 권역: 경북 경산시 정평동. 정평역 역세권 주거 단지 및 남천 수변·근린 상권이 인접해 있습니다.",
             "axis3": "보증금 1억원 / 월세 630만원(부가세 별도 · 공급 평당 약 5.3만원) · 권리금 무권리. 규모·층수: 공급 391.88㎡(약 118.54평) · 지상 4층 (총 지하 1층~지상 5층). 건축물 현황: 주용도/구조 제1종근린생활시설(의원) · 사용승인 2017.05.24 · 방향 남향(주출입구 기준). 공용관리비: 월 72만원(월세+관리비 월 702만원). 확인 스펙: 외부화장실 · 즉시입주 가능.",
             "axis4": "건축물대장 주용도(제1종근린생활시설(의원)) 확인 기준 · 지상 4층 · 공급 391.88㎡(약 118.54평) 대형 중층 호실 기준: 중대형 병의원·전문 클리닉·검진센터, 대형 학원·관리형 독서실·교육센터, 법인 본사·지사, 금융·보험·컨설팅 오피스 등 승강기 접근성과 층별 독립성을 활용하는 목적방문·업무 시설에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
@@ -432,14 +432,14 @@
           "floorRows": [],
           "title": "정평동 SY빌딩 2층",
           "address": "경상북도 경산시 정평동 255-120번지",
-          "currentFloor": "지상 2층",
+          "currentFloor": "지상 4층",
           "totalFloor": "지하 1층~지상 5층",
-          "floor": "지상 2층 / 총 지하 1층~지상 5층",
-          "area": "공급 약 171.91평 (568.3㎡)",
-          "deposit": 20000,
-          "rent": 1100,
+          "floor": "지상 4층 / 총 지하 1층~지상 5층",
+          "area": "공급 약 118.54평 (391.88㎡)",
+          "deposit": 10000,
+          "rent": 630,
           "rentVat": true,
-          "managementFee": 103,
+          "managementFee": 72,
           "maintVat": false,
           "individualManagementFee": "실비정산",
           "premium": 0,
@@ -483,16 +483,16 @@
             }
           ],
           "coordinates": [
-            35.834429676567,
-            128.730537318033
+            35.8343150001619,
+            128.73058855533603
           ],
           "districtReport": {
             "enabled": false,
-            "zone": "경산시 정평동 · 임당역 인근 · 지상 2층 · 공급 391.88㎡(118.54평)",
-            "axis1": "지하철 접근: 2호선 임당역(출구 기준 약 480m · 도보 약 6분), 2호선 정평역(출구 기준 약 550m · 도보 약 7분). 인접 도로·노선: 대학로·달구벌대로, 2호선 정평역 라인. 건물 설비·입지: 주차 22대 · 승강기 1대 · 대로변/코너 입지.",
+            "zone": "경산시 정평동 · 정평역 도보 2분 · 지상 4층 · 공급 391.88㎡(118.54평)",
+            "axis1": "지하철 접근: 2호선 정평역(직선 약 110m · 도보 약 2분, 초역세권). 인접 도로: 대학로(달구벌대로 연장축). 건물 설비·입지: 주차 22대 · 승강기 1대 · 대로변/코너 입지.",
             "axis2": "소재 권역: 경북 경산시 정평동. 정평역 역세권 주거 단지 및 남천 수변·근린 상권이 인접해 있습니다.",
-            "axis3": "보증금 2억원 / 월세 1,100만원(부가세 별도 · 공급 평당 약 9.3만원) · 권리금 무권리. 규모·층수: 공급 391.88㎡(약 118.54평) · 지상 2층 (총 지하 1층~지상 5층). 건축물 현황: 주용도/구조 제2종근린생활시설(금융업소), 제1종근린생활시설(의원) · 사용승인 2017.05.24 · 방향 남향(주출입구 기준). 공용관리비: 월 103만원(월세+관리비 월 1,203만원). 확인 스펙: 외부화장실 · 즉시입주 가능.",
-            "axis4": "건축물대장 주용도(제2종근린생활시설(금융업소), 제1종근린생활시설(의원)) 확인 기준 · 지상 2층 · 공급 391.88㎡(약 118.54평) 중대형 저층 호실 기준: 병의원·치과·한의원·전문 클리닉, 학원·교육시설, 필라테스·피트니스, 법인 사무실, 중대형 전문음식점 등 간판 노출과 계단·승강기 접근을 병행하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "axis3": "보증금 1억원 / 월세 630만원(부가세 별도 · 공급 평당 약 5.3만원) · 권리금 무권리. 규모·층수: 공급 391.88㎡(약 118.54평) · 지상 4층 (총 지하 1층~지상 5층). 건축물 현황: 주용도/구조 제2종근린생활시설(금융업소), 제1종근린생활시설(의원) · 사용승인 2017.05.24 · 방향 남향(주출입구 기준). 공용관리비: 월 72만원(월세+관리비 월 702만원). 확인 스펙: 외부화장실 · 즉시입주 가능.",
+            "axis4": "건축물대장 주용도(제2종근린생활시설(금융업소), 제1종근린생활시설(의원)) 확인 기준 · 지상 4층 · 공급 391.88㎡(약 118.54평) 대형 중층 호실 기준: 중대형 병의원·전문 클리닉·검진센터, 대형 학원·관리형 독서실·교육센터, 법인 본사·지사, 금융·보험·컨설팅 오피스 등 승강기 접근성과 층별 독립성을 활용하는 목적방문·업무 시설에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
           },
           "realTradeBrief": {
@@ -614,6 +614,202 @@
           },
           "_addressDirty": false,
           "_lastGeocodedAddr": "경상북도 경산시 정평동 255-120번지"
+        },
+        {
+          "itemId": "item_1798067442467_yu6m",
+          "postId": "1794292303569",
+          "propNo": "1790",
+          "tradeType": "rent",
+          "isBuilding": false,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "약 130.25평 (430.61㎡)",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "제2종근린생활시설(학원)",
+            "approvalDate": "1995.09.30",
+            "parkingInfo": "15대 (현황상 주차 60대 정도 가능)",
+            "elevatorInfo": "1대",
+            "officialLandPrice": "",
+            "direction": "북향",
+            "directionBase": "건물 1층 주출입구 기준",
+            "rooms": "해당사항없음",
+            "bathrooms": "2개 (내부화장실)",
+            "moveInDate": "즉시 입주 (협의 가능)",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "title": "무권리 신매역 초역세권 달구벌대로 주차 매우편리한 고정주차 12대 제공 수성구 노변동",
+          "address": "대구광역시 수성구 노변동",
+          "currentFloor": "지상 3층",
+          "totalFloor": "지하 1층~지상 5층",
+          "floor": "지상 3층 / 총 지하 1층~지상 5층",
+          "area": "공급 약 130.25평 (430.61㎡)",
+          "deposit": 10000,
+          "rent": 510,
+          "rentVat": true,
+          "managementFee": 90,
+          "maintVat": true,
+          "individualManagementFee": "실비정산",
+          "premium": 0,
+          "premiumText": "무권리",
+          "salePrice": 0,
+          "badges": [
+            "주차 편함",
+            "엘리베이터 유",
+            "내부화장실",
+            "무권리",
+            "인테리어 완비",
+            "즉시입주 가능",
+            "대로변/코너",
+            "역세권"
+          ],
+          "agentComment": "• 신매역 초역세권 달구벌대로 무권리 사무실 학원\n• 건축물대장상 주차는 15대이나 현황상 주차가 60대 정도로 주차 매우 편리합니다.\n• 건물 뒤에 대형 자주식 주차장이 있습니다.",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794292170884_6yxj_KakaoTalk_20261110_141556662_22.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794292172261_qtf6_KakaoTalk_20261110_141556662_23.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794292174124_ujq9_KakaoTalk_20261110_141556662_24.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794292175540_2lt0_KakaoTalk_20261110_141556662_25.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794292177528_jm6v_KakaoTalk_20261110_151249711.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794292179129_z13b_KakaoTalk_20261110_151249711_04.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794292187487_rrgv_KakaoTalk_20261110_151249711_01.jpg"
+          ],
+          "officialDocs": [],
+          "coordinates": [
+            35.84113394732438,
+            128.7025433778763
+          ],
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 노변동 · 신매역 도보 3분 · 지상 3층 · 공급 430.61㎡(130.25평)",
+            "axis1": "지하철 접근: 2호선 신매역(직선 약 220m · 도보 약 3분, 초역세권). 인접 도로: 달구벌대로·유니버시아드로. 건물 설비·입지: 주차 15대 (현황상 주차 60대 정도 가능) · 승강기 1대 · 대로변/코너 입지.",
+            "axis2": "소재 권역: 대구 수성구 노변동. 노변지구 아파트 주거 단지, 대구스타디움 및 수성알파시티 업무지구가 인접해 있습니다.",
+            "axis3": "보증금 1억원 / 월세 510만원(부가세 별도 · 공급 평당 약 3.9만원) · 권리금 무권리. 규모·층수: 공급 430.61㎡(약 130.25평) · 지상 3층 (총 지하 1층~지상 5층). 건축물 현황: 주용도/구조 제2종근린생활시설(학원) · 사용승인 1995.09.30 · 방향 북향(주출입구 기준). 공용관리비: 월 90만원(부가세 별도 · 월세+관리비 월 600만원). 확인 스펙: 내부화장실 · 인테리어 완비 · 즉시입주 가능.",
+            "axis4": "건축물대장 주용도(제2종근린생활시설(학원)) 확인 기준 · 지상 3층 · 공급 430.61㎡(약 130.25평) 중대형 저층 호실 기준: 중대형 학원·관리형 독서실·교육센터, 병의원·클리닉, 필라테스·피트니스, 법인 사무실, 중대형 전문음식점 등 간판 노출과 계단·승강기 접근을 병행하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          },
+          "detailConditions": {
+            "enabled": false,
+            "expanded": false,
+            "userUnchecked": false,
+            "fields": {
+              "buildingOverview": {
+                "enabled": true,
+                "value": ""
+              },
+              "areaDetail": {
+                "enabled": true,
+                "value": ""
+              },
+              "floorRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "disabledRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "completionDate": {
+                "enabled": true,
+                "value": ""
+              },
+              "prevBusiness": {
+                "enabled": true,
+                "value": ""
+              },
+              "interiorState": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingSelfCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingMechCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingStaff": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingHours": {
+                "enabled": true,
+                "value": ""
+              },
+              "tenantFreeParking": {
+                "enabled": true,
+                "value": ""
+              },
+              "visitorParkingPolicy": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageAllowed": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageLocation": {
+                "enabled": true,
+                "value": ""
+              },
+              "ceilingHeight": {
+                "enabled": true,
+                "value": ""
+              },
+              "powerCapacity": {
+                "enabled": true,
+                "value": ""
+              },
+              "hvacSystem": {
+                "enabled": true,
+                "value": ""
+              },
+              "waterGasInfra": {
+                "enabled": true,
+                "value": ""
+              },
+              "moveInRentFree": {
+                "enabled": true,
+                "value": ""
+              },
+              "restorationScope": {
+                "enabled": true,
+                "value": ""
+              }
+            },
+            "customRows": []
+          }
         }
       ]
     },
