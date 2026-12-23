@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 11467,
-  "todayPageviews": 64,
+  "totalPageviews": 11468,
+  "todayPageviews": 65,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -4244,10 +4244,10 @@
     },
     "2026-12-23": {
       "date": "2026-12-23",
-      "count": 64,
-      "uniqueCount": 24,
+      "count": 65,
+      "uniqueCount": 25,
       "referrers": {
-        "네이버 검색 (Search)": 16,
+        "네이버 검색 (Search)": 17,
         "직접 접속 / 카카오톡 링크": 18,
         "네이버 블로그 (Blog)": 2
       },
@@ -8204,7 +8204,7 @@
     }
   },
   "todayDate": "2026-12-23",
-  "todayUniqueVisitors": 24,
+  "todayUniqueVisitors": 25,
   "inquiries": {
     "call": 7,
     "kakao": 1,
