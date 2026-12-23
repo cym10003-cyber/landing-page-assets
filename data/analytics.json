@@ -4289,10 +4289,10 @@
         "네이버 검색||1790834873110": 1
       },
       "inquiries": {
-        "call": 0,
+        "call": 1,
         "kakao": 0,
         "callback": 1,
-        "total": 1
+        "total": 2
       }
     }
   },
@@ -8206,11 +8206,11 @@
   "todayDate": "2026-12-23",
   "todayUniqueVisitors": 24,
   "inquiries": {
-    "call": 5,
+    "call": 6,
     "kakao": 1,
     "sms": 0,
     "callback": 5,
-    "total": 11
+    "total": 12
   },
   "postInquiries": {
     "1793769183620": {
@@ -8252,9 +8252,28 @@
       "title": "대구사무실임대 수성구 범어동 법원 건너편 인테리어완비 시설완비 전망 좋은 변호사사무실 매물번호:1823",
       "propNumber": "1823",
       "lastAt": 1797654233396
+    },
+    "mobile_card": {
+      "call": 1,
+      "kakao": 0,
+      "sms": 0,
+      "callback": 0,
+      "total": 1,
+      "title": "최가네부동산 모바일 명함",
+      "propNumber": "CARD",
+      "lastAt": 1798025567942
     }
   },
   "recentInquiries": [
+    {
+      "channel": "call",
+      "postId": "mobile_card",
+      "propNumber": "CARD",
+      "title": "최가네부동산 모바일 명함",
+      "device": "desktop",
+      "timestamp": 1798025567942,
+      "date": "2026. 12. 23. 오후 8:32:47"
+    },
     {
       "channel": "callback",
       "postId": "general",
