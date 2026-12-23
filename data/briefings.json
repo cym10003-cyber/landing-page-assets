@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798016763469,
+  "updatedAt": 1798016899422,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -110,11 +110,18 @@
       "generalNote": "검토해보시고 궁금하신 점 있으시면 편하게 연락주세요.",
       "attachedMemoIds": [],
       "customerPicks": [],
-      "viewCount": 0,
-      "lastViewedAt": "",
-      "lastViewedTs": 0,
-      "lastViewDevice": "",
-      "viewHistory": [],
+      "viewCount": 1,
+      "lastViewedAt": "12. 23. 18:08",
+      "lastViewedTs": 1798016899422,
+      "lastViewDevice": "카톡(모바일)",
+      "viewHistory": [
+        {
+          "at": "12. 23. 18:08",
+          "ts": 1798016899422,
+          "device": "카톡(모바일)",
+          "staySec": 0
+        }
+      ],
       "totalStaySec": 0,
       "maxStaySec": 0,
       "pdfCount": 0,
@@ -122,7 +129,7 @@
       "mapClickCount": 0,
       "favCount": 0,
       "lastEngagedTs": 0,
-      "lastNotifyTs": 0,
+      "lastNotifyTs": 1798016899422,
       "notifyOnView": true,
       "items": [
         {
