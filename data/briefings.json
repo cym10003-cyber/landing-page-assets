@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797925031282,
+  "updatedAt": 1798015214685,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -86,6 +86,255 @@
     }
   ],
   "briefings": [
+    {
+      "id": "br_mxzvrdx8",
+      "customerName": "블리비의원",
+      "customerPhone": "",
+      "title": "블리비의원 추천 매물리스트",
+      "createdAt": "2026. 12. 23",
+      "updatedAt": 1798015214009,
+      "expiresAt": "",
+      "blindAddress": false,
+      "showComparisonTable": true,
+      "showMonthlyCost": true,
+      "includeVat": true,
+      "includeMaintVat": false,
+      "showYield": false,
+      "showMap": true,
+      "showDistrictReport": true,
+      "showSimulator": false,
+      "showRealTradeBrief": false,
+      "showCommercialBrief": false,
+      "showFireSafetyBrief": false,
+      "showDetailConditions": true,
+      "generalNote": "검토해보시고 궁금하신 점 있으시면 편하게 연락주세요.",
+      "attachedMemoIds": [
+        "memo_doc_rent",
+        "memo_special_terms_rent"
+      ],
+      "customerPicks": [],
+      "viewCount": 0,
+      "lastViewedAt": "",
+      "lastViewedTs": 0,
+      "lastViewDevice": "",
+      "viewHistory": [],
+      "totalStaySec": 0,
+      "maxStaySec": 0,
+      "pdfCount": 0,
+      "callCount": 0,
+      "mapClickCount": 0,
+      "favCount": 0,
+      "lastEngagedTs": 0,
+      "lastNotifyTs": 0,
+      "notifyOnView": true,
+      "items": [
+        {
+          "itemId": "item_1798015213981_qaie",
+          "postId": "1788145807226",
+          "propNo": "1687",
+          "tradeType": "rent",
+          "isBuilding": false,
+          "buildingSpec": {
+            "exclusiveArea": "",
+            "supplyArea": "약 118.54평 (391.88㎡)",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "근린생활시설(의원), (건축물 대장상 1종, 2종 구분이 없음)",
+            "approvalDate": "2017.05.24",
+            "parkingInfo": "22대",
+            "elevatorInfo": "1대",
+            "officialLandPrice": "",
+            "direction": "남향",
+            "directionBase": "건물 1층 주출입구 기준",
+            "rooms": "해당사항없음",
+            "bathrooms": "4개(외부화장실 2개, 원장실 1개, 내시경실 1개)",
+            "moveInDate": "즉시 입주 (협의 가능)",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "title": "병의원 임대 경산 정평동 무권리 달구벌대로 상가임대",
+          "address": "경상북도 경산시 정평동",
+          "currentFloor": "지상 4층",
+          "totalFloor": "지하 1층~지상 5층",
+          "floor": "지상 4층 / 총 지하 1층~지상 5층",
+          "area": "공급 약 118.54평 (391.88㎡)",
+          "deposit": 10000,
+          "rent": 630,
+          "rentVat": true,
+          "managementFee": 72,
+          "maintVat": false,
+          "individualManagementFee": "실비정산",
+          "premium": 0,
+          "premiumText": "무권리",
+          "salePrice": 0,
+          "badges": [
+            "주차 편함",
+            "엘리베이터 유",
+            "외부화장실",
+            "무권리",
+            "인테리어 완비",
+            "룸/칸막이 완비",
+            "즉시입주 가능",
+            "대로변/코너",
+            "역세권"
+          ],
+          "agentComment": "• 경산시 정평동, 정평역 초역세권 달구벌대로\n• 무권리 병의원, 의원인테리어가 되어 있으며, 철거를 원할 시 철거해드림\n• 주차 22대, 고정주차 1대, 고객주차 무료,",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788162167152_8b9d_KakaoTalk_20260831_155923744_06.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788162168579_n6k6_KakaoTalk_20260831_155923744_07.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788162170435_c5af_KakaoTalk_20260831_155923744_09.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788162172104_rg3b_KakaoTalk_20260831_155923744_11.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788162173965_xr47_KakaoTalk_20260831_155923744_14.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788162175730_1syl_KakaoTalk_20260831_155923744_16.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788162177523_d7ua_KakaoTalk_20260831_155923744_19.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788162179571_m91x_KakaoTalk_20260831_155923744_21.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788162181323_cpay_KakaoTalk_20260831_155923744_22.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788162206449_pvw4_KakaoTalk_20260831_155934316.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788162208238_2kwq_KakaoTalk_20260831_155934316_02.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788162209804_a135_KakaoTalk_20260831_155934316_03.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788162211626_286s_KakaoTalk_20260831_155934316_05.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788162213124_7gaj_KakaoTalk_20260831_155934316_07.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788162215121_e9c6_KakaoTalk_20260831_155934316_08.jpg"
+          ],
+          "officialDocs": [],
+          "coordinates": [
+            35.8343150001619,
+            128.73058855533603
+          ],
+          "districtReport": {
+            "enabled": true,
+            "zone": "경산시 정평동 · 임당역 인근 · 지상 4층 · 공급 391.88㎡(118.54평)",
+            "axis1": "지하철 접근: 2호선 임당역(출구 기준 약 470m · 도보 약 6분), 2호선 정평역(출구 기준 약 560m · 도보 약 7분). 인접 도로·노선: 대학로·달구벌대로, 2호선 정평역 라인. 건물 설비·입지: 주차 22대 · 승강기 1대 · 대로변/코너 입지.",
+            "axis2": "소재 권역: 경북 경산시 정평동. 정평역 역세권 주거 단지 및 남천 수변·근린 상권이 인접해 있습니다.",
+            "axis3": "보증금 1억원 / 월세 630만원(부가세 별도 · 공급 평당 약 5.3만원) · 권리금 무권리. 규모·층수: 공급 391.88㎡(약 118.54평) · 지상 4층 (총 지하 1층~지상 5층). 건축물 현황: 주용도/구조 근린생활시설(의원), (건축물 대장상 1종, 2종 구분이 없음) · 사용승인 2017.05.24 · 방향 남향(주출입구 기준). 공용관리비: 월 72만원(월세+관리비 월 702만원). 확인 스펙: 외부화장실 · 인테리어 완비 · 룸/칸막이 완비 · 즉시입주 가능.",
+            "axis4": "건축물대장 주용도(근린생활시설(의원), (건축물 대장상 1종, 2종 구분이 없음)) 확인 기준 · 지상 4층 · 공급 391.88㎡(약 118.54평) 대형 중층 호실 기준: 중대형 병의원·전문 클리닉·검진센터, 대형 학원·관리형 독서실·교육센터, 법인 본사·지사, 금융·보험·컨설팅 오피스 등 승강기 접근성과 층별 독립성을 활용하는 목적방문·업무 시설에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          },
+          "detailConditions": {
+            "enabled": false,
+            "expanded": false,
+            "userUnchecked": false,
+            "fields": {
+              "buildingOverview": {
+                "enabled": true,
+                "value": ""
+              },
+              "areaDetail": {
+                "enabled": true,
+                "value": ""
+              },
+              "floorRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "disabledRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "completionDate": {
+                "enabled": true,
+                "value": ""
+              },
+              "prevBusiness": {
+                "enabled": true,
+                "value": ""
+              },
+              "interiorState": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingSelfCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingMechCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingStaff": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingHours": {
+                "enabled": true,
+                "value": ""
+              },
+              "tenantFreeParking": {
+                "enabled": true,
+                "value": ""
+              },
+              "visitorParkingPolicy": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageAllowed": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageLocation": {
+                "enabled": true,
+                "value": ""
+              },
+              "ceilingHeight": {
+                "enabled": true,
+                "value": ""
+              },
+              "powerCapacity": {
+                "enabled": true,
+                "value": ""
+              },
+              "hvacSystem": {
+                "enabled": true,
+                "value": ""
+              },
+              "waterGasInfra": {
+                "enabled": true,
+                "value": ""
+              },
+              "moveInRentFree": {
+                "enabled": true,
+                "value": ""
+              },
+              "restorationScope": {
+                "enabled": true,
+                "value": ""
+              }
+            },
+            "customRows": []
+          }
+        }
+      ]
+    },
     {
       "id": "br_mxwxr5u6",
       "customerName": "메트라이프",
@@ -553,13 +802,17 @@
             "landCategory": "",
             "roadAccess": "",
             "bcrFar": "",
-            "mainUseStructure": "",
+            "mainUseStructure": "제1종근린생활시설(의원)",
             "approvalDate": "1996.12.27",
             "parkingInfo": "44대",
             "elevatorInfo": "1대",
             "officialLandPrice": "",
             "direction": "서향(건물 1층 주출입구 기준)",
-            "evacuationNote": ""
+            "evacuationNote": "",
+            "directionBase": "건물 1층 주출입구 기준",
+            "rooms": "해당사항없음",
+            "bathrooms": "2개 (내부화장실)",
+            "moveInDate": "즉시 입주 (협의 가능)"
           },
           "floorRows": [],
           "title": "신천동 MD빌딩",
@@ -748,7 +1001,8 @@
             "customRows": []
           },
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 동구 신천동 383-4번지"
+          "_lastGeocodedAddr": "대구광역시 동구 신천동 383-4번지",
+          "individualManagementFee": "실비정산"
         },
         {
           "itemId": "item_1797843169393_kxgm",
@@ -766,13 +1020,17 @@
             "landCategory": "",
             "roadAccess": "",
             "bcrFar": "",
-            "mainUseStructure": "",
+            "mainUseStructure": "제1종근린생활시설(의원)",
             "approvalDate": "2018.03.27",
             "parkingInfo": "100대 (건축물대장상 100대이나 실제150대 정도)",
             "elevatorInfo": "3대",
             "officialLandPrice": "",
             "direction": "북향(건물 1층 주출입구 기준)",
-            "evacuationNote": ""
+            "evacuationNote": "",
+            "directionBase": "건물 1층 주출입구 기준",
+            "rooms": "해당사항없음",
+            "bathrooms": "2개",
+            "moveInDate": "즉시 입주(협의 가능)"
           },
           "floorRows": [],
           "title": "범어영타워 5층",
@@ -949,7 +1207,8 @@
             "customRows": []
           },
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 수성구 수성동3가 5-1번지"
+          "_lastGeocodedAddr": "대구광역시 수성구 수성동3가 5-1번지",
+          "individualManagementFee": "실비정산"
         }
       ]
     },
@@ -1099,13 +1358,17 @@
             "landCategory": "",
             "roadAccess": "",
             "bcrFar": "",
-            "mainUseStructure": "",
+            "mainUseStructure": "근린생활시설(사무소), (건축물 대장상 1종, 2종 구분이 없음, 주용도에는 제2종근린생활시설로 기재됨)",
             "approvalDate": "2017.12.06",
             "parkingInfo": "6대",
             "elevatorInfo": "1대",
             "officialLandPrice": "",
             "direction": "북서향(건물 1층 주출입구 기준)",
-            "evacuationNote": ""
+            "evacuationNote": "",
+            "directionBase": "건물 1층 주출입구 기준",
+            "rooms": "해당사항없음",
+            "bathrooms": "2개 (외부화장실)",
+            "moveInDate": "즉시 입주(협의 가능)"
           },
           "floorRows": [],
           "title": "수성동1가 정훈빌딩",
@@ -1273,7 +1536,8 @@
             "customRows": []
           },
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 수성구 수성동1가 649-43번지"
+          "_lastGeocodedAddr": "대구광역시 수성구 수성동1가 649-43번지",
+          "individualManagementFee": "실비정산"
         },
         {
           "itemId": "item_1797820868771_5lwz",
@@ -1488,13 +1752,17 @@
             "landCategory": "",
             "roadAccess": "",
             "bcrFar": "",
-            "mainUseStructure": "",
+            "mainUseStructure": "제2종근린생활시설",
             "approvalDate": "2015.08.28",
             "parkingInfo": "1424대",
             "elevatorInfo": "1대",
             "officialLandPrice": "",
             "direction": "남향(건물 1층 주출입구 기준)",
-            "evacuationNote": ""
+            "evacuationNote": "",
+            "directionBase": "건물 1층 주출입구 기준",
+            "rooms": "해당사항없음",
+            "bathrooms": "2개 (외부화장실)",
+            "moveInDate": "즉시 입주 (협의 가능)"
           },
           "floorRows": [],
           "title": "수성롯데캐슬더퍼스트 상가 7동 3층",
@@ -1542,8 +1810,8 @@
           ],
           "officialDocs": [],
           "coordinates": [
-            35.855661875501,
-            128.609689971716
+            35.8550744344629,
+            128.60916763544083
           ],
           "districtReport": {
             "enabled": true,
@@ -1672,7 +1940,8 @@
             "customRows": []
           },
           "_lastGeocodedAddr": "대구광역시 수성구 수성동1가 819번지",
-          "_addressDirty": false
+          "_addressDirty": false,
+          "individualManagementFee": "실비정산"
         },
         {
           "itemId": "item_1797900816892_r8gz",
@@ -1690,13 +1959,17 @@
             "landCategory": "",
             "roadAccess": "",
             "bcrFar": "",
-            "mainUseStructure": "",
+            "mainUseStructure": "근린생활시설(의원), (건축물 대장상 1종, 2종 구분이 없음)",
             "approvalDate": "2018.08.14",
             "parkingInfo": "3대",
             "elevatorInfo": "1대",
             "officialLandPrice": "",
             "direction": "서향(건물 1층 주출입구 기준)",
-            "evacuationNote": ""
+            "evacuationNote": "",
+            "directionBase": "건물 1층 주출입구 기준",
+            "rooms": "해당사항없음",
+            "bathrooms": "1개 (내부화장실)",
+            "moveInDate": "즉시 입주 (협의 가능)"
           },
           "floorRows": [],
           "title": "황금동 희망로네거리 무권리 사무실 3층",
@@ -1741,8 +2014,8 @@
           ],
           "officialDocs": [],
           "coordinates": [
-            35.845745078216,
-            128.617111895521
+            35.845722504084144,
+            128.61687630414963
           ],
           "districtReport": {
             "enabled": true,
@@ -1871,7 +2144,8 @@
             "customRows": []
           },
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 수성구 황금동 813-1번지"
+          "_lastGeocodedAddr": "대구광역시 수성구 황금동 813-1번지",
+          "individualManagementFee": "실비정산"
         },
         {
           "itemId": "item_1797900822199_6dxa",
@@ -1889,13 +2163,17 @@
             "landCategory": "",
             "roadAccess": "",
             "bcrFar": "",
-            "mainUseStructure": "",
+            "mainUseStructure": "근린생활시설(의원), (건축물 대장상 1종, 2종 구분이 없음)",
             "approvalDate": "2017.10.19",
             "parkingInfo": "5대",
             "elevatorInfo": "1대",
             "officialLandPrice": "",
             "direction": "서향(건물 1층 주출입구 기준)",
-            "evacuationNote": ""
+            "evacuationNote": "",
+            "directionBase": "건물 1층 주출입구 기준",
+            "rooms": "해당사항없음",
+            "bathrooms": "2개 (외부화장실)",
+            "moveInDate": "즉시 입주 (협의 가능)"
           },
           "floorRows": [],
           "title": "JS빌딩 2층",
@@ -1944,8 +2222,8 @@
           ],
           "officialDocs": [],
           "coordinates": [
-            35.844206496069,
-            128.61725656717
+            35.84417402410069,
+            128.61686959862712
           ],
           "districtReport": {
             "enabled": true,
@@ -2074,7 +2352,8 @@
             "customRows": []
           },
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 수성구 황금동 815-3번지"
+          "_lastGeocodedAddr": "대구광역시 수성구 황금동 815-3번지",
+          "individualManagementFee": "실비정산"
         },
         {
           "itemId": "item_1797900653105_4bxi",
@@ -2092,13 +2371,17 @@
             "landCategory": "",
             "roadAccess": "",
             "bcrFar": "",
-            "mainUseStructure": "",
+            "mainUseStructure": "제1종근린생활시설(의원)",
             "approvalDate": "2020.03.30",
             "parkingInfo": "5대",
             "elevatorInfo": "1대",
             "officialLandPrice": "",
             "direction": "남향(건물 1층 주출입구 기준)",
-            "evacuationNote": ""
+            "evacuationNote": "",
+            "directionBase": "건물 1층 주출입구 기준",
+            "rooms": "해당사항없음",
+            "bathrooms": "2개 (외부화장실)",
+            "moveInDate": "즉시 입주(협의 가능)"
           },
           "floorRows": [],
           "title": "만촌동 에덴빌딩 3층",
@@ -2140,8 +2423,8 @@
           ],
           "officialDocs": [],
           "coordinates": [
-            35.863744586643,
-            128.641542628706
+            35.86353927968325,
+            128.64160627126697
           ],
           "districtReport": {
             "enabled": true,
@@ -2270,7 +2553,8 @@
             "customRows": []
           },
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 수성구 만촌동 960-8번지"
+          "_lastGeocodedAddr": "대구광역시 수성구 만촌동 960-8번지",
+          "individualManagementFee": "실비정산"
         },
         {
           "itemId": "item_1797901208436_7s56",
@@ -2288,13 +2572,17 @@
             "landCategory": "",
             "roadAccess": "",
             "bcrFar": "",
-            "mainUseStructure": "",
+            "mainUseStructure": "근린생활시설(사무소), (건축물 대장상 1종, 2종 구분이 없음)",
             "approvalDate": "2020.02.26",
             "parkingInfo": "4대",
             "elevatorInfo": "x (현황상 엘베가 있음)",
             "officialLandPrice": "",
             "direction": "동향(건물 1층 주출입구 기준)",
-            "evacuationNote": ""
+            "evacuationNote": "",
+            "directionBase": "건물 1층 주출입구 기준",
+            "rooms": "해당사항없음",
+            "bathrooms": "2개 (내부화장실)",
+            "moveInDate": "즉시 입주 (협의 가능)"
           },
           "floorRows": [],
           "title": "두산동 무권리 인테리어 완비 2층 사무실",
@@ -2341,8 +2629,8 @@
           ],
           "officialDocs": [],
           "coordinates": [
-            35.835993613971,
-            128.618158879046
+            35.83585888200106,
+            128.61804038286212
           ],
           "districtReport": {
             "enabled": true,
@@ -2471,7 +2759,8 @@
             "customRows": []
           },
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 수성구 두산동 65-5번지"
+          "_lastGeocodedAddr": "대구광역시 수성구 두산동 65-5번지",
+          "individualManagementFee": "실비정산"
         }
       ]
     },
@@ -2563,13 +2852,17 @@
             "landCategory": "",
             "roadAccess": "",
             "bcrFar": "",
-            "mainUseStructure": "",
+            "mainUseStructure": "근린생활시설(의원), (건축물 대장상 1종, 2종 구분이 없음)",
             "approvalDate": "2018.03.21",
             "parkingInfo": "61대",
             "elevatorInfo": "2대",
             "officialLandPrice": "",
             "direction": "남향(건물 1층 주출입구 기준, 동쪽으로 들어가서 남쪽방면에 출입구가 있음)",
-            "evacuationNote": ""
+            "evacuationNote": "",
+            "directionBase": "건물 1층 주출입구 기준, 동쪽으로 들어가서 남쪽방면에 출입구가 있음",
+            "rooms": "해당사항없음",
+            "bathrooms": "2개 (외부화장실)",
+            "moveInDate": "즉시 입주 (협의 가능)"
           },
           "floorRows": [],
           "title": "황금역  한성스퀘어 7층 705호",
@@ -2653,7 +2946,8 @@
             "updatedAt": ""
           },
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 수성구 두산동 99번지"
+          "_lastGeocodedAddr": "대구광역시 수성구 두산동 99번지",
+          "individualManagementFee": "실비정산"
         }
       ],
       "lastNotifyTs": 1797755518773,
@@ -2740,7 +3034,11 @@
             "elevatorInfo": "2대",
             "officialLandPrice": "",
             "direction": "북향(건물 1층 주출입구 기준)",
-            "evacuationNote": ""
+            "evacuationNote": "",
+            "directionBase": "건물 1층 주출입구 기준",
+            "rooms": "해당사항없음",
+            "bathrooms": "2개 (내부화장실)",
+            "moveInDate": "즉시 입주 (협의 가능)"
           },
           "floorRows": [],
           "title": "범어동 206-3번지 진주빌딩 6층",
@@ -2864,7 +3162,8 @@
             "updatedAt": ""
           },
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 수성구 범어동 206-3번지"
+          "_lastGeocodedAddr": "대구광역시 수성구 범어동 206-3번지",
+          "individualManagementFee": "실비정산"
         }
       ],
       "lastEngagedTs": 1796969558283
@@ -3468,13 +3767,17 @@
             "landCategory": "",
             "roadAccess": "",
             "bcrFar": "",
-            "mainUseStructure": "",
-            "approvalDate": "",
-            "parkingInfo": "",
-            "elevatorInfo": "",
+            "mainUseStructure": "교육연구시설(학원)",
+            "approvalDate": "2026.12.07",
+            "parkingInfo": "49대",
+            "elevatorInfo": "2대",
             "officialLandPrice": "",
-            "direction": "",
-            "evacuationNote": ""
+            "direction": "북향",
+            "evacuationNote": "",
+            "directionBase": "건물 1층 주출입구 기준",
+            "rooms": "해당사항없음",
+            "bathrooms": "2개 (내부화장실)",
+            "moveInDate": "즉시 입주 (협의 가능)"
           },
           "floorRows": [],
           "isBuilding": false,
@@ -3548,7 +3851,8 @@
               "pageCount": 1,
               "uploadedAt": 1796968204798
             }
-          ]
+          ],
+          "individualManagementFee": "실비정산"
         }
       ],
       "lastEngagedTs": 1796987265763
@@ -3998,13 +4302,17 @@
             "landCategory": "",
             "roadAccess": "",
             "bcrFar": "",
-            "mainUseStructure": "",
+            "mainUseStructure": "근린생활시설(의원), (건축물대장상 1종, 2종 구분이 없음)",
             "approvalDate": "2005.12.20",
             "parkingInfo": "18대",
             "elevatorInfo": "1대",
             "officialLandPrice": "",
             "direction": "남향(건물 1층 주출입구 기준)",
-            "evacuationNote": ""
+            "evacuationNote": "",
+            "directionBase": "건물 1층 주출입구 기준",
+            "rooms": "해당사항없음",
+            "bathrooms": "2개 (외부화장실)",
+            "moveInDate": "즉시 입주(협의 가능)"
           },
           "floorRows": [],
           "title": "K빌딩 2층",
@@ -4083,7 +4391,8 @@
             "updatedAt": ""
           },
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 수성구 중동 29-5번지"
+          "_lastGeocodedAddr": "대구광역시 수성구 중동 29-5번지",
+          "individualManagementFee": "실비정산"
         },
         {
           "itemId": "item_1796883683663_1mwl",
@@ -4101,13 +4410,17 @@
             "landCategory": "",
             "roadAccess": "",
             "bcrFar": "",
-            "mainUseStructure": "",
+            "mainUseStructure": "기타일반업무시설(사무소)",
             "approvalDate": "2005.12.20",
             "parkingInfo": "18대",
             "elevatorInfo": "1대",
             "officialLandPrice": "",
             "direction": "남향(건물 1층 주출입구 기준)",
-            "evacuationNote": ""
+            "evacuationNote": "",
+            "directionBase": "건물 1층 주출입구 기준",
+            "rooms": "해당사항없음",
+            "bathrooms": "2개 (내부화장실)",
+            "moveInDate": "즉시 입주(협의 가능)"
           },
           "floorRows": [],
           "title": "K빌딩 5층",
@@ -4189,7 +4502,8 @@
             "updatedAt": ""
           },
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 수성구 중동 29-5번지"
+          "_lastGeocodedAddr": "대구광역시 수성구 중동 29-5번지",
+          "individualManagementFee": "실비정산"
         }
       ],
       "lastEngagedTs": 1797305177889
@@ -8948,11 +9262,15 @@
             "bcrFar": "19.98% / 99.91%",
             "mainUseStructure": "제2종근린생활시설 / 철근콘크리트구조",
             "approvalDate": "1995.09.30",
-            "parkingInfo": "",
-            "elevatorInfo": "",
+            "parkingInfo": "15대 (현황상 주차 60대 정도 가능)",
+            "elevatorInfo": "1대",
             "officialLandPrice": "㎡당 425만원 (평당 약 1,404만원 · 2026년 기준)",
-            "direction": "",
-            "evacuationNote": ""
+            "direction": "북향",
+            "evacuationNote": "",
+            "directionBase": "건물 1층 주출입구 기준",
+            "rooms": "해당사항없음",
+            "bathrooms": "2개 (내부화장실)",
+            "moveInDate": "즉시 입주 (협의 가능)"
           },
           "floorRows": [],
           "isBuilding": true,
@@ -9121,7 +9439,8 @@
             ]
           },
           "_addressDirty": false,
-          "_lastGeocodedAddr": "대구광역시 수성구 노변동 17번지"
+          "_lastGeocodedAddr": "대구광역시 수성구 노변동 17번지",
+          "individualManagementFee": "실비정산"
         },
         {
           "itemId": "item_1788",
@@ -9173,13 +9492,17 @@
             "landCategory": "",
             "roadAccess": "",
             "bcrFar": "",
-            "mainUseStructure": "",
-            "approvalDate": "",
-            "parkingInfo": "",
-            "elevatorInfo": "",
+            "mainUseStructure": "제1종근린생활시설(의원)",
+            "approvalDate": "2019.09.03",
+            "parkingInfo": "33대",
+            "elevatorInfo": "1대",
             "officialLandPrice": "",
-            "direction": "",
-            "evacuationNote": ""
+            "direction": "서향",
+            "evacuationNote": "",
+            "directionBase": "건물 1층 주출입구 기준",
+            "rooms": "해당사항없음",
+            "bathrooms": "2개 (외부화장실)",
+            "moveInDate": "즉시 입주 (협의 가능)"
           },
           "floorRows": [],
           "isBuilding": false,
@@ -9309,7 +9632,8 @@
               }
             },
             "customRows": []
-          }
+          },
+          "individualManagementFee": "실비정산"
         },
         {
           "itemId": "item_1787",
@@ -9359,13 +9683,17 @@
             "landCategory": "",
             "roadAccess": "",
             "bcrFar": "",
-            "mainUseStructure": "",
-            "approvalDate": "",
-            "parkingInfo": "",
-            "elevatorInfo": "",
+            "mainUseStructure": "제2종근린생활시설(학원)",
+            "approvalDate": "2019.09.03",
+            "parkingInfo": "33대",
+            "elevatorInfo": "1대",
             "officialLandPrice": "",
-            "direction": "",
-            "evacuationNote": ""
+            "direction": "서향",
+            "evacuationNote": "",
+            "directionBase": "건물 1층 주출입구 기준",
+            "rooms": "해당사항없음",
+            "bathrooms": "2개 (외부화장실)",
+            "moveInDate": "즉시 입주 (협의 가능)"
           },
           "floorRows": [],
           "isBuilding": false,
@@ -9495,7 +9823,8 @@
               }
             },
             "customRows": []
-          }
+          },
+          "individualManagementFee": "실비정산"
         }
       ]
     }
