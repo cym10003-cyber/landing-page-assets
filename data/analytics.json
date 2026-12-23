@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 11466,
-  "todayPageviews": 63,
+  "totalPageviews": 11467,
+  "todayPageviews": 64,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -4244,12 +4244,12 @@
     },
     "2026-12-23": {
       "date": "2026-12-23",
-      "count": 63,
+      "count": 64,
       "uniqueCount": 24,
       "referrers": {
         "네이버 검색 (Search)": 16,
         "직접 접속 / 카카오톡 링크": 18,
-        "네이버 블로그 (Blog)": 1
+        "네이버 블로그 (Blog)": 2
       },
       "postViews": {
         "1788747105042": 3,
