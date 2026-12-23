@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798015530433,
+  "updatedAt": 1798015631727,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "블리비의원 추천 매물리스트",
       "createdAt": "2026. 12. 23",
-      "updatedAt": 1798015529952,
+      "updatedAt": 1798015631385,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -108,10 +108,7 @@
       "showFireSafetyBrief": false,
       "showDetailConditions": true,
       "generalNote": "검토해보시고 궁금하신 점 있으시면 편하게 연락주세요.",
-      "attachedMemoIds": [
-        "memo_doc_rent",
-        "memo_special_terms_rent"
-      ],
+      "attachedMemoIds": [],
       "customerPicks": [],
       "viewCount": 0,
       "lastViewedAt": "",
@@ -201,13 +198,27 @@
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788162213124_7gaj_KakaoTalk_20260831_155934316_07.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1788162215121_e9c6_KakaoTalk_20260831_155934316_08.jpg"
           ],
-          "officialDocs": [],
+          "officialDocs": [
+            {
+              "id": "doc_1798015615317_esg0",
+              "docType": "건축물대장",
+              "fileName": "정평동 255-120.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@db4c66a94698e8b7851207d3a6a9a622522b8d19/docs/official_pdf_1798015607015_jw2x.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@04941a58971e05b31766f139cac0ba25cf461cbc/images/post_img_1798015609544_1tm0_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ad88f7b2d47eaf1711ae98fefc45aee853fe0f7f/images/post_img_1798015611264_qzoe_page_2.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@f6afd7d2d3902b04cfa9a0416e1dce6a2bb7caf0/images/post_img_1798015613710_f1fg_page_3.png"
+              ],
+              "pageCount": 3,
+              "uploadedAt": 1798015615317
+            }
+          ],
           "coordinates": [
             35.834429676567,
             128.730537318033
           ],
           "districtReport": {
-            "enabled": true,
+            "enabled": false,
             "zone": "경산시 정평동 · 임당역 인근 · 지상 4층 · 공급 391.88㎡(118.54평)",
             "axis1": "지하철 접근: 2호선 임당역(출구 기준 약 480m · 도보 약 6분), 2호선 정평역(출구 기준 약 550m · 도보 약 7분). 인접 도로·노선: 대학로·달구벌대로, 2호선 정평역 라인. 건물 설비·입지: 주차 22대 · 승강기 1대 · 대로변/코너 입지.",
             "axis2": "소재 권역: 경북 경산시 정평동. 정평역 역세권 주거 단지 및 남천 수변·근린 상권이 인접해 있습니다.",
