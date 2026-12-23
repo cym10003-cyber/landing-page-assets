@@ -4289,10 +4289,10 @@
         "네이버 검색||1790834873110": 1
       },
       "inquiries": {
-        "call": 1,
+        "call": 2,
         "kakao": 0,
         "callback": 1,
-        "total": 2
+        "total": 3
       }
     }
   },
@@ -8206,11 +8206,11 @@
   "todayDate": "2026-12-23",
   "todayUniqueVisitors": 24,
   "inquiries": {
-    "call": 6,
+    "call": 7,
     "kakao": 1,
     "sms": 0,
     "callback": 5,
-    "total": 12
+    "total": 13
   },
   "postInquiries": {
     "1793769183620": {
@@ -8262,9 +8262,28 @@
       "title": "최가네부동산 모바일 명함",
       "propNumber": "CARD",
       "lastAt": 1798025567942
+    },
+    "1797557156147": {
+      "call": 1,
+      "kakao": 0,
+      "sms": 0,
+      "callback": 0,
+      "total": 1,
+      "title": "대구상가임대 무권리 대형전시장 판매점 서구 중리동 대로변 주차 7대 약 518평 시설완비 매물번호:1865",
+      "propNumber": "1865",
+      "lastAt": 1798025685674
     }
   },
   "recentInquiries": [
+    {
+      "channel": "call",
+      "postId": "1797557156147",
+      "propNumber": "1865",
+      "title": "대구상가임대 무권리 대형전시장 판매점 서구 중리동 대로변 주차 7대 약 518평 시설완비 매물번호:1865",
+      "device": "desktop",
+      "timestamp": 1798025685674,
+      "date": "2026. 12. 23. 오후 8:34:45"
+    },
     {
       "channel": "call",
       "postId": "mobile_card",
