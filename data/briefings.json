@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798082419916,
+  "updatedAt": 1798082422900,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "블리비의원 추천 매물리스트",
       "createdAt": "2026. 12. 23",
-      "updatedAt": 1798082419915,
+      "updatedAt": 1798082421510,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -883,32 +883,7 @@
                 "value": ""
               }
             },
-            "customRows": [
-              {
-                "id": "dc_p_medical_1798082412443_4",
-                "label": "건물 내 타과 입주 현황(MD)",
-                "value": "",
-                "enabled": true
-              },
-              {
-                "id": "dc_p_medical_1798082412443_5",
-                "label": "바닥 하중 (CT·X-ray 장비)",
-                "value": "",
-                "enabled": true
-              },
-              {
-                "id": "dc_p_medical_1798082412443_6",
-                "label": "관리비 포함 항목 · 개별 계량기",
-                "value": "",
-                "enabled": true
-              },
-              {
-                "id": "dc_p_medical_1798082412443_7",
-                "label": "만차 시 인근 대체 주차장",
-                "value": "",
-                "enabled": true
-              }
-            ]
+            "customRows": []
           },
           "_addressDirty": false,
           "_geoReqToken": "1798081797954_0.051343203838493556",
