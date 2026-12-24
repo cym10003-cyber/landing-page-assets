@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798082426131,
+  "updatedAt": 1798082428646,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "블리비의원 추천 매물리스트",
       "createdAt": "2026. 12. 23",
-      "updatedAt": 1798082420983,
+      "updatedAt": 1798082424877,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -883,14 +883,7 @@
                 "value": ""
               }
             },
-            "customRows": [
-              {
-                "id": "dc_p_medical_1798082412443_7",
-                "label": "만차 시 인근 대체 주차장",
-                "value": "",
-                "enabled": true
-              }
-            ]
+            "customRows": []
           },
           "_addressDirty": false,
           "_geoReqToken": "1798081797954_0.051343203838493556",
