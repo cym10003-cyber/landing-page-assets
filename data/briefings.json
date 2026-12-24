@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798082454210,
+  "updatedAt": 1798082460251,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "블리비의원 추천 매물리스트",
       "createdAt": "2026. 12. 23",
-      "updatedAt": 1798082454480,
+      "updatedAt": 1798082460787,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
