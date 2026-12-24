@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798087512648,
+  "updatedAt": 1798087584389,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -780,8 +780,8 @@
             }
           ],
           "coordinates": [
-            35.840786371560625,
-            128.70528978267117
+            35.8403543,
+            128.7052343
           ],
           "districtReport": {
             "enabled": true,
