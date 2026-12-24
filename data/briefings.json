@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798067735531,
+  "updatedAt": 1798070540162,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "블리비의원 추천 매물리스트",
       "createdAt": "2026. 12. 23",
-      "updatedAt": 1798067735674,
+      "updatedAt": 1798070539540,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -669,7 +669,7 @@
             "대로변/코너",
             "역세권"
           ],
-          "agentComment": "• 신매역 초역세권 달구벌대로 무권리 사무실 학원\n• 건축물대장상 주차는 15대이나 현황상 주차가 60대 정도로 주차 매우 편리합니다.\n• 건물 뒤에 대형 자주식 주차장이 있습니다.\n• 학원인테리어가 되어 있으며 철거해드립니다. \n• 제2종근린생활시설(학원)이며 용도변경이 필요합니다. 1층 출입구 턱이 있고 장애인화장실은 없습니다.",
+          "agentComment": "• 신매역 초역세권 달구벌대로 무권리 사무실 학원\n• 건축물대장상 주차는 15대이나 현황상 자주식주차가 60대 정도로 주차 매우 편리합니다.\n• 건물 뒤에 대형 자주식 주차장이 있습니다.\n• 학원인테리어가 되어 있으며 철거해드립니다. \n• 제2종근린생활시설(학원)이며 용도변경이 필요합니다. 1층 출입구 턱(단차)이 있고 장애인화장실은 없습니다.",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794292170884_6yxj_KakaoTalk_20261110_141556662_22.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@main/images/post_img_1794292172261_qtf6_KakaoTalk_20261110_141556662_23.jpg",
@@ -744,11 +744,11 @@
               },
               "areaDetail": {
                 "enabled": true,
-                "value": ""
+                "value": "공급 약 130.25평 (430.61㎡)"
               },
               "floorRestroom": {
                 "enabled": true,
-                "value": ""
+                "value": "내부화장실 2개"
               },
               "disabledRestroom": {
                 "enabled": true,
@@ -756,7 +756,7 @@
               },
               "completionDate": {
                 "enabled": true,
-                "value": ""
+                "value": "1995.09.30"
               },
               "prevBusiness": {
                 "enabled": true,
@@ -768,7 +768,7 @@
               },
               "parkingSelfCount": {
                 "enabled": true,
-                "value": ""
+                "value": "현황주차 자주식 60대"
               },
               "parkingMechCount": {
                 "enabled": true,
@@ -792,11 +792,11 @@
               },
               "signageAllowed": {
                 "enabled": true,
-                "value": ""
+                "value": "가능"
               },
               "signageLocation": {
                 "enabled": true,
-                "value": ""
+                "value": "유리창 랩핑은 협의"
               },
               "ceilingHeight": {
                 "enabled": true,
