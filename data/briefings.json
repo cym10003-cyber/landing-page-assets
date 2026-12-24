@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798081686022,
+  "updatedAt": 1798081894265,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "블리비의원 추천 매물리스트",
       "createdAt": "2026. 12. 23",
-      "updatedAt": 1798081685822,
+      "updatedAt": 1798081894783,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -230,7 +230,7 @@
             128.73047192352894
           ],
           "districtReport": {
-            "enabled": false,
+            "enabled": true,
             "zone": "경산시 정평동 · 정평역 도보 2분 · 지상 4층 · 공급 391.88㎡(118.54평)",
             "axis1": "지하철 접근: 2호선 정평역(직선 약 120m · 도보 약 2분, 초역세권). 인접 도로: 대학로(달구벌대로 연장축). 건물 설비·입지: 주차 22대 · 승강기 1대 · 대로변/코너 입지.",
             "axis2": "소재 권역: 경북 경산시 정평동. 정평역 역세권 주거 단지 및 남천 수변·근린 상권이 인접해 있습니다.",
@@ -492,7 +492,7 @@
             128.73047192352894
           ],
           "districtReport": {
-            "enabled": false,
+            "enabled": true,
             "zone": "경산시 정평동 · 정평역 도보 2분 · 지상 4층 · 공급 391.88㎡(118.54평)",
             "axis1": "지하철 접근: 2호선 정평역(직선 약 120m · 도보 약 2분, 초역세권). 인접 도로: 대학로(달구벌대로 연장축). 건물 설비·입지: 주차 22대 · 승강기 1대 · 대로변/코너 입지.",
             "axis2": "소재 권역: 경북 경산시 정평동. 정평역 역세권 주거 단지 및 남천 수변·근린 상권이 인접해 있습니다.",
@@ -624,6 +624,211 @@
           "geocodedAddress": "경상북도 경산시 정평동 255-120번지",
           "roadAddress": "대학로 73",
           "parcelAddress": "경상북도 경산시 정평동 255-120"
+        },
+        {
+          "itemId": "item_1798081685486_yhnk",
+          "postId": "1798081645636",
+          "propNo": "1874",
+          "tradeType": "rent",
+          "isBuilding": false,
+          "buildingSpec": {
+            "exclusiveArea": "약 109평 (396.69㎡)",
+            "supplyArea": "약 188.58평 (623.4㎡)",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "의료시설(병원), 기타제1종근생활시설",
+            "approvalDate": "1998.05.02",
+            "parkingInfo": "주차 140대(자주식 90대, 기계식 50대)",
+            "elevatorInfo": "3대",
+            "officialLandPrice": "",
+            "direction": "북향",
+            "directionBase": "건물 1층 주출입구 기준",
+            "rooms": "해당사항없음",
+            "bathrooms": "4개 (외부화장실2개, 내부화장실 2개)",
+            "moveInDate": "즉시 입주 (협의 가능)",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "title": "아레나스포츠센터 5층",
+          "address": "대구광역시 수성구 신매동 567번지",
+          "currentFloor": "지상 5층",
+          "totalFloor": "지하 4층~지상 8층",
+          "floor": "지상 5층 / 총 지하 4층~지상 8층",
+          "area": "전용 약 109평 (396.69㎡)",
+          "deposit": 10000,
+          "rent": 760,
+          "rentVat": true,
+          "managementFee": 124.4,
+          "maintVat": true,
+          "individualManagementFee": "실비정산",
+          "premium": 0,
+          "premiumText": "무권리",
+          "salePrice": 0,
+          "badges": [
+            "주차 편함",
+            "엘리베이터 유",
+            "내부화장실",
+            "무권리",
+            "즉시입주 가능",
+            "대로변/코너",
+            "역세권"
+          ],
+          "agentComment": "• 신매동 신매역 바로 앞 최고 위치, 유동인구 많은 건물\n• 주차 140대, 고정주차 1대, 고객주차 3시간 무료\n• 해당층 전체 임대(전용 약 399.47평)도 가능\n• 면적이 작을시에 원하시는 면적으로 분할도 가능합니다.",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@70ab36e6f7205ce6dd926ebaa276bcae2adc61d1/images/post_img_1798080644006_yqsr_KakaoTalk_20261224_113103468_15.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@140f418e192f27c0425307208c6c55a95c0e8106/images/post_img_1798080645984_zte8_KakaoTalk_20261224_113103468_16.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@069b29c5502beee9f29d996a636dd9c119b70b2f/images/post_img_1798080647585_15d3_KakaoTalk_20261224_113103468_18.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@cddd22ba8307661702fd8a52f49b85ece7b6292a/images/post_img_1798080649187_g6zl_KakaoTalk_20261224_113103468_21.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@375de8072d5a4193417bd03e7e7afd6a8fb500a2/images/post_img_1798080650764_ongr_KakaoTalk_20261224_113103468_22.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@0b615b9a018908f7e34e7f0d5652c96b045dd5fc/images/post_img_1798080652485_nro3_KakaoTalk_20261224_113103468_26.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c12a8e4b889b59ee531dc7c6511ab3ad34261006/images/post_img_1798080654468_84ni_KakaoTalk_20261224_113103468_28.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@8fc049a1f2779489319ea5810c3ebea7c45ab72b/images/post_img_1798080656026_mxa9_KakaoTalk_20261224_113103468_29.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@84232003d4762655d9d239ac51a0c6c7c13f5fa5/images/post_img_1798080657664_i9fb_KakaoTalk_20261224_113112172_03.jpg"
+          ],
+          "officialDocs": [],
+          "coordinates": [
+            35.840786371560625,
+            128.70528978267117
+          ],
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 신매동 · 신매역 도보 1분 · 지상 5층 · 전용 396.69㎡(109평)",
+            "axis1": "지하철 접근: 2호선 신매역(직선 약 30m · 도보 약 1분, 초역세권). 인접 도로: 달구벌대로·고산로. 건물 설비·입지: 주차 주차 140대(자주식 90대, 기계식 50대) · 승강기 3대 · 대로변/코너 입지.",
+            "axis2": "소재 권역: 대구 수성구 신매동. 시지·신매광장 상업지구, 대단지 아파트 주거지 및 학원·병의원 밀집 구역이 형성되어 있습니다.",
+            "axis3": "보증금 1억원 / 월세 760만원(부가세 별도 · 전용 평당 약 7만원) · 권리금 무권리. 규모·층수: 전용 396.69㎡(약 109평) · 공급 623.4㎡(약 188.58평) · 전용률 63.6% · 지상 5층 (총 지하 4층~지상 8층). 건축물 현황: 주용도/구조 의료시설(병원), 기타제1종근생활시설 · 사용승인 1998.05.02 · 방향 북향(주출입구 기준). 공용관리비: 월 124.4만원(부가세 별도 · 월세+관리비 월 884.4만원). 확인 스펙: 내부화장실 · 즉시입주 가능.",
+            "axis4": "건축물대장 주용도(의료시설(병원), 기타제1종근생활시설) 확인 기준 · 지상 5층 · 전용 396.69㎡(약 109평) 대형 중층 호실 기준: 중대형 병의원·전문 클리닉·검진센터, 대형 학원·관리형 독서실·교육센터, 법인 본사·지사, 금융·보험·컨설팅 오피스 등 승강기 접근성과 층별 독립성을 활용하는 목적방문·업무 시설에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          },
+          "detailConditions": {
+            "enabled": true,
+            "expanded": true,
+            "userUnchecked": false,
+            "fields": {
+              "buildingOverview": {
+                "enabled": true,
+                "value": ""
+              },
+              "areaDetail": {
+                "enabled": true,
+                "value": ""
+              },
+              "floorRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "disabledRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "completionDate": {
+                "enabled": true,
+                "value": ""
+              },
+              "prevBusiness": {
+                "enabled": true,
+                "value": ""
+              },
+              "interiorState": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingSelfCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingMechCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingStaff": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingHours": {
+                "enabled": true,
+                "value": ""
+              },
+              "tenantFreeParking": {
+                "enabled": true,
+                "value": ""
+              },
+              "visitorParkingPolicy": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageAllowed": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageLocation": {
+                "enabled": true,
+                "value": ""
+              },
+              "ceilingHeight": {
+                "enabled": true,
+                "value": ""
+              },
+              "powerCapacity": {
+                "enabled": true,
+                "value": ""
+              },
+              "hvacSystem": {
+                "enabled": true,
+                "value": ""
+              },
+              "waterGasInfra": {
+                "enabled": true,
+                "value": ""
+              },
+              "moveInRentFree": {
+                "enabled": true,
+                "value": ""
+              },
+              "restorationScope": {
+                "enabled": true,
+                "value": ""
+              }
+            },
+            "customRows": []
+          },
+          "_addressDirty": false,
+          "_geoReqToken": "1798081797954_0.051343203838493556",
+          "coordPrecision": "exact",
+          "coordSource": "vworld-browser-parcel",
+          "geocodedAddress": "대구광역시 수성구 신매동 567번지",
+          "roadAddress": "달구벌대로 3188",
+          "parcelAddress": "대구광역시 수성구 신매동 567",
+          "_lastGeocodedAddr": "대구광역시 수성구 신매동 567번지"
         },
         {
           "itemId": "item_1798067442467_yu6m",
@@ -842,203 +1047,6 @@
           "geocodedAddress": "대구광역시 수성구 노변동 17번지",
           "roadAddress": "달구벌대로 3162",
           "parcelAddress": "대구광역시 수성구 노변동 17"
-        },
-        {
-          "itemId": "item_1798081685486_yhnk",
-          "postId": "1798081645636",
-          "propNo": "1874",
-          "tradeType": "rent",
-          "isBuilding": false,
-          "buildingSpec": {
-            "exclusiveArea": "약 109평 (396.69㎡)",
-            "supplyArea": "약 188.58평 (623.4㎡)",
-            "landArea": "",
-            "buildingArea": "",
-            "grossFloorArea": "",
-            "zoning": "",
-            "landCategory": "",
-            "roadAccess": "",
-            "bcrFar": "",
-            "mainUseStructure": "의료시설(병원), 기타제1종근생활시설",
-            "approvalDate": "1998.05.02",
-            "parkingInfo": "주차 140대(자주식 90대, 기계식 50대)",
-            "elevatorInfo": "3대",
-            "officialLandPrice": "",
-            "direction": "북향",
-            "directionBase": "건물 1층 주출입구 기준",
-            "rooms": "해당사항없음",
-            "bathrooms": "4개 (외부화장실2개, 내부화장실 2개)",
-            "moveInDate": "즉시 입주 (협의 가능)",
-            "evacuationNote": ""
-          },
-          "floorRows": [],
-          "title": "무권리 병의원 시지 신매동 신매역 초역세권 아레나스포츠센터 주차매우 편리한 전용 약 109평 상가",
-          "address": "대구광역시 수성구 신매동",
-          "currentFloor": "지상 5층",
-          "totalFloor": "지하 4층~지상 8층",
-          "floor": "지상 5층 / 총 지하 4층~지상 8층",
-          "area": "전용 약 109평 (396.69㎡)",
-          "deposit": 10000,
-          "rent": 760,
-          "rentVat": true,
-          "managementFee": 124.4,
-          "maintVat": true,
-          "individualManagementFee": "실비정산",
-          "premium": 0,
-          "premiumText": "무권리",
-          "salePrice": 0,
-          "badges": [
-            "주차 편함",
-            "엘리베이터 유",
-            "내부화장실",
-            "무권리",
-            "즉시입주 가능",
-            "대로변/코너",
-            "역세권"
-          ],
-          "agentComment": "• 신매동 신매역 바로 앞 최고 위치, 유동인구 많은 건물\n• 주차 140대, 고정주차 1대, 고객주차 3시간 무료\n• 해당층 전체 임대(전용 약 399.47평)도 가능하고 필요한 면적으로 분할도 가능합니다.",
-          "photos": [
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@70ab36e6f7205ce6dd926ebaa276bcae2adc61d1/images/post_img_1798080644006_yqsr_KakaoTalk_20261224_113103468_15.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@140f418e192f27c0425307208c6c55a95c0e8106/images/post_img_1798080645984_zte8_KakaoTalk_20261224_113103468_16.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@069b29c5502beee9f29d996a636dd9c119b70b2f/images/post_img_1798080647585_15d3_KakaoTalk_20261224_113103468_18.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@cddd22ba8307661702fd8a52f49b85ece7b6292a/images/post_img_1798080649187_g6zl_KakaoTalk_20261224_113103468_21.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@375de8072d5a4193417bd03e7e7afd6a8fb500a2/images/post_img_1798080650764_ongr_KakaoTalk_20261224_113103468_22.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@0b615b9a018908f7e34e7f0d5652c96b045dd5fc/images/post_img_1798080652485_nro3_KakaoTalk_20261224_113103468_26.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c12a8e4b889b59ee531dc7c6511ab3ad34261006/images/post_img_1798080654468_84ni_KakaoTalk_20261224_113103468_28.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@8fc049a1f2779489319ea5810c3ebea7c45ab72b/images/post_img_1798080656026_mxa9_KakaoTalk_20261224_113103468_29.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@84232003d4762655d9d239ac51a0c6c7c13f5fa5/images/post_img_1798080657664_i9fb_KakaoTalk_20261224_113112172_03.jpg"
-          ],
-          "officialDocs": [],
-          "coordinates": [
-            35.8403543,
-            128.7052343
-          ],
-          "districtReport": {
-            "enabled": true,
-            "zone": "수성구 신매동 · 신매역 도보 1분 · 지상 5층 · 전용 396.69㎡(109평)",
-            "axis1": "지하철 접근: 2호선 신매역(직선 약 60m · 도보 약 1분, 초역세권). 인접 도로: 달구벌대로·고산로. 건물 설비·입지: 주차 주차 140대(자주식 90대, 기계식 50대) · 승강기 3대 · 대로변/코너 입지.",
-            "axis2": "소재 권역: 대구 수성구 신매동. 시지·신매광장 상업지구, 대단지 아파트 주거지 및 학원·병의원 밀집 구역이 형성되어 있습니다.",
-            "axis3": "보증금 1억원 / 월세 760만원(부가세 별도 · 전용 평당 약 7만원) · 권리금 무권리. 규모·층수: 전용 396.69㎡(약 109평) · 공급 623.4㎡(약 188.58평) · 전용률 63.6% · 지상 5층 (총 지하 4층~지상 8층). 건축물 현황: 주용도/구조 의료시설(병원), 기타제1종근생활시설 · 사용승인 1998.05.02 · 방향 북향(주출입구 기준). 공용관리비: 월 124.4만원(부가세 별도 · 월세+관리비 월 884.4만원). 확인 스펙: 내부화장실 · 즉시입주 가능.",
-            "axis4": "건축물대장 주용도(의료시설(병원), 기타제1종근생활시설) 확인 기준 · 지상 5층 · 전용 396.69㎡(약 109평) 대형 중층 호실 기준: 중대형 병의원·전문 클리닉·검진센터, 대형 학원·관리형 독서실·교육센터, 법인 본사·지사, 금융·보험·컨설팅 오피스 등 승강기 접근성과 층별 독립성을 활용하는 목적방문·업무 시설에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
-            "manualEdited": false
-          },
-          "realTradeBrief": {
-            "enabled": false,
-            "title": "",
-            "body": "",
-            "updatedAt": ""
-          },
-          "commercialBrief": {
-            "enabled": false,
-            "title": "",
-            "body": "",
-            "updatedAt": ""
-          },
-          "fireSafetyBrief": {
-            "enabled": false,
-            "bizType": "",
-            "floorType": "",
-            "areaSqm": 0,
-            "status": "",
-            "badge": "소방 · 다중이용업 참고",
-            "title": "",
-            "body": "",
-            "specialClause": "",
-            "confirmSheetText": "",
-            "updatedAt": ""
-          },
-          "detailConditions": {
-            "enabled": false,
-            "expanded": false,
-            "userUnchecked": false,
-            "fields": {
-              "buildingOverview": {
-                "enabled": true,
-                "value": ""
-              },
-              "areaDetail": {
-                "enabled": true,
-                "value": ""
-              },
-              "floorRestroom": {
-                "enabled": true,
-                "value": ""
-              },
-              "disabledRestroom": {
-                "enabled": true,
-                "value": ""
-              },
-              "completionDate": {
-                "enabled": true,
-                "value": ""
-              },
-              "prevBusiness": {
-                "enabled": true,
-                "value": ""
-              },
-              "interiorState": {
-                "enabled": true,
-                "value": ""
-              },
-              "parkingSelfCount": {
-                "enabled": true,
-                "value": ""
-              },
-              "parkingMechCount": {
-                "enabled": true,
-                "value": ""
-              },
-              "parkingStaff": {
-                "enabled": true,
-                "value": ""
-              },
-              "parkingHours": {
-                "enabled": true,
-                "value": ""
-              },
-              "tenantFreeParking": {
-                "enabled": true,
-                "value": ""
-              },
-              "visitorParkingPolicy": {
-                "enabled": true,
-                "value": ""
-              },
-              "signageAllowed": {
-                "enabled": true,
-                "value": ""
-              },
-              "signageLocation": {
-                "enabled": true,
-                "value": ""
-              },
-              "ceilingHeight": {
-                "enabled": true,
-                "value": ""
-              },
-              "powerCapacity": {
-                "enabled": true,
-                "value": ""
-              },
-              "hvacSystem": {
-                "enabled": true,
-                "value": ""
-              },
-              "waterGasInfra": {
-                "enabled": true,
-                "value": ""
-              },
-              "moveInRentFree": {
-                "enabled": true,
-                "value": ""
-              },
-              "restorationScope": {
-                "enabled": true,
-                "value": ""
-              }
-            },
-            "customRows": []
-          }
         }
       ]
     },
