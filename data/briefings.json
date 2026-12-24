@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798087584389,
+  "updatedAt": 1798087908192,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "블리비의원 추천 매물리스트",
       "createdAt": "2026. 12. 23",
-      "updatedAt": 1798087512132,
+      "updatedAt": 1798087908911,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -780,8 +780,8 @@
             }
           ],
           "coordinates": [
-            35.8403543,
-            128.7052343
+            35.840786371560625,
+            128.70528978267117
           ],
           "districtReport": {
             "enabled": true,
