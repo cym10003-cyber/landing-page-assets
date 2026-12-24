@@ -3,6 +3,14 @@
     "query": "사무실",
     "source": "홈페이지 검색",
     "device": "desktop",
+    "timestamp": 1798087653059,
+    "date": "2026. 12. 24. 오후 1:47:33",
+    "dateKey": "2026-12-24"
+  },
+  {
+    "query": "사무실",
+    "source": "홈페이지 검색",
+    "device": "desktop",
     "timestamp": 1798087612544,
     "date": "2026. 12. 24. 오후 1:46:52",
     "dateKey": "2026-12-24"
