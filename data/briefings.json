@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798081894265,
+  "updatedAt": 1798082419916,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "블리비의원 추천 매물리스트",
       "createdAt": "2026. 12. 23",
-      "updatedAt": 1798081894783,
+      "updatedAt": 1798082419915,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -678,7 +678,7 @@
             "대로변/코너",
             "역세권"
           ],
-          "agentComment": "• 신매동 신매역 바로 앞 최고 위치, 유동인구 많은 건물\n• 주차 140대, 고정주차 1대, 고객주차 3시간 무료\n• 해당층 전체 임대(전용 약 399.47평)도 가능\n• 면적이 작을시에 원하시는 면적으로 분할도 가능합니다.",
+          "agentComment": "• 공급면적 약 188.58평 (623.4㎡), 전용면적 약 109평 (396.69㎡)\n• 신매동 신매역 바로 앞 최고 위치, 유동인구 많은 건물\n• 주차 140대, 고정주차 1대, 고객주차 3시간 무료\n• 해당층 전체 임대(전용 약 399.47평)도 가능\n• 면적이 작을시에 원하시는 면적으로 분할도 가능합니다.\n• 501호 기타제1종근생활시설, 502호 의료시설(병원)\n• 임대인이 의원으로 용도변경해드립니다.",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@70ab36e6f7205ce6dd926ebaa276bcae2adc61d1/images/post_img_1798080644006_yqsr_KakaoTalk_20261224_113103468_15.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@140f418e192f27c0425307208c6c55a95c0e8106/images/post_img_1798080645984_zte8_KakaoTalk_20261224_113103468_16.jpg",
@@ -688,9 +688,73 @@
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@0b615b9a018908f7e34e7f0d5652c96b045dd5fc/images/post_img_1798080652485_nro3_KakaoTalk_20261224_113103468_26.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c12a8e4b889b59ee531dc7c6511ab3ad34261006/images/post_img_1798080654468_84ni_KakaoTalk_20261224_113103468_28.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@8fc049a1f2779489319ea5810c3ebea7c45ab72b/images/post_img_1798080656026_mxa9_KakaoTalk_20261224_113103468_29.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@84232003d4762655d9d239ac51a0c6c7c13f5fa5/images/post_img_1798080657664_i9fb_KakaoTalk_20261224_113112172_03.jpg"
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@84232003d4762655d9d239ac51a0c6c7c13f5fa5/images/post_img_1798080657664_i9fb_KakaoTalk_20261224_113112172_03.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@4ff6dc3743f68d7c187a6cc000f00b7341cd7316/images/post_img_1798081908704_2tsg_KakaoTalk_20261224_113103468_03.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@91ba262f9d878b5a5740fb8a27f95595e24305f3/images/post_img_1798081919792_1nom_KakaoTalk_20261224_113112172_04.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@99526959566d7f7e97d1fac378067eef658fbd69/images/post_img_1798081921984_9gnu___.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@d0d8689f2a33c0264259333bd8c0c449cd121d12/images/post_img_1798081925462_f1s4____.jpg"
           ],
-          "officialDocs": [],
+          "officialDocs": [
+            {
+              "id": "doc_1798082018767_d0cb",
+              "docType": "도면",
+              "fileName": "KakaoTalk_20261224_113112172_04.jpg",
+              "pdfUrl": "",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@5121530e83a6d16ac28086f49bf1f69f2e43b11e/images/post_img_1798082016280_8sh6_KakaoTalk_20261224_113112172_04.jpg"
+              ],
+              "pageCount": 1,
+              "uploadedAt": 1798082018767
+            },
+            {
+              "id": "doc_1798082021022_vfk5",
+              "docType": "도면",
+              "fileName": "KakaoTalk_20261224_113112172_05.jpg",
+              "pdfUrl": "",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ab7057269e349251411519eab07e6aeaaf3fe2d2/images/post_img_1798082018780_zh68_KakaoTalk_20261224_113112172_05.jpg"
+              ],
+              "pageCount": 1,
+              "uploadedAt": 1798082021022
+            },
+            {
+              "id": "doc_1798082026214_go7s",
+              "docType": "도면",
+              "fileName": "간판.jpg",
+              "pdfUrl": "",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c59131f00561aa42b20b7279b3ed42ae0339fc58/images/post_img_1798082021043_53rx___.jpg"
+              ],
+              "pageCount": 1,
+              "uploadedAt": 1798082026214
+            },
+            {
+              "id": "doc_1798082029612_erwu",
+              "docType": "도면",
+              "fileName": "현수막.jpg",
+              "pdfUrl": "",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@5390620fae87450c6cdb8db82dbf83795b581c54/images/post_img_1798082026232_ztiy____.jpg"
+              ],
+              "pageCount": 1,
+              "uploadedAt": 1798082029612
+            },
+            {
+              "id": "doc_1798082049281_l2ip",
+              "docType": "건축물대장",
+              "fileName": "신매동 567 아레나스포츠센터.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@0eac62948baf0da29aa6047dc30363bcb45e8105/docs/official_pdf_1798082036193_vhg3.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@49dd297b1e2183e0bbadc28e8646ddca0e67b36f/images/post_img_1798082039244_y2zt_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@73586acdedf5b3549b2f7346886ee482cfdac8d2/images/post_img_1798082041111_pjj5_page_2.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c7e32354687b8be62c09db892b55ef5a4f8fd265/images/post_img_1798082042861_5bim_page_3.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ff2e9dadd6c14d63f0501421431af59a54d3b837/images/post_img_1798082044783_hmk8_page_4.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@5ce453e92c17a65db28ba21a841284029b11de0f/images/post_img_1798082046869_gbxl_page_5.png"
+              ],
+              "pageCount": 5,
+              "uploadedAt": 1798082049281
+            }
+          ],
           "coordinates": [
             35.840786371560625,
             128.70528978267117
@@ -740,35 +804,35 @@
               },
               "areaDetail": {
                 "enabled": true,
-                "value": ""
+                "value": "전용 약 109평 (396.69㎡)"
               },
               "floorRestroom": {
                 "enabled": true,
-                "value": ""
+                "value": "4개 (외부 장애인화장실 2개, 501호 내부 화장실 2개)"
               },
               "disabledRestroom": {
                 "enabled": true,
-                "value": ""
+                "value": "5층에 장애인화장실 있음"
               },
               "completionDate": {
                 "enabled": true,
-                "value": ""
+                "value": "1998.05.02"
               },
               "prevBusiness": {
                 "enabled": true,
-                "value": ""
+                "value": "아동병원"
               },
               "interiorState": {
                 "enabled": true,
-                "value": ""
+                "value": "철거완료"
               },
               "parkingSelfCount": {
                 "enabled": true,
-                "value": ""
+                "value": "자주식 90대"
               },
               "parkingMechCount": {
                 "enabled": true,
-                "value": ""
+                "value": "기계식 50대"
               },
               "parkingStaff": {
                 "enabled": true,
@@ -776,23 +840,23 @@
               },
               "parkingHours": {
                 "enabled": true,
-                "value": ""
+                "value": "24시간 개방"
               },
               "tenantFreeParking": {
                 "enabled": true,
-                "value": ""
+                "value": "고정주차 1대 제공"
               },
               "visitorParkingPolicy": {
                 "enabled": true,
-                "value": ""
+                "value": "고객주차 3시간 무료"
               },
               "signageAllowed": {
                 "enabled": true,
-                "value": ""
+                "value": "가능"
               },
               "signageLocation": {
                 "enabled": true,
-                "value": ""
+                "value": "전면 유리창 랩핑 가능, 오픈시 현수막 설치가능(한시적)"
               },
               "ceilingHeight": {
                 "enabled": true,
@@ -819,7 +883,32 @@
                 "value": ""
               }
             },
-            "customRows": []
+            "customRows": [
+              {
+                "id": "dc_p_medical_1798082412443_4",
+                "label": "건물 내 타과 입주 현황(MD)",
+                "value": "",
+                "enabled": true
+              },
+              {
+                "id": "dc_p_medical_1798082412443_5",
+                "label": "바닥 하중 (CT·X-ray 장비)",
+                "value": "",
+                "enabled": true
+              },
+              {
+                "id": "dc_p_medical_1798082412443_6",
+                "label": "관리비 포함 항목 · 개별 계량기",
+                "value": "",
+                "enabled": true
+              },
+              {
+                "id": "dc_p_medical_1798082412443_7",
+                "label": "만차 시 인근 대체 주차장",
+                "value": "",
+                "enabled": true
+              }
+            ]
           },
           "_addressDirty": false,
           "_geoReqToken": "1798081797954_0.051343203838493556",
