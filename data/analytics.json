@@ -4231,10 +4231,10 @@
         "구글||1797200001001": 1
       },
       "inquiries": {
-        "call": 0,
+        "call": 1,
         "kakao": 0,
         "callback": 0,
-        "total": 0
+        "total": 1
       }
     }
   },
@@ -8148,11 +8148,11 @@
   "todayDate": "2026-12-24",
   "todayUniqueVisitors": 10,
   "inquiries": {
-    "call": 7,
+    "call": 8,
     "kakao": 1,
     "sms": 0,
     "callback": 5,
-    "total": 13
+    "total": 14
   },
   "postInquiries": {
     "1793769183620": {
@@ -8214,9 +8214,28 @@
       "title": "대구상가임대 무권리 대형전시장 판매점 서구 중리동 대로변 주차 7대 약 518평 시설완비 매물번호:1865",
       "propNumber": "1865",
       "lastAt": 1798025685674
+    },
+    "1794379381067": {
+      "call": 1,
+      "kakao": 0,
+      "sms": 0,
+      "callback": 0,
+      "total": 1,
+      "title": "대구사무실임대 무권리 수성구 시지동 고산역초역세권 시설 및 인테리어 완비 대구상가임대 매물번호:1792",
+      "propNumber": "1792",
+      "lastAt": 1798088409534
     }
   },
   "recentInquiries": [
+    {
+      "channel": "call",
+      "postId": "1794379381067",
+      "propNumber": "1792",
+      "title": "대구사무실임대 무권리 수성구 시지동 고산역초역세권 시설 및 인테리어 완비 대구상가임대 매물번호:1792",
+      "device": "desktop",
+      "timestamp": 1798088409534,
+      "date": "2026. 12. 24. 오후 2:00:09"
+    },
     {
       "channel": "call",
       "postId": "1797557156147",
