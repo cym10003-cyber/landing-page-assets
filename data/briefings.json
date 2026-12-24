@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798082702510,
+  "updatedAt": 1798082738186,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "블리비의원 추천 매물리스트",
       "createdAt": "2026. 12. 23",
-      "updatedAt": 1798082703011,
+      "updatedAt": 1798082738757,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -654,7 +654,7 @@
             "evacuationNote": ""
           },
           "floorRows": [],
-          "title": "아레나스포츠센터 5층",
+          "title": "신매동 아레나스포츠센터 5층",
           "address": "대구광역시 수성구 신매동 567번지",
           "currentFloor": "지상 5층",
           "totalFloor": "지하 4층~지상 8층",
