@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798087486498,
+  "updatedAt": 1798087512648,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "블리비의원 추천 매물리스트",
       "createdAt": "2026. 12. 23",
-      "updatedAt": 1798087486443,
+      "updatedAt": 1798087512132,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -828,7 +828,7 @@
               },
               "areaDetail": {
                 "enabled": true,
-                "value": "전용 약 109평 (396.69㎡)"
+                "value": "전용 약 109평 (360.33㎡)"
               },
               "floorRestroom": {
                 "enabled": true,
