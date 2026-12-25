@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798178928835,
+  "updatedAt": 1798178991135,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "매물리스트",
       "createdAt": "2026. 12. 25",
-      "updatedAt": 1798178928798,
+      "updatedAt": 1798178992711,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -178,7 +178,7 @@
             "대로변/코너",
             "역세권"
           ],
-          "agentComment": "• 두산동 황금역 초역세권 한성스퀘어\n• 인테리어 완비, 시설 완비\n• 중앙홀 1개, 칸막이공간 5개, 탕비실공간 1개\n• 시설비 천장형냉난방기 2대 비용 300만원 있음\n• 주차 61대 (자주식 11대, 기계식 50대)\n• 현재 임차인주차, 고객주차 무료, 27년에는 주차정책이 변경될 수도 있음\n• 바로 옆 홈플러스주차장 월정기권 7.7만원, 평일당일주차 4000원, 휴일당일주차 3000원",
+          "agentComment": "• 두산동 황금역 초역세권 한성스퀘어\n• 인테리어 완비, 시설 완비\n• 중앙홀 1개, 칸막이공간 5개, 탕비실공간 1개\n• 시설비 천장형냉난방기 2대 비용 300만원 있음, 내부의 집기들은 제외됨.\n• 주차 61대 (자주식 11대, 기계식 50대)\n• 현재 임차인주차, 고객주차 무료, 27년에는 주차정책이 변경될 수도 있음\n• 바로 옆 홈플러스주차장 월정기권 7.7만원, 평일당일주차 4000원, 휴일당일주차 3000원",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@bc2ec9fa18febe4b5edda732f5996185503058be/images/post_img_1796359922303_99hc_KakaoTalk_20261204_081713667.png",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@555fe45b56dac8be05108f0b64f75daffc9e4c3c/images/post_img_1796359924262_w2i2_KakaoTalk_20261204_081713667_01.png",
