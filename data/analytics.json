@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 11566,
-  "todayPageviews": 37,
+  "totalPageviews": 11567,
+  "todayPageviews": 38,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -4129,11 +4129,11 @@
     },
     "2026-12-25": {
       "date": "2026-12-25",
-      "count": 37,
+      "count": 38,
       "uniqueCount": 16,
       "referrers": {
         "네이버 검색 (Search)": 12,
-        "직접 접속 / 카카오톡 링크": 8,
+        "직접 접속 / 카카오톡 링크": 9,
         "네이버 플레이스/지도": 2,
         "ChatGPT (AI 추천 검색)": 1
       },
