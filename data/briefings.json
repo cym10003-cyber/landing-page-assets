@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798178492303,
+  "updatedAt": 1798178752761,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "매물리스트",
       "createdAt": "2026. 12. 25",
-      "updatedAt": 1798178493025,
+      "updatedAt": 1798178753045,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -146,7 +146,7 @@
             "bcrFar": "",
             "mainUseStructure": "근린생활시설(의원)",
             "approvalDate": "2018.03.21",
-            "parkingInfo": "61대",
+            "parkingInfo": "61대(자주식 11대, 기계식 50대)",
             "elevatorInfo": "2대",
             "officialLandPrice": "",
             "direction": "남향",
@@ -240,7 +240,7 @@
           "districtReport": {
             "enabled": true,
             "zone": "수성구 두산동 · 황금역 도보 3분 · 지상 6층 · 전용 102㎡(30.85평)",
-            "axis1": "지하철 접근: 3호선 황금역(직선 약 180m · 도보 약 3분, 초역세권). 인접 도로: 청수로26길·동대구로·들안로·용학로. 건물 설비·입지: 주차 61대 · 승강기 2대 · 대로변/코너 입지.",
+            "axis1": "지하철 접근: 3호선 황금역(직선 약 180m · 도보 약 3분, 초역세권). 인접 도로: 청수로26길·동대구로·들안로·용학로. 건물 설비·입지: 주차 61대(자주식 11대, 기계식 50대) · 승강기 2대 · 대로변/코너 입지.",
             "axis2": "소재 권역: 대구 수성구 두산동. 수성못 유원지, 들안길 먹거리타운, 두산오거리 상업·주상복합 단지가 인접해 있습니다.",
             "axis3": "보증금 2,000만원 / 월세 120만원(부가세 별도 · 전용 평당 약 3.9만원) · 권리금 300만원. 규모·층수: 전용 102㎡(약 30.85평) · 공급 123.1814㎡(약 37.26평) · 전용률 82.8% · 지상 6층 (총 지하 1층~지상 7층). 건축물 현황: 주용도/구조 근린생활시설(의원) · 사용승인 2018.03.21 · 방향 남향(주출입구 기준). 공용관리비: 월 30만원(월세+관리비 월 150만원). 확인 스펙: 냉난방기 있음 · 인테리어 완비 · 즉시입주 가능.",
             "axis4": "건축물대장 주용도(근린생활시설(의원)) 확인 기준 · 지상 6층 · 전용 102㎡(약 30.85평) 중층 호실 기준: 일반 사무실·스타트업·전문직(세무/법무/노무) 오피스, 소규모 학원·교습소, 예약제 뷰티·상담 샵 등 고정 방문·업무 용도에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
@@ -389,9 +389,9 @@
             "landCategory": "",
             "roadAccess": "",
             "bcrFar": "",
-            "mainUseStructure": "근린생활시설(의원), (건축물 대장상 1종, 2종 구분이 없음)",
+            "mainUseStructure": "제1종근린생활시설(의원)",
             "approvalDate": "2018.04.24",
-            "parkingInfo": "93대",
+            "parkingInfo": "93대(자주식 11대, 기계식 82대)",
             "elevatorInfo": "2",
             "officialLandPrice": "",
             "direction": "남향",
@@ -402,8 +402,8 @@
             "evacuationNote": ""
           },
           "floorRows": [],
-          "title": "무권리 수성구 황금동 황금역 초역세권 대로변 주차편리한 JM타워",
-          "address": "대구광역시 수성구 황금동",
+          "title": "황금역 JM타워 2층 202호",
+          "address": "대구광역시 수성구 황금동 848-2번지",
           "currentFloor": "지상 2층",
           "totalFloor": "지하 2층~지상 12층",
           "floor": "지상 2층 / 총 지하 2층~지상 12층",
@@ -426,7 +426,7 @@
             "대로변/코너",
             "역세권"
           ],
-          "agentComment": "• 황금역 초역세권 대로변 무권리 사무실\n• 주차 93대, 주차 매우편리, 고정주차 2대 제공, 고객주차 무료\n• 추천업종 : 사무실 등",
+          "agentComment": "• 황금역 초역세권 대로변 무권리 사무실\n• 주차 93대(자주식 11대, 기계식 82대), 주차 매우편리, \n• 고정주차 2대 제공, 고객주차 무료\n• 인테리어비용 보전을 위해 렌트프리 6개월 제공",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@483e3bd248939337d2782734704860f8ae4997c9/images/post_img_1797385930700_uwhm_KakaoTalk_20261216_094615539_01.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@39c39222df6ac6b0ea91665b7c6965e330ce805e/images/post_img_1797385932239_dny7_KakaoTalk_20261216_094615539_02.jpg",
@@ -444,18 +444,56 @@
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@03648b69b08bc6430cfc8d2875c14556587c7286/images/post_img_1797385950945_sx6j_KakaoTalk_20261216_094615539_15.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e25fd1ed1f5e317aa4df82dc08c6452372eea42c/images/post_img_1797385953023_u21a_KakaoTalk_20261216_094615539_17.jpg"
           ],
-          "officialDocs": [],
+          "officialDocs": [
+            {
+              "id": "doc_1798178717504_a66g",
+              "docType": "건축물대장",
+              "fileName": "황금동 848-2 JM타워.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a014c18e31202423cd194c1c6bd7ac64f879da1d/docs/official_pdf_1798178706254_o9jg.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@9545c0a6764f833061ed97d23b951bfd660ab9e1/images/post_img_1798178709606_0nhi_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a4d926e4aeb37c2865557ad6d6dd72bacec30102/images/post_img_1798178712021_ape8_page_2.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@16cf21afe886b06804eda95c164ca60d4d68e424/images/post_img_1798178714326_75sx_page_3.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@46063b15f4c672a02345df7815d27bf7cbcfc651/images/post_img_1798178715991_04v9_page_4.png"
+              ],
+              "pageCount": 4,
+              "uploadedAt": 1798178717504
+            },
+            {
+              "id": "doc_1798178742465_q28a",
+              "docType": "건축물대장",
+              "fileName": "황금동 848-2 JM타워 202호.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@87b0b80cf717178e8a204483f1ce32484bc815a9/docs/official_pdf_1798178735959_ssbh.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ce664f93aa7b93fe7023fab38c4fa73abfd53c1e/images/post_img_1798178738042_bfty_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@cc5d49893058e86a11328b2a00883d84b3b3d7ce/images/post_img_1798178740262_jmlh_page_2.png"
+              ],
+              "pageCount": 2,
+              "uploadedAt": 1798178742465
+            },
+            {
+              "id": "doc_1798178751097_k5xs",
+              "docType": "도면",
+              "fileName": "2층 도면.jpg",
+              "pdfUrl": "",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@9bbe88aae244a9eb72df6acc978779849b533896/images/post_img_1798178748474_hgc9_2____.jpg"
+              ],
+              "pageCount": 1,
+              "uploadedAt": 1798178751097
+            }
+          ],
           "coordinates": [
-            35.84020421806313,
-            128.62287372350693
+            35.840456457646496,
+            128.62300845286077
           ],
           "districtReport": {
             "enabled": true,
-            "zone": "수성구 황금동 · 황금역 도보 2분 · 지상 2층 · 전용 93.6㎡(28.31평)",
-            "axis1": "지하철 접근: 3호선 황금역(직선 약 160m · 도보 약 2분, 초역세권). 인접 도로: 동대구로·청수로·들안로. 건물 설비·입지: 주차 93대 · 승강기 2 · 대로변/코너 입지.",
+            "zone": "수성구 황금동 · 황금역 도보 3분 · 지상 2층 · 전용 93.6㎡(28.31평)",
+            "axis1": "지하철 접근: 3호선 황금역(직선 약 180m · 도보 약 3분, 초역세권). 인접 도로: 동대구로·청수로·들안로. 건물 설비·입지: 주차 93대(자주식 11대, 기계식 82대) · 승강기 2 · 대로변/코너 입지.",
             "axis2": "소재 권역: 대구 수성구 황금동. 황금네거리 중심 상업·의료 시설, 캐슬골드파크 대단지 주거지 및 들안길 외식 상권이 인접해 있습니다.",
-            "axis3": "보증금 3,000만원 / 월세 130만원(부가세 별도 · 전용 평당 약 4.6만원) · 권리금 무권리. 규모·층수: 전용 93.6㎡(약 28.31평) · 공급 170.58㎡(약 51.6평) · 전용률 54.9% · 지상 2층 (총 지하 2층~지상 12층). 건축물 현황: 주용도/구조 근린생활시설(의원), (건축물 대장상 1종, 2종 구분이 없음) · 사용승인 2018.04.24 · 방향 남향(주출입구 기준). 공용관리비: 월 38.7만원(월세+관리비 월 168.7만원). 확인 스펙: 외부화장실 · 즉시입주 가능.",
-            "axis4": "건축물대장 주용도(근린생활시설(의원), (건축물 대장상 1종, 2종 구분이 없음)) 확인 기준 · 지상 2층 · 전용 93.6㎡(약 28.31평) 저층 호실 기준: 의원·미용실·에스테틱, 일반 사무실, 예약제 전문매장 등 2~3층 간판 가시성과 목적 방문을 활용하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "axis3": "보증금 3,000만원 / 월세 130만원(부가세 별도 · 전용 평당 약 4.6만원) · 권리금 무권리. 규모·층수: 전용 93.6㎡(약 28.31평) · 공급 170.58㎡(약 51.6평) · 전용률 54.9% · 지상 2층 (총 지하 2층~지상 12층). 건축물 현황: 주용도/구조 제1종근린생활시설(의원) · 사용승인 2018.04.24 · 방향 남향(주출입구 기준). 공용관리비: 월 38.7만원(월세+관리비 월 168.7만원). 확인 스펙: 외부화장실 · 즉시입주 가능.",
+            "axis4": "건축물대장 주용도(제1종근린생활시설(의원)) 확인 기준 · 지상 2층 · 전용 93.6㎡(약 28.31평) 저층 호실 기준: 의원·미용실·에스테틱, 일반 사무실, 예약제 전문매장 등 2~3층 간판 가시성과 목적 방문을 활용하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
           },
           "realTradeBrief": {
@@ -484,8 +522,8 @@
             "updatedAt": ""
           },
           "detailConditions": {
-            "enabled": false,
-            "expanded": false,
+            "enabled": true,
+            "expanded": true,
             "userUnchecked": false,
             "fields": {
               "buildingOverview": {
@@ -574,7 +612,15 @@
               }
             },
             "customRows": []
-          }
+          },
+          "_addressDirty": false,
+          "_geoReqToken": "1798178534471_0.8795289102735748",
+          "coordPrecision": "exact",
+          "coordSource": "vworld-browser-parcel",
+          "geocodedAddress": "대구광역시 수성구 황금동 848-2번지",
+          "roadAddress": "청수로 133",
+          "parcelAddress": "대구광역시 수성구 황금동 848-2",
+          "_lastGeocodedAddr": "대구광역시 수성구 황금동 848-2번지"
         }
       ]
     },
