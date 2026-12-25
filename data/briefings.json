@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798180056500,
+  "updatedAt": 1798180118772,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "매물리스트",
       "createdAt": "2026. 12. 25",
-      "updatedAt": 1798180057693,
+      "updatedAt": 1798180120121,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -316,7 +316,7 @@
               },
               "parkingHours": {
                 "enabled": true,
-                "value": "평일 오전 9시~오후 9시, 토요일 오전 9시~ 오후 4시, 일요일과 공유일은 휴무"
+                "value": "평일 오전 9시~오후 9시, 토요일 오전 9시~ 오후 4시, 일요일과 공유일 휴무"
               },
               "tenantFreeParking": {
                 "enabled": true,
