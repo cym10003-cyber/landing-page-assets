@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798179419692,
+  "updatedAt": 1798180028607,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "매물리스트",
       "createdAt": "2026. 12. 25",
-      "updatedAt": 1798179420908,
+      "updatedAt": 1798180029725,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -189,7 +189,8 @@
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@79aa792b21b4d1e6bd412a44df43067dbfd10a9b/images/post_img_1796359933566_zqiv_KakaoTalk_20261204_081713667_06.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@8ba77be17cf3cd9e3807593172273131ac034639/images/post_img_1796359936609_u564_KakaoTalk_20261204_081713667_07.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@6885dca280e9335eaa82835e19fc5b4d53920a65/images/post_img_1796359939343_sti5_KakaoTalk_20261204_081713667_08.jpg",
-            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@747fa5f2119a764a650fa4d0fffaf60ae772dae9/images/post_img_1796359942365_x72v_KakaoTalk_20261204_081713667_09.jpg"
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@747fa5f2119a764a650fa4d0fffaf60ae772dae9/images/post_img_1796359942365_x72v_KakaoTalk_20261204_081713667_09.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@b6d83003ae5bb7ccb588cc17106889f061af949a/images/post_img_1798180001826_zsoj_____.jpg"
           ],
           "officialDocs": [
             {
@@ -315,7 +316,7 @@
               },
               "parkingHours": {
                 "enabled": true,
-                "value": "평일 오전 9시~오후 8시30분, 토요일 오전 9시~ 오후 3시30분"
+                "value": "평일 오전 9시~오후 9시, 토요일 오전 9시~ 오후 4시, 일요일과 공유일은 휴무"
               },
               "tenantFreeParking": {
                 "enabled": true,
@@ -481,13 +482,13 @@
             }
           ],
           "coordinates": [
-            35.840456457646496,
-            128.62300845286077
+            35.84020421806313,
+            128.62287372350693
           ],
           "districtReport": {
             "enabled": true,
-            "zone": "수성구 황금동 · 황금역 도보 3분 · 지상 2층 · 전용 93.6㎡(28.31평)",
-            "axis1": "지하철 접근: 3호선 황금역(직선 약 180m · 도보 약 3분, 초역세권). 인접 도로: 동대구로·청수로·들안로. 건물 설비·입지: 주차 93대(자주식 11대, 기계식 82대) · 승강기 2 · 대로변/코너 입지.",
+            "zone": "수성구 황금동 · 황금역 도보 2분 · 지상 2층 · 전용 93.6㎡(28.31평)",
+            "axis1": "지하철 접근: 3호선 황금역(직선 약 160m · 도보 약 2분, 초역세권). 인접 도로: 동대구로·청수로·들안로. 건물 설비·입지: 주차 93대(자주식 11대, 기계식 82대) · 승강기 2 · 대로변/코너 입지.",
             "axis2": "소재 권역: 대구 수성구 황금동. 황금네거리 중심 상업·의료 시설, 캐슬골드파크 대단지 주거지 및 들안길 외식 상권이 인접해 있습니다.",
             "axis3": "보증금 3,000만원 / 월세 130만원(부가세 별도 · 전용 평당 약 4.6만원) · 권리금 무권리. 규모·층수: 전용 93.6㎡(약 28.31평) · 공급 170.58㎡(약 51.6평) · 전용률 54.9% · 지상 2층 (총 지하 2층~지상 12층). 건축물 현황: 주용도/구조 제1종근린생활시설(의원) · 사용승인 2018.04.24 · 방향 남향(주출입구 기준). 공용관리비: 월 38.7만원(월세+관리비 월 168.7만원). 확인 스펙: 외부화장실 · 즉시입주 가능.",
             "axis4": "건축물대장 주용도(제1종근린생활시설(의원)) 확인 기준 · 지상 2층 · 전용 93.6㎡(약 28.31평) 저층 호실 기준: 의원·미용실·에스테틱, 일반 사무실, 예약제 전문매장 등 2~3층 간판 가시성과 목적 방문을 활용하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
