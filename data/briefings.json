@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798177791037,
+  "updatedAt": 1798178492303,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "매물리스트",
       "createdAt": "2026. 12. 25",
-      "updatedAt": 1798177792123,
+      "updatedAt": 1798178493025,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -144,13 +144,13 @@
             "landCategory": "",
             "roadAccess": "",
             "bcrFar": "",
-            "mainUseStructure": "근린생활시설(의원), (건축물 대장상 1종, 2종 구분이 없음)",
+            "mainUseStructure": "근린생활시설(의원)",
             "approvalDate": "2018.03.21",
             "parkingInfo": "61대",
             "elevatorInfo": "2대",
             "officialLandPrice": "",
             "direction": "남향",
-            "directionBase": "건물 1층 주출입구 기준, 동쪽으로 들어가서 남쪽방면에 출입구가 있음",
+            "directionBase": "1층 주출입구",
             "rooms": "해당사항없음",
             "bathrooms": "2개",
             "moveInDate": "즉시 입주 (협의 가능)",
@@ -169,7 +169,7 @@
           "managementFee": 30,
           "maintVat": false,
           "individualManagementFee": "실비정산",
-          "premium": 2,
+          "premium": 300,
           "premiumText": "",
           "salePrice": 0,
           "badges": [
@@ -181,7 +181,7 @@
             "대로변/코너",
             "역세권"
           ],
-          "agentComment": "• 두산동 황금역 초역세권 한성스퀘어\n• 인테리어 완비, 시설 완비\n• 시설비 초소액(냉난방기비용) 있음",
+          "agentComment": "• 두산동 황금역 초역세권 한성스퀘어\n• 인테리어 완비, 시설 완비\n• 중앙홀 1개, 칸막이공간 5개, 탕비실공간 1개\n• 시설비 천장형냉난방기 2대 비용 300만원 있음\n• 주차 61대 (자주식 11대, 기계식 50대)\n• 현재 임차인주차, 고객주차 무료, 27년에는 주차정책이 변경될 수도 있음\n• 바로 옆 홈플러스주차장 월정기권 7.7만원, 평일당일주차 4000원, 휴일당일주차 3000원",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@bc2ec9fa18febe4b5edda732f5996185503058be/images/post_img_1796359922303_99hc_KakaoTalk_20261204_081713667.png",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@555fe45b56dac8be05108f0b64f75daffc9e4c3c/images/post_img_1796359924262_w2i2_KakaoTalk_20261204_081713667_01.png",
@@ -194,7 +194,45 @@
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@6885dca280e9335eaa82835e19fc5b4d53920a65/images/post_img_1796359939343_sti5_KakaoTalk_20261204_081713667_08.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@747fa5f2119a764a650fa4d0fffaf60ae772dae9/images/post_img_1796359942365_x72v_KakaoTalk_20261204_081713667_09.jpg"
           ],
-          "officialDocs": [],
+          "officialDocs": [
+            {
+              "id": "doc_1798178193093_8ul7",
+              "docType": "건축물대장",
+              "fileName": "두산동 99 한성스퀘어.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@7ba025669ee2ef23b8e5fbc0e0c33c95ef4ce015/docs/official_pdf_1798178182440_neyx.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c4cd9bdf9af5be54b50534012743d645943d614c/images/post_img_1798178184997_ipkb_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@8d757ad264dd4e3578a95102d778c877e385202a/images/post_img_1798178187209_2pjr_page_2.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@fb1eec9041fccfd1f334362ba6583f09ecc09cee/images/post_img_1798178189537_bdx5_page_3.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@8ff8a907bddedcb614a3fa3a730abd5e3cae61bb/images/post_img_1798178191569_ptvx_page_4.png"
+              ],
+              "pageCount": 4,
+              "uploadedAt": 1798178193093
+            },
+            {
+              "id": "doc_1798178205526_p620",
+              "docType": "건축물대장",
+              "fileName": "두산동 99 한성스퀘어 602호.pdf",
+              "pdfUrl": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a2be94afec2184e3e590a25fc712d174e6eedea3/docs/official_pdf_1798178199368_7hvx.pdf",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@3086faac13a84c5ee1ef6d7c885e8eace2da0cfe/images/post_img_1798178200961_km7u_page_1.png",
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@09fa72a298e0b642aac9a81733c13a908298f67b/images/post_img_1798178203331_k4we_page_2.png"
+              ],
+              "pageCount": 2,
+              "uploadedAt": 1798178205526
+            },
+            {
+              "id": "doc_1798178231391_7pda",
+              "docType": "도면",
+              "fileName": "인테리어업체 도면.png",
+              "pdfUrl": "",
+              "pageImages": [
+                "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@88dfce1ca1f7b3cf37ce3fc2bedcd8894d99e677/images/post_img_1798178229078_35kj__________.png"
+              ],
+              "pageCount": 1,
+              "uploadedAt": 1798178231391
+            }
+          ],
           "coordinates": [
             35.83818051478366,
             128.6222000434501
@@ -204,8 +242,8 @@
             "zone": "수성구 두산동 · 황금역 도보 3분 · 지상 6층 · 전용 102㎡(30.85평)",
             "axis1": "지하철 접근: 3호선 황금역(직선 약 180m · 도보 약 3분, 초역세권). 인접 도로: 청수로26길·동대구로·들안로·용학로. 건물 설비·입지: 주차 61대 · 승강기 2대 · 대로변/코너 입지.",
             "axis2": "소재 권역: 대구 수성구 두산동. 수성못 유원지, 들안길 먹거리타운, 두산오거리 상업·주상복합 단지가 인접해 있습니다.",
-            "axis3": "보증금 2,000만원 / 월세 120만원(부가세 별도 · 전용 평당 약 3.9만원) · 권리금 2만원. 규모·층수: 전용 102㎡(약 30.85평) · 공급 123.1814㎡(약 37.26평) · 전용률 82.8% · 지상 6층 (총 지하 1층~지상 7층). 건축물 현황: 주용도/구조 근린생활시설(의원), (건축물 대장상 1종, 2종 구분이 없음) · 사용승인 2018.03.21 · 방향 남향(주출입구 기준). 공용관리비: 월 30만원(월세+관리비 월 150만원). 확인 스펙: 냉난방기 있음 · 인테리어 완비 · 즉시입주 가능.",
-            "axis4": "건축물대장 주용도(근린생활시설(의원), (건축물 대장상 1종, 2종 구분이 없음)) 확인 기준 · 지상 6층 · 전용 102㎡(약 30.85평) 중층 호실 기준: 일반 사무실·스타트업·전문직(세무/법무/노무) 오피스, 소규모 학원·교습소, 예약제 뷰티·상담 샵 등 고정 방문·업무 용도에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "axis3": "보증금 2,000만원 / 월세 120만원(부가세 별도 · 전용 평당 약 3.9만원) · 권리금 300만원. 규모·층수: 전용 102㎡(약 30.85평) · 공급 123.1814㎡(약 37.26평) · 전용률 82.8% · 지상 6층 (총 지하 1층~지상 7층). 건축물 현황: 주용도/구조 근린생활시설(의원) · 사용승인 2018.03.21 · 방향 남향(주출입구 기준). 공용관리비: 월 30만원(월세+관리비 월 150만원). 확인 스펙: 냉난방기 있음 · 인테리어 완비 · 즉시입주 가능.",
+            "axis4": "건축물대장 주용도(근린생활시설(의원)) 확인 기준 · 지상 6층 · 전용 102㎡(약 30.85평) 중층 호실 기준: 일반 사무실·스타트업·전문직(세무/법무/노무) 오피스, 소규모 학원·교습소, 예약제 뷰티·상담 샵 등 고정 방문·업무 용도에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
           },
           "realTradeBrief": {
@@ -240,15 +278,15 @@
             "fields": {
               "buildingOverview": {
                 "enabled": true,
-                "value": ""
+                "value": "지하 1층~지상 7층"
               },
               "areaDetail": {
                 "enabled": true,
-                "value": ""
+                "value": "공급 약 37.26평 (123.1814㎡) 전용 약 30.85평 (102㎡)"
               },
               "floorRestroom": {
                 "enabled": true,
-                "value": ""
+                "value": "외부화장실 2개"
               },
               "disabledRestroom": {
                 "enabled": true,
@@ -256,23 +294,23 @@
               },
               "completionDate": {
                 "enabled": true,
-                "value": ""
+                "value": "2018.03.21"
               },
               "prevBusiness": {
                 "enabled": true,
-                "value": ""
+                "value": "심리상담센터"
               },
               "interiorState": {
                 "enabled": true,
-                "value": ""
+                "value": "천장형냉난방기 2대, 중앙홀 1개, 칸막이공간 5개, 탕비실 공간 1개"
               },
               "parkingSelfCount": {
                 "enabled": true,
-                "value": ""
+                "value": "자주식 11대"
               },
               "parkingMechCount": {
                 "enabled": true,
-                "value": ""
+                "value": "기계식 50대"
               },
               "parkingStaff": {
                 "enabled": true,
@@ -280,23 +318,23 @@
               },
               "parkingHours": {
                 "enabled": true,
-                "value": ""
+                "value": "평일 오전 9시~오후 8시30분, 토요일 오전 9시~ 오후 3시30분"
               },
               "tenantFreeParking": {
                 "enabled": true,
-                "value": ""
+                "value": "입주사 주차 무료"
               },
               "visitorParkingPolicy": {
                 "enabled": true,
-                "value": ""
+                "value": "고객주차 무료"
               },
               "signageAllowed": {
                 "enabled": true,
-                "value": ""
+                "value": "외부 돌출간판 가능"
               },
               "signageLocation": {
                 "enabled": true,
-                "value": ""
+                "value": "외부 돌출간판, 건물 외벽 현수막"
               },
               "ceilingHeight": {
                 "enabled": true,
@@ -332,7 +370,8 @@
           "geocodedAddress": "대구광역시 수성구 두산동 99번지",
           "roadAddress": "청수로26길 36",
           "parcelAddress": "대구광역시 수성구 두산동 99",
-          "_lastGeocodedAddr": "대구광역시 수성구 두산동 99번지"
+          "_lastGeocodedAddr": "대구광역시 수성구 두산동 99번지",
+          "autoSyncPost": false
         },
         {
           "itemId": "item_1798176427287_fhio",
