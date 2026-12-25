@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798178752761,
+  "updatedAt": 1798178919113,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "매물리스트",
       "createdAt": "2026. 12. 25",
-      "updatedAt": 1798178753045,
+      "updatedAt": 1798178920386,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -109,7 +109,6 @@
       "showDetailConditions": true,
       "generalNote": "오늘 최가네부동산과 함께 보신 매물 비교 리포트입니다.",
       "attachedMemoIds": [
-        "memo_doc_rent",
         "memo_special_terms_rent"
       ],
       "customerPicks": [],
@@ -528,15 +527,15 @@
             "fields": {
               "buildingOverview": {
                 "enabled": true,
-                "value": ""
+                "value": "지하 2층~지상 12층"
               },
               "areaDetail": {
                 "enabled": true,
-                "value": ""
+                "value": "공급 약 51.6평 (170.58㎡), 전용 약 28.31평 (93.6㎡)"
               },
               "floorRestroom": {
                 "enabled": true,
-                "value": ""
+                "value": "외부화장실 3개 (남자 1개, 여자 1개, 장애인 1개)"
               },
               "disabledRestroom": {
                 "enabled": true,
@@ -544,7 +543,7 @@
               },
               "completionDate": {
                 "enabled": true,
-                "value": ""
+                "value": "2018.04.24"
               },
               "prevBusiness": {
                 "enabled": true,
@@ -552,15 +551,15 @@
               },
               "interiorState": {
                 "enabled": true,
-                "value": ""
+                "value": "철거완료"
               },
               "parkingSelfCount": {
                 "enabled": true,
-                "value": ""
+                "value": "자주식 11대"
               },
               "parkingMechCount": {
                 "enabled": true,
-                "value": ""
+                "value": "기계식 82대"
               },
               "parkingStaff": {
                 "enabled": true,
@@ -568,23 +567,23 @@
               },
               "parkingHours": {
                 "enabled": true,
-                "value": ""
+                "value": "평일 오전 9시~오후 10시, 토요일 오전 9시~오후 5시, 일요일과 공휴일 휴무"
               },
               "tenantFreeParking": {
                 "enabled": true,
-                "value": ""
+                "value": "고정주차 2대"
               },
               "visitorParkingPolicy": {
                 "enabled": true,
-                "value": ""
+                "value": "고객주차 무료"
               },
               "signageAllowed": {
                 "enabled": true,
-                "value": ""
+                "value": "간판 설치 가능"
               },
               "signageLocation": {
                 "enabled": true,
-                "value": ""
+                "value": "위치는 관리소장님과 협의"
               },
               "ceilingHeight": {
                 "enabled": true,
