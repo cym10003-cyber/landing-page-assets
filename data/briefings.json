@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798179044290,
+  "updatedAt": 1798179288648,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "매물리스트",
       "createdAt": "2026. 12. 25",
-      "updatedAt": 1798179045907,
+      "updatedAt": 1798179290118,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -279,7 +279,7 @@
               },
               "areaDetail": {
                 "enabled": true,
-                "value": "공급 약 37.26평 (123.1814㎡) 전용 약 30.85평 (102㎡)"
+                "value": "공급 약 37.26평 (123.1814㎡), 전용 약 30.85평 (102㎡)"
               },
               "floorRestroom": {
                 "enabled": true,
