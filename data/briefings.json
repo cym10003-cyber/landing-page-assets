@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798176430393,
+  "updatedAt": 1798177791037,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "매물리스트",
       "createdAt": "2026. 12. 25",
-      "updatedAt": 1798176427457,
+      "updatedAt": 1798177792123,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -106,7 +106,7 @@
       "showRealTradeBrief": false,
       "showCommercialBrief": false,
       "showFireSafetyBrief": false,
-      "showDetailConditions": false,
+      "showDetailConditions": true,
       "generalNote": "오늘 최가네부동산과 함께 보신 매물 비교 리포트입니다.",
       "attachedMemoIds": [
         "memo_doc_rent",
@@ -157,8 +157,8 @@
             "evacuationNote": ""
           },
           "floorRows": [],
-          "title": "황금역 두산동 시설완비 인테리어완비 주차편리한 상가임대",
-          "address": "대구광역시 수성구 두산동",
+          "title": "황금역 한성스퀘어 6층 602호",
+          "address": "대구광역시 수성구 두산동 99번지",
           "currentFloor": "지상 6층",
           "totalFloor": "지하 1층~지상 7층",
           "floor": "지상 6층 / 총 지하 1층~지상 7층",
@@ -196,13 +196,13 @@
           ],
           "officialDocs": [],
           "coordinates": [
-            35.837981126875114,
-            128.622160255909
+            35.83818051478366,
+            128.6222000434501
           ],
           "districtReport": {
             "enabled": true,
             "zone": "수성구 두산동 · 황금역 도보 3분 · 지상 6층 · 전용 102㎡(30.85평)",
-            "axis1": "지하철 접근: 3호선 황금역(직선 약 190m · 도보 약 3분, 초역세권). 인접 도로: 동대구로·들안로·용학로. 건물 설비·입지: 주차 61대 · 승강기 2대 · 대로변/코너 입지.",
+            "axis1": "지하철 접근: 3호선 황금역(직선 약 180m · 도보 약 3분, 초역세권). 인접 도로: 청수로26길·동대구로·들안로·용학로. 건물 설비·입지: 주차 61대 · 승강기 2대 · 대로변/코너 입지.",
             "axis2": "소재 권역: 대구 수성구 두산동. 수성못 유원지, 들안길 먹거리타운, 두산오거리 상업·주상복합 단지가 인접해 있습니다.",
             "axis3": "보증금 2,000만원 / 월세 120만원(부가세 별도 · 전용 평당 약 3.9만원) · 권리금 2만원. 규모·층수: 전용 102㎡(약 30.85평) · 공급 123.1814㎡(약 37.26평) · 전용률 82.8% · 지상 6층 (총 지하 1층~지상 7층). 건축물 현황: 주용도/구조 근린생활시설(의원), (건축물 대장상 1종, 2종 구분이 없음) · 사용승인 2018.03.21 · 방향 남향(주출입구 기준). 공용관리비: 월 30만원(월세+관리비 월 150만원). 확인 스펙: 냉난방기 있음 · 인테리어 완비 · 즉시입주 가능.",
             "axis4": "건축물대장 주용도(근린생활시설(의원), (건축물 대장상 1종, 2종 구분이 없음)) 확인 기준 · 지상 6층 · 전용 102㎡(약 30.85평) 중층 호실 기준: 일반 사무실·스타트업·전문직(세무/법무/노무) 오피스, 소규모 학원·교습소, 예약제 뷰티·상담 샵 등 고정 방문·업무 용도에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
@@ -234,8 +234,8 @@
             "updatedAt": ""
           },
           "detailConditions": {
-            "enabled": false,
-            "expanded": false,
+            "enabled": true,
+            "expanded": true,
             "userUnchecked": false,
             "fields": {
               "buildingOverview": {
@@ -324,7 +324,15 @@
               }
             },
             "customRows": []
-          }
+          },
+          "_addressDirty": false,
+          "_geoReqToken": "1798177768477_0.8288225500532356",
+          "coordPrecision": "exact",
+          "coordSource": "vworld-browser-parcel",
+          "geocodedAddress": "대구광역시 수성구 두산동 99번지",
+          "roadAddress": "청수로26길 36",
+          "parcelAddress": "대구광역시 수성구 두산동 99",
+          "_lastGeocodedAddr": "대구광역시 수성구 두산동 99번지"
         },
         {
           "itemId": "item_1798176427287_fhio",
