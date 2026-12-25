@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798179015299,
+  "updatedAt": 1798179044290,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "매물리스트",
       "createdAt": "2026. 12. 25",
-      "updatedAt": 1798179016772,
+      "updatedAt": 1798179045907,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -423,7 +423,7 @@
             "대로변/코너",
             "역세권"
           ],
-          "agentComment": "• 황금역 초역세권 대로변 무권리 사무실\n• 주차 93대(자주식 11대, 기계식 82대), 주차 매우편리, \n• 고정주차 2대 제공, 고객주차 무료\n• 인테리어비용 보전을 위해 렌트프리 6개월 제공",
+          "agentComment": "• 황금역 초역세권 대로변 무권리 사무실\n• 주차 93대(자주식 11대, 기계식 82대), 주차 매우편리\n• 고정주차 2대 제공, 고객주차 무료\n• 인테리어비용 보전을 위해 렌트프리 6개월 제공",
           "photos": [
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@483e3bd248939337d2782734704860f8ae4997c9/images/post_img_1797385930700_uwhm_KakaoTalk_20261216_094615539_01.jpg",
             "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@39c39222df6ac6b0ea91665b7c6965e330ce805e/images/post_img_1797385932239_dny7_KakaoTalk_20261216_094615539_02.jpg",
