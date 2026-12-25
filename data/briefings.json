@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798176412425,
+  "updatedAt": 1798176430393,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "매물리스트",
       "createdAt": "2026. 12. 25",
-      "updatedAt": 1798176409610,
+      "updatedAt": 1798176427457,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -206,6 +206,209 @@
             "axis2": "소재 권역: 대구 수성구 두산동. 수성못 유원지, 들안길 먹거리타운, 두산오거리 상업·주상복합 단지가 인접해 있습니다.",
             "axis3": "보증금 2,000만원 / 월세 120만원(부가세 별도 · 전용 평당 약 3.9만원) · 권리금 2만원. 규모·층수: 전용 102㎡(약 30.85평) · 공급 123.1814㎡(약 37.26평) · 전용률 82.8% · 지상 6층 (총 지하 1층~지상 7층). 건축물 현황: 주용도/구조 근린생활시설(의원), (건축물 대장상 1종, 2종 구분이 없음) · 사용승인 2018.03.21 · 방향 남향(주출입구 기준). 공용관리비: 월 30만원(월세+관리비 월 150만원). 확인 스펙: 냉난방기 있음 · 인테리어 완비 · 즉시입주 가능.",
             "axis4": "건축물대장 주용도(근린생활시설(의원), (건축물 대장상 1종, 2종 구분이 없음)) 확인 기준 · 지상 6층 · 전용 102㎡(약 30.85평) 중층 호실 기준: 일반 사무실·스타트업·전문직(세무/법무/노무) 오피스, 소규모 학원·교습소, 예약제 뷰티·상담 샵 등 고정 방문·업무 용도에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
+            "manualEdited": false
+          },
+          "realTradeBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "commercialBrief": {
+            "enabled": false,
+            "title": "",
+            "body": "",
+            "updatedAt": ""
+          },
+          "fireSafetyBrief": {
+            "enabled": false,
+            "bizType": "",
+            "floorType": "",
+            "areaSqm": 0,
+            "status": "",
+            "badge": "소방 · 다중이용업 참고",
+            "title": "",
+            "body": "",
+            "specialClause": "",
+            "confirmSheetText": "",
+            "updatedAt": ""
+          },
+          "detailConditions": {
+            "enabled": false,
+            "expanded": false,
+            "userUnchecked": false,
+            "fields": {
+              "buildingOverview": {
+                "enabled": true,
+                "value": ""
+              },
+              "areaDetail": {
+                "enabled": true,
+                "value": ""
+              },
+              "floorRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "disabledRestroom": {
+                "enabled": true,
+                "value": ""
+              },
+              "completionDate": {
+                "enabled": true,
+                "value": ""
+              },
+              "prevBusiness": {
+                "enabled": true,
+                "value": ""
+              },
+              "interiorState": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingSelfCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingMechCount": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingStaff": {
+                "enabled": true,
+                "value": ""
+              },
+              "parkingHours": {
+                "enabled": true,
+                "value": ""
+              },
+              "tenantFreeParking": {
+                "enabled": true,
+                "value": ""
+              },
+              "visitorParkingPolicy": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageAllowed": {
+                "enabled": true,
+                "value": ""
+              },
+              "signageLocation": {
+                "enabled": true,
+                "value": ""
+              },
+              "ceilingHeight": {
+                "enabled": true,
+                "value": ""
+              },
+              "powerCapacity": {
+                "enabled": true,
+                "value": ""
+              },
+              "hvacSystem": {
+                "enabled": true,
+                "value": ""
+              },
+              "waterGasInfra": {
+                "enabled": true,
+                "value": ""
+              },
+              "moveInRentFree": {
+                "enabled": true,
+                "value": ""
+              },
+              "restorationScope": {
+                "enabled": true,
+                "value": ""
+              }
+            },
+            "customRows": []
+          }
+        },
+        {
+          "itemId": "item_1798176427287_fhio",
+          "postId": "1797386128562",
+          "propNo": "1213",
+          "tradeType": "rent",
+          "isBuilding": false,
+          "buildingSpec": {
+            "exclusiveArea": "약 28.31평 (93.6㎡)",
+            "supplyArea": "약 51.6평 (170.58㎡)",
+            "landArea": "",
+            "buildingArea": "",
+            "grossFloorArea": "",
+            "zoning": "",
+            "landCategory": "",
+            "roadAccess": "",
+            "bcrFar": "",
+            "mainUseStructure": "근린생활시설(의원), (건축물 대장상 1종, 2종 구분이 없음)",
+            "approvalDate": "2018.04.24",
+            "parkingInfo": "93대",
+            "elevatorInfo": "2",
+            "officialLandPrice": "",
+            "direction": "남향",
+            "directionBase": "건물 1층 주출입구 기준",
+            "rooms": "해당사항없음",
+            "bathrooms": "3개 (외부화장실, 남자1, 여자1, 장애인1)",
+            "moveInDate": "즉시 입주 (협의 가능)",
+            "evacuationNote": ""
+          },
+          "floorRows": [],
+          "title": "무권리 수성구 황금동 황금역 초역세권 대로변 주차편리한 JM타워",
+          "address": "대구광역시 수성구 황금동",
+          "currentFloor": "지상 2층",
+          "totalFloor": "지하 2층~지상 12층",
+          "floor": "지상 2층 / 총 지하 2층~지상 12층",
+          "area": "전용 약 28.31평 (93.6㎡)",
+          "deposit": 3000,
+          "rent": 130,
+          "rentVat": true,
+          "managementFee": 38.7,
+          "maintVat": false,
+          "individualManagementFee": "실비정산",
+          "premium": 0,
+          "premiumText": "무권리",
+          "salePrice": 0,
+          "badges": [
+            "주차 편함",
+            "엘리베이터 유",
+            "외부화장실",
+            "무권리",
+            "즉시입주 가능",
+            "대로변/코너",
+            "역세권"
+          ],
+          "agentComment": "• 황금역 초역세권 대로변 무권리 사무실\n• 주차 93대, 주차 매우편리, 고정주차 2대 제공, 고객주차 무료\n• 추천업종 : 사무실 등",
+          "photos": [
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@483e3bd248939337d2782734704860f8ae4997c9/images/post_img_1797385930700_uwhm_KakaoTalk_20261216_094615539_01.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@39c39222df6ac6b0ea91665b7c6965e330ce805e/images/post_img_1797385932239_dny7_KakaoTalk_20261216_094615539_02.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e5cf1a63a978763a84becf39fa6bf7ee1324586a/images/post_img_1797385933680_hamk_KakaoTalk_20261216_094615539_03.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@128b910dbe7c485c1d5b37c7b1e90dfdc78062f6/images/post_img_1797385935084_i7rz_KakaoTalk_20261216_094615539_04.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@92169f71f10ebf79bfa9fe572e32aee734a4b7ae/images/post_img_1797385936483_rt8h_KakaoTalk_20261216_094615539_05.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e789d09cfed88302889c48b7fe83ce006657f873/images/post_img_1797385937900_1c85_KakaoTalk_20261216_094615539_06.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@972dfb1e48decbfbb1c78460bad1d9e4ef3b6eff/images/post_img_1797385939871_vxro_KakaoTalk_20261216_094615539_07.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c6ef5e44ca3b336247cb5124cd2f4676971b3381/images/post_img_1797385941647_v16c_KakaoTalk_20261216_094615539_09.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@5627f137ab1bff1510dbb4a9c2890ce8848c3ac8/images/post_img_1797385943047_ydro_KakaoTalk_20261216_094615539_10.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@23de63b0602673636c94b772305393560c674f91/images/post_img_1797385944672_emmp_KakaoTalk_20261216_094615539_11.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@6be44ae47fa0abd500b8e67ba2bde17f6f569848/images/post_img_1797385946609_egg9_KakaoTalk_20261216_094615539_12.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@010a97582f707acb720c49f7e8fac5a3bba0112e/images/post_img_1797385947938_hp9p_KakaoTalk_20261216_094615539_13.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@052d0f885cc80fd63f65633e9dc74227850b517f/images/post_img_1797385949390_w0z9_KakaoTalk_20261216_094615539_14.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@03648b69b08bc6430cfc8d2875c14556587c7286/images/post_img_1797385950945_sx6j_KakaoTalk_20261216_094615539_15.jpg",
+            "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@e25fd1ed1f5e317aa4df82dc08c6452372eea42c/images/post_img_1797385953023_u21a_KakaoTalk_20261216_094615539_17.jpg"
+          ],
+          "officialDocs": [],
+          "coordinates": [
+            35.84020421806313,
+            128.62287372350693
+          ],
+          "districtReport": {
+            "enabled": true,
+            "zone": "수성구 황금동 · 황금역 도보 2분 · 지상 2층 · 전용 93.6㎡(28.31평)",
+            "axis1": "지하철 접근: 3호선 황금역(직선 약 160m · 도보 약 2분, 초역세권). 인접 도로: 동대구로·청수로·들안로. 건물 설비·입지: 주차 93대 · 승강기 2 · 대로변/코너 입지.",
+            "axis2": "소재 권역: 대구 수성구 황금동. 황금네거리 중심 상업·의료 시설, 캐슬골드파크 대단지 주거지 및 들안길 외식 상권이 인접해 있습니다.",
+            "axis3": "보증금 3,000만원 / 월세 130만원(부가세 별도 · 전용 평당 약 4.6만원) · 권리금 무권리. 규모·층수: 전용 93.6㎡(약 28.31평) · 공급 170.58㎡(약 51.6평) · 전용률 54.9% · 지상 2층 (총 지하 2층~지상 12층). 건축물 현황: 주용도/구조 근린생활시설(의원), (건축물 대장상 1종, 2종 구분이 없음) · 사용승인 2018.04.24 · 방향 남향(주출입구 기준). 공용관리비: 월 38.7만원(월세+관리비 월 168.7만원). 확인 스펙: 외부화장실 · 즉시입주 가능.",
+            "axis4": "건축물대장 주용도(근린생활시설(의원), (건축물 대장상 1종, 2종 구분이 없음)) 확인 기준 · 지상 2층 · 전용 93.6㎡(약 28.31평) 저층 호실 기준: 의원·미용실·에스테틱, 일반 사무실, 예약제 전문매장 등 2~3층 간판 가시성과 목적 방문을 활용하는 업종에 적합합니다. ※ 업종별 인허가·건축물대장 용도 기준은 계약 전 최종 확인 적용.",
             "manualEdited": false
           },
           "realTradeBrief": {
