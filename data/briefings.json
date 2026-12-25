@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798180927638,
+  "updatedAt": 1798184580865,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -110,11 +110,17 @@
       "generalNote": "오늘 최가네부동산과 함께 보신 매물 비교 리포트입니다.",
       "attachedMemoIds": [],
       "customerPicks": [],
-      "viewCount": 1,
-      "lastViewedAt": "12. 25. 15:41",
-      "lastViewedTs": 1798180906947,
+      "viewCount": 2,
+      "lastViewedAt": "12. 25. 16:43",
+      "lastViewedTs": 1798184580865,
       "lastViewDevice": "모바일",
       "viewHistory": [
+        {
+          "at": "12. 25. 16:43",
+          "ts": 1798184580865,
+          "device": "모바일",
+          "staySec": 0
+        },
         {
           "at": "12. 25. 15:41",
           "ts": 1798180906947,
@@ -129,7 +135,7 @@
       "mapClickCount": 0,
       "favCount": 0,
       "lastEngagedTs": 1798180927638,
-      "lastNotifyTs": 1798180906947,
+      "lastNotifyTs": 1798184580865,
       "notifyOnView": true,
       "items": [
         {
