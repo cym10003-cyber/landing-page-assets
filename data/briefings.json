@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798178991135,
+  "updatedAt": 1798179015299,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "매물리스트",
       "createdAt": "2026. 12. 25",
-      "updatedAt": 1798178992711,
+      "updatedAt": 1798179016772,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -545,7 +545,7 @@
               },
               "prevBusiness": {
                 "enabled": true,
-                "value": ""
+                "value": "건설사"
               },
               "interiorState": {
                 "enabled": true,
