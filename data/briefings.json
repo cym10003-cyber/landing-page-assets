@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798178919113,
+  "updatedAt": 1798178921760,
   "memos": [
     {
       "id": "memo_mxfcsqil",
@@ -92,7 +92,7 @@
       "customerPhone": "",
       "title": "매물리스트",
       "createdAt": "2026. 12. 25",
-      "updatedAt": 1798178920386,
+      "updatedAt": 1798178921267,
       "expiresAt": "",
       "blindAddress": false,
       "showComparisonTable": true,
@@ -108,9 +108,7 @@
       "showFireSafetyBrief": false,
       "showDetailConditions": true,
       "generalNote": "오늘 최가네부동산과 함께 보신 매물 비교 리포트입니다.",
-      "attachedMemoIds": [
-        "memo_special_terms_rent"
-      ],
+      "attachedMemoIds": [],
       "customerPicks": [],
       "viewCount": 0,
       "lastViewedAt": "",
