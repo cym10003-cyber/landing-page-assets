@@ -4047,8 +4047,8 @@
       "inquiries": {
         "call": 0,
         "kakao": 0,
-        "callback": 0,
-        "total": 0
+        "callback": 1,
+        "total": 1
       }
     }
   },
@@ -7965,8 +7965,8 @@
     "call": 8,
     "kakao": 1,
     "sms": 0,
-    "callback": 5,
-    "total": 14
+    "callback": 6,
+    "total": 15
   },
   "postInquiries": {
     "1793769183620": {
@@ -8041,6 +8041,15 @@
     }
   },
   "recentInquiries": [
+    {
+      "channel": "callback",
+      "postId": "general",
+      "propNumber": "",
+      "title": "홈페이지 공통 문의",
+      "device": "mobile",
+      "timestamp": 1798366953561,
+      "date": "2026. 12. 27. 오후 7:22:33"
+    },
     {
       "channel": "call",
       "postId": "1794379381067",
