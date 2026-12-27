@@ -1,5 +1,13 @@
 [
   {
+    "query": "서문시장",
+    "source": "홈페이지 검색",
+    "device": "mobile",
+    "timestamp": 1798382527947,
+    "date": "2026. 12. 27. 오후 11:42:07",
+    "dateKey": "2026-12-27"
+  },
+  {
     "query": "사무실",
     "source": "홈페이지 검색",
     "device": "desktop",
