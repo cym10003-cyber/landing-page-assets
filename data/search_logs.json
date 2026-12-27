@@ -1,5 +1,13 @@
 [
   {
+    "query": "대신동",
+    "source": "홈페이지 검색",
+    "device": "mobile",
+    "timestamp": 1798382537594,
+    "date": "2026. 12. 27. 오후 11:42:17",
+    "dateKey": "2026-12-27"
+  },
+  {
     "query": "서문시장",
     "source": "홈페이지 검색",
     "device": "mobile",
