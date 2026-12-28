@@ -1,6 +1,6 @@
 {
-  "totalPageviews": 11722,
-  "todayPageviews": 48,
+  "totalPageviews": 11723,
+  "todayPageviews": 49,
   "dailyHistory": {
     "2026-10-30": {
       "date": "2026-10-30",
@@ -3960,12 +3960,12 @@
     },
     "2026-12-28": {
       "date": "2026-12-28",
-      "count": 48,
-      "uniqueCount": 15,
+      "count": 49,
+      "uniqueCount": 16,
       "referrers": {
         "네이버 검색 (Search)": 4,
         "ChatGPT (AI 추천 검색)": 1,
-        "직접 접속 / 카카오톡 링크": 11,
+        "직접 접속 / 카카오톡 링크": 12,
         "다음 / 카카오": 1,
         "구글 (Google)": 1
       },
@@ -7917,7 +7917,7 @@
     }
   },
   "todayDate": "2026-12-28",
-  "todayUniqueVisitors": 15,
+  "todayUniqueVisitors": 16,
   "inquiries": {
     "call": 8,
     "kakao": 1,
