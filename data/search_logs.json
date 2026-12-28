@@ -1,5 +1,13 @@
 [
   {
+    "query": "1654",
+    "source": "홈페이지 검색",
+    "device": "desktop",
+    "timestamp": 1798453219072,
+    "date": "2026. 12. 28. 오후 7:20:19",
+    "dateKey": "2026-12-28"
+  },
+  {
     "query": "대신동",
     "source": "홈페이지 검색",
     "device": "mobile",
