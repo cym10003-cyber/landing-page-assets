@@ -1,5 +1,13 @@
 [
   {
+    "query": "대구 사무실",
+    "source": "홈페이지 검색",
+    "device": "desktop",
+    "timestamp": 1798601305808,
+    "date": "2026. 12. 30. 오후 12:28:25",
+    "dateKey": "2026-12-30"
+  },
+  {
     "query": "사무실",
     "source": "홈페이지 검색",
     "device": "desktop",
