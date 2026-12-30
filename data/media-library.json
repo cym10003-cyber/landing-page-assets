@@ -1,6 +1,106 @@
 {
-  "updatedAt": 1798615013686,
+  "updatedAt": 1798627597116,
   "items": [
+    {
+      "id": "ml_reels_post_1797830304270",
+      "kind": "reels",
+      "category": "매물 9:16 릴스",
+      "title": "[매물#1868] 대구상가임대 무권리 수성구 만촌동 만촌역태왕디아너스아파트 달구벌대로 실제 1층",
+      "subtitle": "9:16 릴스 · 4컷 · 약 12.0초 · 🌃 미드나잇 맵 브로셔",
+      "tags": [
+        "9:16릴스",
+        "대구부동산",
+        "매물1868"
+      ],
+      "status": "draft",
+      "dmKeyword": "",
+      "propNo": "1868",
+      "postId": "1797830304270",
+      "sourceProjectId": "",
+      "coverThumb": "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@cf9d9924353b9e60832e036bf026ec0a80e8534b/images/post_img_1797830179975_fj13_____.jpg",
+      "mode": "realestate",
+      "theme": "midnight_map_brochure",
+      "useCardPhotos": true,
+      "photoUrls": [
+        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@cf9d9924353b9e60832e036bf026ec0a80e8534b/images/post_img_1797830179975_fj13_____.jpg"
+      ],
+      "videoUrls": [],
+      "cards": [],
+      "reelsScenes": [
+        {
+          "id": "sc4",
+          "type": "photo",
+          "photoIdx": 0,
+          "noPhoto": false,
+          "shotRecipe": "auto",
+          "aiStaged": false,
+          "aiStageLabel": "",
+          "duration": 3,
+          "badge": "실사진 · 위치 지도 안내",
+          "eyebrow": "",
+          "bigStat": "",
+          "headline": "댓글에 \"1868\" 남겨주세요",
+          "subtext": "내부 실사진과 정확한 위치 지도 링크를 DM으로 보내드립니다",
+          "script": "내부 실사진과 정확한 위치가 궁금하시면 댓글에 1868 남겨주세요. 확인하시는 대로 지도 링크와 상세 자료를 보내드리겠습니다."
+        },
+        {
+          "id": "sc-mm-map",
+          "type": "photo",
+          "photoIdx": -1,
+          "noPhoto": true,
+          "shotRecipe": "auto",
+          "aiStaged": false,
+          "aiStageLabel": "",
+          "duration": 3,
+          "badge": "인근 지하철역 도보 경로",
+          "eyebrow": "",
+          "bigStat": "",
+          "headline": "다크 경로 지도 애니메이션",
+          "subtext": "",
+          "script": ""
+        },
+        {
+          "id": "sc-mm-aerial",
+          "type": "photo",
+          "photoIdx": -1,
+          "noPhoto": true,
+          "shotRecipe": "auto",
+          "aiStaged": false,
+          "aiStageLabel": "",
+          "duration": 2.5,
+          "badge": "상권 항공 위성 드론 컷",
+          "eyebrow": "",
+          "bigStat": "",
+          "headline": "항공 위성 입지 브리핑",
+          "subtext": "",
+          "script": ""
+        },
+        {
+          "id": "sc5",
+          "type": "legal",
+          "photoIdx": -1,
+          "noPhoto": false,
+          "shotRecipe": "auto",
+          "aiStaged": false,
+          "aiStageLabel": "",
+          "duration": 3.5,
+          "badge": "매물번호 1868 상세 정보",
+          "eyebrow": "",
+          "bigStat": "",
+          "headline": "최가네부동산공인중개사사무소",
+          "subtext": "✅ 위치 : 대구광역시 수성구 만촌동\n✅ 공급면적 : 약 39.69평 (131.2381㎡)\n✅ 전용면적 : 약 19.13평 (63.247㎡)\n✅ 보증금 : 5000만원  |  월세 : 170만원 부가세별도\n✅ 공용관리비 : 약 20만원 정도 발생(전용면적의 평당 1만원, 중개의뢰인 고지사항)  |  개별관리비 : 실비정산\n✅ 권리금(시설비) : 무권리\n✅ 방 수 : 해당사항없음  |  욕실 수 : 2개 (외부화장실)\n✅ 주차 : 925대  |  엘리베이터 : 10대\n✅ 총 층수 : 지하 1층~지상 1층  |  해당 층수 : 지하 1층 (현황상 달구벌대로변 지상1층)\n✅ 방향 : 남서향(건물 1층 주출입구 기준)\n✅ 중개대상물 종류 : 근린생활시설\n✅ 사용승인일 : 2024.07.31  |  거래형태 : 임대차계약 (월세)\n✅ 입주가능일 : 즉시 입주 (협의 가능)",
+          "script": "최가네부동산공인중개사사무소 대표소장 최이명, 상담 문의 010-3548-4000입니다."
+        }
+      ],
+      "copies": {
+        "instagram": "🎬 [매물#1868] 대구상가임대 무권리 수성구 만촌동 만촌역태왕디아너스아파트 달구벌대로 실제 1층\n\n내부 실사진과 정확한 위치가 궁금하시면 댓글에 1868 남겨주세요. 확인하시는 대로 지도 링크와 상세 자료를 보내드리겠습니다.\n최가네부동산공인중개사사무소 대표소장 최이명, 상담 문의 010-3548-4000입니다.\n\n🏢 최가네부동산공인중개사사무소 | 대표 개업공인중개사 최이명\n📍 대구광역시 수성구 수성동1가 72-3번지 (등록번호 제27260-2024-00085호)\n📞 010-3548-4000 | 🌐 choi114.com | 최가네부동산로그",
+        "threads": "[매물#1868] 대구상가임대 무권리 수성구 만촌동 만촌역태왕디아너스아파트 달구벌대로 실제 1층\n\n1) 댓글에 \"1868\" 남겨주세요\n2) 다크 경로 지도 애니메이션\n3) 항공 위성 입지 브리핑\n\n자세한 내용: choi114.com",
+        "blog": "[추천 제목] [매물#1868] 대구상가임대 무권리 수성구 만촌동 만촌역태왕디아너스아파트 달구벌대로 실제 1층\n\n내부 실사진과 정확한 위치가 궁금하시면 댓글에 1868 남겨주세요. 확인하시는 대로 지도 링크와 상세 자료를 보내드리겠습니다.\n최가네부동산공인중개사사무소 대표소장 최이명, 상담 문의 010-3548-4000입니다."
+      },
+      "facts": [],
+      "createdAt": "2026-12-30T10:46:37.115Z",
+      "updatedAt": 1798627597115
+    },
     {
       "id": "ml_reels_post_1796792457579",
       "kind": "reels",
@@ -33,7 +133,13 @@
         "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@5ff60d542ff6c0f66c9226273b7460504d8c6970/images/post_img_1796792383507_uesl_KakaoTalk_20261209_123715573_02.jpg",
         "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@f9a73c12fc84d7252fb1d0b3961d12d95b83e21c/images/post_img_1796792385573_9hs9_KakaoTalk_20261209_123715573_04.jpg",
         "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@98980c8149f71da4f53568e8cbe3282a9b0bdfc2/images/post_img_1796792369492_swhg_KakaoTalk_20261209_123649256_21.jpg",
-        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a7f645d2059add1e83bcf84afb712f0909dc0db6/images/post_img_1796792390942_jhg4_KakaoTalk_20261209_123715573_12.jpg"
+        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@a7f645d2059add1e83bcf84afb712f0909dc0db6/images/post_img_1796792390942_jhg4_KakaoTalk_20261209_123715573_12.jpg",
+        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@c9a632a794521c87ce1fb5e73dfb6161b192c2b9/images/post_img_1796792362621_9evh_KakaoTalk_20261209_123649256_18.jpg",
+        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@460bf9c1f31433a664886d68c661b1c9d88a5f61/images/post_img_1796792373973_ndud_KakaoTalk_20261209_123649256_23.jpg",
+        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@d970a01938d61f87cb09b608053f296cebda3ecd/images/post_img_1796792379508_u9va_KakaoTalk_20261209_123649256_27.jpg",
+        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@50d6a2f22865b8b230ee31034661f4170bdd6797/images/post_img_1796792392681_1chk_KakaoTalk_20261209_123715573_13.jpg",
+        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@ef86f061c4abfc79774b2f6a8d9911d4f214de04/images/post_img_1796792394288_frc1_KakaoTalk_20261209_123715573_15.jpg",
+        "https://cdn.jsdelivr.net/gh/cym10003-cyber/landing-page-assets@dec7549a0a62f54ce7e34ae787ab3e77b50db05c/images/post_img_1796792396288_4boa_KakaoTalk_20261209_123715573_16.jpg"
       ],
       "videoUrls": [],
       "cards": [],
