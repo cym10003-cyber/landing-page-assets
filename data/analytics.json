@@ -3904,9 +3904,9 @@
       "inflowLandings": {},
       "inquiries": {
         "call": 0,
-        "kakao": 1,
+        "kakao": 2,
         "callback": 0,
-        "total": 1
+        "total": 2
       }
     }
   },
@@ -7821,10 +7821,10 @@
   "todayUniqueVisitors": 5,
   "inquiries": {
     "call": 8,
-    "kakao": 2,
+    "kakao": 3,
     "sms": 0,
     "callback": 9,
-    "total": 19
+    "total": 20
   },
   "postInquiries": {
     "1793769183620": {
@@ -7899,16 +7899,25 @@
     },
     "1787615008706": {
       "call": 0,
-      "kakao": 1,
+      "kakao": 2,
       "sms": 0,
       "callback": 0,
-      "total": 1,
+      "total": 2,
       "title": "대구상가임대 수성구 만촌동 무권리 달구벌대로 대형사무실 수성S큐브 매물번호:1332",
       "propNumber": "1332",
-      "lastAt": 1798768092460
+      "lastAt": 1798768155866
     }
   },
   "recentInquiries": [
+    {
+      "channel": "kakao",
+      "postId": "1787615008706",
+      "propNumber": "1332",
+      "title": "대구상가임대 수성구 만촌동 무권리 달구벌대로 대형사무실 수성S큐브 매물번호:1332",
+      "device": "mobile",
+      "timestamp": 1798768155866,
+      "date": "2027. 1. 1. 오전 10:49:15"
+    },
     {
       "channel": "kakao",
       "postId": "1787615008706",
