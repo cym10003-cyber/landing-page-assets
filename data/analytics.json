@@ -3904,9 +3904,9 @@
       "inflowLandings": {},
       "inquiries": {
         "call": 0,
-        "kakao": 0,
+        "kakao": 1,
         "callback": 0,
-        "total": 0
+        "total": 1
       }
     }
   },
@@ -7821,10 +7821,10 @@
   "todayUniqueVisitors": 5,
   "inquiries": {
     "call": 8,
-    "kakao": 1,
+    "kakao": 2,
     "sms": 0,
     "callback": 9,
-    "total": 18
+    "total": 19
   },
   "postInquiries": {
     "1793769183620": {
@@ -7896,9 +7896,28 @@
       "title": "대구사무실임대 무권리 수성구 시지동 고산역초역세권 시설 및 인테리어 완비 대구상가임대 매물번호:1792",
       "propNumber": "1792",
       "lastAt": 1798088409534
+    },
+    "1787615008706": {
+      "call": 0,
+      "kakao": 1,
+      "sms": 0,
+      "callback": 0,
+      "total": 1,
+      "title": "대구상가임대 수성구 만촌동 무권리 달구벌대로 대형사무실 수성S큐브 매물번호:1332",
+      "propNumber": "1332",
+      "lastAt": 1798768092460
     }
   },
   "recentInquiries": [
+    {
+      "channel": "kakao",
+      "postId": "1787615008706",
+      "propNumber": "1332",
+      "title": "대구상가임대 수성구 만촌동 무권리 달구벌대로 대형사무실 수성S큐브 매물번호:1332",
+      "device": "mobile",
+      "timestamp": 1798768092460,
+      "date": "2027. 1. 1. 오전 10:48:12"
+    },
     {
       "channel": "callback",
       "postId": "general",
